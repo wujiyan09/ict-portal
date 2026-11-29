@@ -1,0 +1,267 @@
+{
+ "v": 1,
+ "date": "2026-11-29",
+ "subject": "Chemistry",
+ "title": "Chemistry 每日练习卷",
+ "scope": "S4–S5 revision: chemical cells, fuel cells, redox, electrolysis, mole & titration",
+ "minutes": 30,
+ "marks": 25,
+ "scratch": true,
+ "keyPoints": [
+  "**Chemical cell:** the metal higher in the E.C.S. is the negative electrode (anode, oxidation); electrons flow through the external circuit from it to the other electrode (cathode, reduction). Chemical energy → electrical energy.",
+  "**Salt bridge / porous pot:** completes the circuit and lets ions move to balance charges: cations → cathode half-cell, anions → anode half-cell. Its ions must not react with the solutions.",
+  "**Fuel cell (H₂–O₂, alkaline):** anode H₂ + 2OH⁻ → 2H₂O + 2e⁻; cathode O₂ + 2H₂O + 4e⁻ → 4OH⁻; porous Ni/Pt electrodes also act as catalysts. In acid: O₂ + 4H⁺ + 4e⁻ → 2H₂O.",
+  "**Balancing a half equation (acid):** balance the key atom → O with H₂O → H with H⁺ → charge with e⁻.",
+  "**Oxidation number:** sum of O.N. = overall charge; O = −2, H = +1, group I = +1.",
+  "**Electrolysis:** preferential discharge depends on E.C.S. position, concentration and electrode type.",
+  "**Mole & titration:** $n = m/M$, $n = cV$ ($V$ in dm³), gas $V = n \\times 24.0$ dm³ at r.t.p.; use the mole ratio from the equation.",
+  "**Experiment design (6-mark):** set-up/diagram, procedure, what to measure, how to interpret, fair-test controls."
+ ],
+ "examples": [
+  {
+   "title": "例题 1（chemical cell MC）",
+   "question": "A cell has an iron strip in Fe²⁺(aq) and a lead strip in Pb²⁺(aq). Which is the anode?",
+   "solution": "Fe is higher than Pb in the E.C.S., so Fe loses electrons more easily.\nFe → Fe²⁺ + 2e⁻ (oxidation), so Fe is the anode / negative electrode."
+  },
+  {
+   "title": "例题 2（fuel cell / half equations）",
+   "question": "An ethanol fuel cell runs in acid: C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O. Write the anode half equation.",
+   "solution": "Balance C: C₂H₅OH → 2CO₂\nBalance O with water: C₂H₅OH + 3H₂O → 2CO₂\nBalance H with H⁺: … → 2CO₂ + 12H⁺\nBalance charge: C₂H₅OH + 3H₂O → 2CO₂ + 12H⁺ + 12e⁻"
+  },
+  {
+   "title": "例题 3（oxidation number）",
+   "question": "Find the O.N. of S in S₂O₃²⁻.",
+   "solution": "$2x + 3(-2) = -2 \\Rightarrow x = +2$"
+  },
+  {
+   "title": "例题 4（mole / gas volume）",
+   "question": "What mass of Zn gives 0.600 dm³ of H₂ at r.t.p. with excess acid? (Zn = 65.4)",
+   "solution": "$n(\\text{H}_2) = 0.600/24.0 = 0.0250$ mol = $n(\\text{Zn})$\nmass $= 0.0250 \\times 65.4 = 1.64$ g"
+  },
+  {
+   "title": "例题 5（electrolysis product）",
+   "question": "Very dilute NaCl(aq) is electrolysed with carbon electrodes. Anode product?",
+   "solution": "[Cl⁻] is low, so the E.C.S. effect wins: OH⁻ is discharged.\n4OH⁻ → O₂ + 2H₂O + 4e⁻ (oxygen gas)"
+  },
+  {
+   "title": "例题 6（salt bridge / cell structured）",
+   "question": "In a Mg | Mg²⁺ ‖ Cu²⁺ | Cu cell with a KNO₃ salt bridge, which way do electrons flow, and what happens to the Cu electrode?",
+   "solution": "Mg is higher in the E.C.S., so it is the anode.\nElectrons flow Mg → external wire → Cu.\nCu²⁺ + 2e⁻ → Cu: Cu electrode gains mass, blue colour fades."
+  },
+  {
+   "title": "例题 7（titration calculation）",
+   "question": "20.0 cm³ of 0.100 M Na₂CO₃ needs 25.0 cm³ of HCl. Find [HCl].",
+   "solution": "$n(\\text{Na}_2\\text{CO}_3) = 0.100 \\times 0.0200 = 2.00 \\times 10^{-3}$\nNa₂CO₃ : HCl = 1 : 2, so $n(\\text{HCl}) = 4.00 \\times 10^{-3}$\n$c = 4.00 \\times 10^{-3} / 0.0250 = 0.160$ M"
+  },
+  {
+   "title": "例题 8（experiment design / comment）",
+   "question": "Suggest how to show with a multimeter that Mg is a stronger reducing agent than Fe.",
+   "solution": "Put Mg and Fe strips into an electrolyte (e.g. NaCl(aq)), connect via a multimeter.\nThe negative terminal is Mg (electrons flow out of it), so Mg loses electrons more readily: stronger reducing agent. Clean strips first and keep the same electrolyte."
+  }
+ ],
+ "sections": [
+  {
+   "title": "Section A: MC (1 mark each, 5 marks)",
+   "note": "Q1–2 HKDSE past papers (verbatim, via school notes Ch29/Ch31); Q3–5 原创.",
+   "questions": [
+    {
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2017 P1A Q4",
+     "official": true,
+     "figure": "2026-11-29-q1.png",
+     "stem": "The diagram below shows a set-up with the bulb lights up:\nWhich of the following statements concerning the set-up is correct?",
+     "options": [
+      "Silver ions migrate towards the porous pot.",
+      "The mass of the magnesium strip decreases.",
+      "Heat energy is converted into electrical energy.",
+      "Colourless gas bubbles are formed on the silver strip."
+     ],
+     "answer": "B",
+     "solution": "Mg is higher in the E.C.S., so it is oxidised: Mg → Mg²⁺ + 2e⁻, and the strip loses mass. Ag⁺ is reduced on the silver strip (silver deposited, no gas). Chemical energy → electrical energy.",
+     "id": "2026-11-29-q1",
+     "n": "1"
+    },
+    {
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2019 P1A Q12",
+     "official": true,
+     "figure": "2026-11-29-q2.png",
+     "stem": "Which of the following statements concerning the fuel cell below that can form water is INCORRECT?",
+     "options": [
+      "It is a primary cell.",
+      "Ni also acts as a catalyst.",
+      "$X$ can be obtained from fractional distillation of liquid air.",
+      "The equation for the change at electrode B is 4OH⁻ → 2H₂O + O₂ + 4e⁻"
+     ],
+     "answer": "D",
+     "solution": "Electrons flow out of B into A, so B is the anode where the fuel H₂ is oxidised: H₂ + 2OH⁻ → 2H₂O + 2e⁻. X (at cathode A) is O₂, from fractional distillation of liquid air. So D is incorrect.",
+     "id": "2026-11-29-q2",
+     "n": "2"
+    },
+    {
+     "type": "mc",
+     "marks": 1,
+     "source": "原创",
+     "stem": "In which of the following does manganese have the HIGHEST oxidation number?",
+     "options": [
+      "MnO₂",
+      "KMnO₄",
+      "K₂MnO₄",
+      "MnSO₄"
+     ],
+     "answer": "B",
+     "solution": "MnO₂ +4; KMnO₄ +7; K₂MnO₄ +6; MnSO₄ +2.",
+     "id": "2026-11-29-q3",
+     "n": "3"
+    },
+    {
+     "type": "mc",
+     "marks": 1,
+     "source": "原创",
+     "stem": "5.00 g of CaCO₃ reacts completely with excess dilute HCl. What is the volume of CO₂ produced at room temperature and pressure? (Ca = 40.1, C = 12.0, O = 16.0; molar volume at r.t.p. = 24.0 dm³)",
+     "options": [
+      "0.600 dm³",
+      "1.20 dm³",
+      "2.40 dm³",
+      "0.300 dm³"
+     ],
+     "answer": "B",
+     "solution": "$n = 5.00/100.1 = 0.0500$ mol; CaCO₃ : CO₂ = 1 : 1; $V = 0.0500 \\times 24.0 = 1.20$ dm³.",
+     "id": "2026-11-29-q4",
+     "n": "4"
+    },
+    {
+     "type": "mc",
+     "marks": 1,
+     "source": "原创",
+     "stem": "Concentrated NaCl(aq) is electrolysed using carbon electrodes. Which of the following is the main product at the anode, and why?",
+     "options": [
+      "O₂, because OH⁻ is lower than Cl⁻ in the E.C.S.",
+      "Cl₂, because [Cl⁻] is much higher than [OH⁻]",
+      "Na, because Na⁺ is attracted to the anode",
+      "H₂, because H⁺ is discharged in preference to Na⁺"
+     ],
+     "answer": "B",
+     "solution": "In concentrated NaCl(aq), the concentration effect wins: 2Cl⁻ → Cl₂ + 2e⁻.",
+     "id": "2026-11-29-q5",
+     "n": "5"
+    }
+   ]
+  },
+  {
+   "title": "Section B: Structured (20 marks)",
+   "note": "Q6–8 HKDSE past papers (verbatim); Q9–10 原创.",
+   "questions": [
+    {
+     "type": "written",
+     "marks": 2,
+     "source": "HKDSE 2013 P1B Q10(c)",
+     "official": true,
+     "stem": "Some people have the view that cars powered by hydrogen-oxygen fuel cells are more environmental friendly than those powered by petrol.\nComment on this view from each of the following aspects:",
+     "parts": [
+      {
+       "label": "(i)",
+       "marks": 1,
+       "text": "source of fuel",
+       "answer": "H₂ is mainly obtained from fossil fuels (e.g. cracking / steam reforming), which are non-renewable and release CO₂ in production, so not necessarily greener. (1)"
+      },
+      {
+       "label": "(ii)",
+       "marks": 1,
+       "text": "the car emissions",
+       "answer": "Fuel cell car emits only water, no CO₂ / CO / NOₓ / unburnt hydrocarbons, so it is greener here. (1)"
+      }
+     ],
+     "id": "2026-11-29-q6",
+     "n": "6"
+    },
+    {
+     "type": "written",
+     "marks": 2,
+     "source": "HKDSE Practice Paper P1B Q8(a)",
+     "official": true,
+     "stem": "A brand of laptop computer is powered by Direct Methanol Fuel Cell (DMFC). The operation of DMFC is based on the following reaction under an acidic condition:\n2CH₃OH(aq) + 3O₂(g) → 2CO₂(g) + 4H₂O(l)",
+     "parts": [
+      {
+       "label": "(a)",
+       "marks": 2,
+       "text": "Write half equations for the anodic and cathodic reactions when DMFC is producing a current.",
+       "answer": "Anode: CH₃OH + H₂O → CO₂ + 6H⁺ + 6e⁻ (1)\nCathode: O₂ + 4H⁺ + 4e⁻ → 2H₂O (1)"
+      }
+     ],
+     "id": "2026-11-29-q7",
+     "n": "7"
+    },
+    {
+     "type": "written",
+     "marks": 6,
+     "source": "HKDSE 2021 P1B Q8",
+     "official": true,
+     "stem": "You are provided with the following items:\nLemon, multimeter, connecting wires, Zn strip, Cu strip, Ag strip\nWith the aid of a labelled diagram, suggest how you can perform an experiment to confirm (with explanation) the order of reducing power of metals as Zn > Cu > Ag.\n(Hint: metal with higher reducing power occupies a higher position in the electrochemical series.)",
+     "answer": "Diagram: two metal strips inserted into the lemon (not touching), connected by wires to the multimeter. (1)\nSet up cells with each pair: Zn–Cu, Cu–Ag, Zn–Ag; record the voltage and which strip is the negative electrode. (1)\nThe metal that is the negative terminal (electrons flow out of it) has the higher reducing power. (1)\nZn is negative in Zn–Cu, Cu is negative in Cu–Ag, so Zn > Cu and Cu > Ag. (1)\nThe further apart two metals are in the E.C.S., the larger the voltage; Zn–Ag gives the largest voltage. (1)\nControl variables: same lemon / same distance between strips / clean strips with sandpaper. (1)",
+     "id": "2026-11-29-q8",
+     "n": "8"
+    },
+    {
+     "type": "written",
+     "marks": 6,
+     "source": "原创",
+     "stem": "A chemical cell is made from a zinc strip in 1 M ZnSO₄(aq) and a copper strip in 1 M CuSO₄(aq). The two half-cells are joined by a salt bridge soaked with KNO₃(aq).",
+     "parts": [
+      {
+       "label": "(a)",
+       "marks": 1,
+       "text": "Which electrode is the negative electrode?",
+       "answer": "Zinc (1)"
+      },
+      {
+       "label": "(b)",
+       "marks": 2,
+       "text": "Write the half equation at each electrode.",
+       "answer": "Zn → Zn²⁺ + 2e⁻ (1); Cu²⁺ + 2e⁻ → Cu (1)"
+      },
+      {
+       "label": "(c)",
+       "marks": 2,
+       "text": "State the direction of movement of K⁺ and NO₃⁻ in the salt bridge, and explain why.",
+       "answer": "K⁺ moves to the CuSO₄ half-cell, NO₃⁻ moves to the ZnSO₄ half-cell (1); to balance the charges as Cu²⁺ is removed and Zn²⁺ is formed (1)."
+      },
+      {
+       "label": "(d)",
+       "marks": 1,
+       "text": "Explain why KCl(aq) should not be used in a salt bridge if AgNO₃(aq) replaces CuSO₄(aq).",
+       "answer": "Cl⁻ reacts with Ag⁺ to form an insoluble AgCl precipitate (blocking the bridge / removing Ag⁺). (1)"
+      }
+     ],
+     "id": "2026-11-29-q9",
+     "n": "9"
+    },
+    {
+     "type": "written",
+     "marks": 4,
+     "source": "原创",
+     "stem": "25.0 cm³ of a sample of dilute H₂SO₄ was titrated with 0.150 M NaOH(aq) using phenolphthalein. 18.40 cm³ of NaOH(aq) was needed.",
+     "parts": [
+      {
+       "label": "(a)",
+       "marks": 1,
+       "text": "State the colour change at the end point.",
+       "answer": "Colourless to pink (1)"
+      },
+      {
+       "label": "(b)",
+       "marks": 3,
+       "text": "Calculate the molarity of the H₂SO₄.",
+       "answer": "$n(\\text{NaOH}) = 0.150 \\times 0.01840 = 2.76 \\times 10^{-3}$ mol (1)\nH₂SO₄ : NaOH = 1 : 2, so $n(\\text{H}_2\\text{SO}_4) = 1.38 \\times 10^{-3}$ mol (1)\n$c = 1.38 \\times 10^{-3} / 0.0250 = 0.0552$ M (1)"
+      }
+     ],
+     "id": "2026-11-29-q10",
+     "n": "10"
+    }
+   ]
+  }
+ ],
+ "answerNote": "All answers are 推导答案 (derived), not official HKEAA marking schemes; MC keys for Q1–2 match the published answers (B, D)."
+}
