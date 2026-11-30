@@ -1,0 +1,352 @@
+{
+ "v": 1,
+ "date": "2026-11-30",
+ "subject": "ICT",
+ "title": "ICT 每日练习",
+ "scope": "S4 至今（不含 PHP）：数据表示、电脑系统、网络、算法、资讯伦理",
+ "minutes": 30,
+ "marks": 30,
+ "scratch": false,
+ "keyPoints": [
+  "**Two’s complement (8-bit):** range $-128$ to $127$. Overflow when two same-sign numbers give a result of the opposite sign.",
+  "**Compression:** lossy (JPG, MP3, MP4) vs lossless (PNG, ZIP). Smaller files → faster transfer, less storage.",
+  "**Verification vs validation:** verification checks data was entered/copied correctly (double entry); validation checks data is reasonable (range, type, format check).",
+  "**Machine cycle:** fetch → decode → execute → store. Registers: fastest, very small, inside the CPU; cache sits between CPU and RAM.",
+  "**Network devices:** switch forwards data within a LAN; router links networks; DNS resolves domain names to IP addresses.",
+  "**Subnetting:** network address = IP AND mask; usable hosts $= 2^h - 2$; broadcast = all host bits 1.",
+  "**Boolean logic:** NOT (A OR B) = (NOT A) AND (NOT B).",
+  "**Algorithm tracing:** use a trace table; update one variable per line.",
+  "**Encryption & privacy:** benefit = protects data from interception; drawback = extra processing time. Centralised data → backup/sync but privacy risks."
+ ],
+ "examples": [
+  {
+   "title": "例 1（补码溢出）",
+   "question": "8 位补码：0110 0100 + 0011 0010 会否溢出？",
+   "solution": "$100 + 50 = 150 > 127$，两个正数相加得出负数结果 1001 0110，溢出。"
+  },
+  {
+   "title": "例 2（布尔逻辑）",
+   "question": "If NOT (A < 10 AND B) then output 'Y'。A = 5，B = TRUE 时会否输出？",
+   "solution": "A < 10 为 TRUE，TRUE AND TRUE = TRUE，NOT 后为 FALSE，不输出。"
+  },
+  {
+   "title": "例 3（算法追踪）",
+   "question": "S ← 1; for I from 1 to 4: S ← S × 2 − I。输出 S。",
+   "solution": "I=1: 1；I=2: 0；I=3: −3；I=4: −10。输出 −10。"
+  },
+  {
+   "title": "例 4（文字解释题）",
+   "question": "一个网上相册把相片自动备份到云端。写出一个好处和一个坏处。",
+   "solution": "好处：设备遗失时相片仍可从云端还原（1）。\n坏处：相片储存在别人的服务器，有私隐外泄风险（1）。\n答题要点：每点要具体联系情境，一分一点。"
+  },
+  {
+   "title": "例 5（子网）",
+   "question": "IP 10.1.1.200，掩码 255.255.255.128。求网络地址和可用主机数。",
+   "solution": "200 = 11001000，AND 10000000 得 128，网络地址 10.1.1.128；主机位 7，$2^7-2=126$。"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Section A 选择题 · DSE 真题（每题 1 分，共 8 分）",
+   "note": "出处：HKDSE 2017 ICT 卷一 Section A，原文照录；答案为官方答案。",
+   "questions": [
+    {
+     "id": "2026-11-30-q1",
+     "n": "1",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2017 ICT Paper 1 Section A Q4",
+     "stem": "Amy plans to upload her photos to cloud storage. What is the benefit of using JPG format instead of BMP format in this case?",
+     "options": [
+      "Decreases the width and length of the photos.",
+      "Decreases the file size of the photos.",
+      "Increases the number of pixels in the photos.",
+      "Increases the number of colours in the photos."
+     ],
+     "answer": "B",
+     "solution": "官方答案 B。推导说明：JPG is compressed, so files are smaller and upload faster."
+    },
+    {
+     "id": "2026-11-30-q2",
+     "n": "2",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2017 ICT Paper 1 Section A Q7",
+     "stem": "When creating an online email account, the following step needs to be completed.\n\nEnter password: ********\nRe-enter password: ********\n\nWhat is the purpose of re-entering the password?",
+     "options": [
+      "Data collection",
+      "Data verification",
+      "Data organisation",
+      "Data validation"
+     ],
+     "answer": "B",
+     "solution": "官方答案 B。推导说明：Entering twice and comparing is double-entry verification."
+    },
+    {
+     "id": "2026-11-30-q3",
+     "n": "3",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2017 ICT Paper 1 Section A Q12",
+     "stem": "The following calculations involve 8-bit numbers using two's complement representation. Which one will generate an overflow error?",
+     "options": [
+      "0001 0101 + 1000 1000",
+      "0111 0011 + 1000 1000",
+      "1100 0110 + 1000 1000",
+      "1111 1100 + 1000 1000"
+     ],
+     "answer": "C",
+     "solution": "官方答案 C。推导说明：1100 0110 = −58 and 1000 1000 = −120; −178 is below −128, so it overflows."
+    },
+    {
+     "id": "2026-11-30-q4",
+     "n": "4",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2017 ICT Paper 1 Section A Q16",
+     "stem": "Consider the following steps in a machine cycle for a particular instruction:\n\n(1) Executes the instruction.\n(2) Writes data in memory.\n(3) Translates the instruction into the operation code and operands.\n(4) Retrieves the instruction from memory.\n\nWhat is the correct order of the steps?",
+     "options": [
+      "(3) → (1) → (2) → (4)",
+      "(3) → (2) → (4) → (1)",
+      "(4) → (1) → (3) → (2)",
+      "(4) → (3) → (1) → (2)"
+     ],
+     "answer": "D",
+     "solution": "官方答案 D。推导说明：Fetch (4) → decode (3) → execute (1) → store (2)."
+    },
+    {
+     "id": "2026-11-30-q5",
+     "n": "5",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2017 ICT Paper 1 Section A Q18",
+     "stem": "Which of the following statements about the registers in CPU is correct?",
+     "options": [
+      "Their read/write data transfer rates are high.",
+      "Their functions are the same.",
+      "They are used as secondary storage.",
+      "Their total storage size is usually larger than 1 GB."
+     ],
+     "answer": "A",
+     "solution": "官方答案 A。推导说明：Registers are the fastest, tiny storage inside the CPU, each with its own job."
+    },
+    {
+     "id": "2026-11-30-q6",
+     "n": "6",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2017 ICT Paper 1 Section A Q23",
+     "stem": "Which of the following is the major function of a switch in a school computer network?",
+     "options": [
+      "Facilitates data transmission between computers.",
+      "Prevents unauthorised access.",
+      "Increases the network bandwidth.",
+      "Provides email services for users."
+     ],
+     "answer": "A",
+     "solution": "官方答案 A。推导说明：A switch forwards data between the computers in a LAN."
+    },
+    {
+     "id": "2026-11-30-q7",
+     "n": "7",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2017 ICT Paper 1 Section A Q31",
+     "stem": "What is the output of the following algorithm?\n```\nK ← 0\nFor N from 1 to 3\n    K ← K + N × N\nOutput K\n```\n",
+     "options": [
+      "3",
+      "9",
+      "14",
+      "30"
+     ],
+     "answer": "C",
+     "solution": "官方答案 C。推导说明：1 + 4 + 9 = 14."
+    },
+    {
+     "id": "2026-11-30-q8",
+     "n": "8",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2017 ICT Paper 1 Section A Q32",
+     "stem": "Study the following statement:\n```\nIf NOT ( X > 30 OR ( Y AND Z ) )\n    Then output '***'\n```\nFor which of the following combinations of the values X, Y and Z will '***' be displayed?",
+     "options": [
+      "X: 20, Y: TRUE, Z: TRUE",
+      "X: 30, Y: FALSE, Z: FALSE",
+      "X: 40, Y: FALSE, Z: FALSE",
+      "X: 50, Y: FALSE, Z: TRUE"
+     ],
+     "answer": "B",
+     "solution": "官方答案 B。推导说明：Need X ≤ 30 and (Y AND Z) false: only X = 30, FALSE, FALSE."
+    }
+   ]
+  },
+  {
+   "title": "Section B 选择题 · 原创（每题 1 分，共 4 分）",
+   "note": "出处：原创，按 DSE 卷一风格编写。",
+   "questions": [
+    {
+     "id": "2026-11-30-q9",
+     "n": "9",
+     "type": "mc",
+     "marks": 1,
+     "source": "原创",
+     "stem": "以下哪种格式属于无损压缩（lossless）？",
+     "options": [
+      "JPG",
+      "MP3",
+      "PNG",
+      "MP4"
+     ],
+     "answer": "C",
+     "solution": "PNG 用无损压缩；JPG、MP3、MP4 均为有损。"
+    },
+    {
+     "id": "2026-11-30-q10",
+     "n": "10",
+     "type": "mc",
+     "marks": 1,
+     "source": "原创",
+     "stem": "一台电脑在浏览器输入网址后，先要把域名转换成 IP 地址。负责这一步的是：",
+     "options": [
+      "DHCP 服务器",
+      "DNS 服务器",
+      "Proxy 服务器",
+      "FTP 服务器"
+     ],
+     "answer": "B",
+     "solution": "DNS 把域名解析为 IP 地址。"
+    },
+    {
+     "id": "2026-11-30-q11",
+     "n": "11",
+     "type": "mc",
+     "marks": 1,
+     "source": "原创",
+     "stem": "以下关于 Cache memory 的叙述，哪些正确？\n(1) 它位于 CPU 与 RAM 之间\n(2) 它的存取速度比 RAM 快\n(3) 它的容量通常比 RAM 大",
+     "options": [
+      "只有 (1)",
+      "(1) 和 (2)",
+      "(2) 和 (3)",
+      "(1)、(2) 和 (3)"
+     ],
+     "answer": "B",
+     "solution": "Cache 快但容量小，故 (3) 错。"
+    },
+    {
+     "id": "2026-11-30-q12",
+     "n": "12",
+     "type": "mc",
+     "marks": 1,
+     "source": "原创",
+     "stem": "在试算表中，A1:A5 的值为 3, 8, 5, 8, 2。公式 =COUNTIF(A1:A5,\">=5\") 的结果是：",
+     "options": [
+      "2",
+      "3",
+      "4",
+      "21"
+     ],
+     "answer": "B",
+     "solution": "8, 5, 8 三个值 ≥ 5。"
+    }
+   ]
+  },
+  {
+   "title": "Section C 结构题 · DSE 真题（8 分）",
+   "note": "出处：HKDSE 2017 ICT 卷一 Section B 第 1 题 (a)–(d)，原文照录。",
+   "questions": [
+    {
+     "id": "2026-11-30-q13",
+     "n": "13",
+     "type": "written",
+     "marks": 8,
+     "source": "HKDSE 2017 ICT Paper 1 Section B Q1(a)–(d)",
+     "official": true,
+     "stem": "WAPP company develops an instant messaging application. Mary uses the application in her tablet computer to communicate with her friends.",
+     "parts": [
+      {
+       "label": "(a)",
+       "marks": 2,
+       "text": "The application provides an encryption function so that all messages can be encrypted before sending. Give a benefit and a drawback of this function.\nBenefit:\nDrawback:",
+       "answer": "Benefit: Messages are protected from eavesdropping and interception. (better data security)\nDrawback: Take time to do the encryption."
+      },
+      {
+       "label": "(b)",
+       "marks": 2,
+       "text": "The application allows users to send messages with symbols such as ☺ and 👍. However, the symbols are not represented as images in computer storage. Explain how the symbols are represented and the benefit of representing them in this way.",
+       "answer": "The symbols are encoded and sent as text/characters (character codes) (1) so that the size of the messages (storage required) can be reduced. (1)"
+      },
+      {
+       "label": "(c)",
+       "marks": 2,
+       "text": "Mary uses the tablet computer to take a video and send it to her friend, Billy, through the application. She finds that the video Billy receives has a smaller file size than the original. Give two benefits of reducing the file size of the video.",
+       "answer": "Reduce time for file transmission. (network traffic)\nReduce data storage needed for the recipient's device. (storage space)"
+      },
+      {
+       "label": "(d)",
+       "marks": 2,
+       "text": "Mary regularly uses the application with the tablet computer for four hours continuously every day in her workplace. Give a health problem that she may encounter and suggest a way to minimise the problem.",
+       "answer": "Mary may suffer from neck pain / fatigue. (Alternatives: eyes, arms) (1)\nShe should take a 5-minute break after using the tablet computer for every 30 minutes. / ergonomically-designed furniture (1)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Section D 结构题 · 原创（10 分）",
+   "note": "出处：原创，网络与算法题。",
+   "questions": [
+    {
+     "id": "2026-11-30-q14",
+     "n": "14",
+     "type": "written",
+     "marks": 4,
+     "source": "原创",
+     "stem": "某校一间电脑室的电脑 IP 地址为 172.16.5.70，子网掩码为 255.255.255.192。",
+     "parts": [
+      {
+       "label": "(a)",
+       "marks": 2,
+       "text": "求这个子网的网络地址。",
+       "answer": "192 = 11000000，70 = 01000110（1）；AND 得 01000000 = 64，网络地址 172.16.5.64（1）。"
+      },
+      {
+       "label": "(b)",
+       "marks": 2,
+       "text": "这个子网最多可有多少台可用主机？写出广播地址。",
+       "answer": "主机位 6 位，$2^6-2=62$ 台（1）；广播地址 172.16.5.127（1）。"
+      }
+     ]
+    },
+    {
+     "id": "2026-11-30-q15",
+     "n": "15",
+     "type": "written",
+     "marks": 6,
+     "source": "原创",
+     "stem": "数组 A[1..6] 存放 4, 9, 2, 9, 7, 1。考虑以下算法：\n```\nM <- A[1]\nC <- 1\nfor K from 2 to 6\n    if A[K] > M then\n        M <- A[K]\n        C <- 1\n    else if A[K] = M then\n        C <- C + 1\noutput M, C\n```",
+     "parts": [
+      {
+       "label": "(a)",
+       "marks": 3,
+       "text": "完成追踪表（每轮 K 之后的 M 和 C），写出输出。",
+       "answer": "| K | M | C |\n|---|---|---|\n| 2 | 9 | 1 |\n| 3 | 9 | 1 |\n| 4 | 9 | 2 |\n| 5 | 9 | 2 |\n| 6 | 9 | 2 |\n\n输出 9, 2。（M 正确 1，C 正确 1，输出 1）"
+      },
+      {
+       "label": "(b)",
+       "marks": 1,
+       "text": "说明这个算法的作用。",
+       "answer": "找出数组最大值及其出现次数。"
+      },
+      {
+       "label": "(c)",
+       "marks": 2,
+       "text": "若要同时输出最大值第一次出现的位置 P，应如何修改算法？",
+       "answer": "开始时加 P <- 1（1）；在 A[K] > M 的分支中加 P <- K（1）；最后输出 P。"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "answerNote": "Section A 为 HKDSE 2017 官方答案（附推导说明）；Section C 评分要点据 2017 评分参考整理；Section B、D 为原创题，答案为推导答案。真题分数 16/30。"
+}
