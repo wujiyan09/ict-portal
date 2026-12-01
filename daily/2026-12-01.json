@@ -1,0 +1,288 @@
+{
+ "v": 1,
+ "date": "2026-12-01",
+ "subject": "Maths Core",
+ "title": "Maths Core 每日练习卷",
+ "scope": "S4 至 S5 Ch5–6（因式分解、不等式、多项式、恒等式、变分、复利、排列组合、概率）",
+ "minutes": 25,
+ "marks": 16,
+ "scratch": true,
+ "keyPoints": [
+  "**Factorization by grouping:** factorize the quadratic part first, then look for a common factor, e.g. $a^2-b^2+a-b=(a-b)(a+b+1)$.",
+  "**Compound inequalities:** 'and' = overlap of the two solution sets; 'or' = union of the two sets. Reverse the sign when multiplying/dividing by a negative number.",
+  "**Remainder and factor theorems:** remainder of $p(x)\\div(ax+b)$ is $p\\left(-\\frac{b}{a}\\right)$; $p(k)=0 \\Leftrightarrow (x-k)$ is a factor.",
+  "**Identities:** if two polynomials are identical, compare coefficients of each power of $x$ (or substitute convenient values of $x$).",
+  "**Compound interest:** amount $=P\\left(1+\\frac{r}{n}\\right)^{nt}$ for $n$ compounding periods a year; interest $=$ amount $-P$.",
+  "**Partial variation:** '$y$ is the sum of a constant and a part varying as $x^2$' means $y=a+bx^2$; use two data pairs to find $a,b$.",
+  "**Area of triangle:** $\\frac{1}{2}\\times\\text{base}\\times\\text{height}$; Pythagoras' theorem for right-angled triangles.",
+  "**Counting:** $P^n_r=\\frac{n!}{(n-r)!}$, $C^n_r=\\frac{n!}{r!(n-r)!}$; 'at least one' $=$ total $-$ none.",
+  "**Probability:** $P(E)=\\frac{\\text{favourable}}{\\text{total}}$ for equally likely outcomes; $P(A\\mid B)=\\frac{P(A\\cap B)}{P(B)}$."
+ ],
+ "examples": [
+  {
+   "title": "例 1（分组因式分解）",
+   "question": "因式分解 $x^2-4y^2+x+2y$。",
+   "solution": "$x^2-4y^2=(x+2y)(x-2y)$。\n原式 $=(x+2y)(x-2y)+(x+2y)=(x+2y)(x-2y+1)$。"
+  },
+  {
+   "title": "例 2（复合不等式）",
+   "question": "解 $2x+1>7$ 且 $5-x\\ge 1$。",
+   "solution": "$2x+1>7 \\Rightarrow x>3$；$5-x\\ge1 \\Rightarrow x\\le4$。\n“且”取重叠部分：$3<x\\le4$。"
+  },
+  {
+   "title": "例 3（函数值相减）",
+   "question": "设 $g(x)=3x^2+4x+m$，求 $g(1)-g(-1)$。",
+   "solution": "$g(1)=7+m$，$g(-1)=-1+m$。\n$g(1)-g(-1)=8$（$m$ 抵消）。"
+  },
+  {
+   "title": "例 4（余式定理）",
+   "question": "$h(x)=x^2+kx-6$ 可被 $x-2$ 整除。求 $h(x)$ 除以 $2x-1$ 的余数。",
+   "solution": "$h(2)=4+2k-6=0 \\Rightarrow k=1$。\n余数 $=h\\left(\\frac{1}{2}\\right)=\\frac{1}{4}+\\frac{1}{2}-6=-\\frac{21}{4}$。"
+  },
+  {
+   "title": "例 5（恒等式）",
+   "question": "若 $x^2+ax+5\\equiv(x+1)(x+b)+2$，求 $a,b$。",
+   "solution": "右边 $=x^2+(b+1)x+b+2$。\n比较常数项：$b+2=5 \\Rightarrow b=3$；比较 $x$ 项：$a=b+1=4$。"
+  },
+  {
+   "title": "例 6（复利）",
+   "question": "\\$5000 以年利率 4\\% 存 3 年，每季复利一次。求利息（准确至最接近的元）。",
+   "solution": "每季利率 $1\\%$，共 $12$ 期。\n本利和 $=5000(1.01)^{12}\\approx5634.13$；利息 $\\approx\\$634$。"
+  },
+  {
+   "title": "例 7（部分变分）",
+   "question": "$y$ 是一常数与一随 $x$ 正变的部分之和。$x=1$ 时 $y=5$，$x=3$ 时 $y=11$。求 $x=5$ 时的 $y$。",
+   "solution": "设 $y=a+bx$：$a+b=5$，$a+3b=11 \\Rightarrow b=3, a=2$。\n$x=5$：$y=2+15=17$。"
+  },
+  {
+   "title": "例 8（三角形面积与周界）",
+   "question": "$\\triangle PQR$ 中 $S$ 在 $QR$ 上，$PS\\perp QR$，$PS=8$，$QS=6$，$SR=15$。求 $\\triangle PQR$ 的周界。",
+   "solution": "$PQ=\\sqrt{6^2+8^2}=10$，$PR=\\sqrt{15^2+8^2}=17$。\n周界 $=10+17+21=48$。"
+  },
+  {
+   "title": "例 9（排列：含某元素）",
+   "question": "从 5 个不同字母 A, B, C, D, E 中取 3 个排成一行，有多少种排法含字母 A？",
+   "solution": "总数 $P^5_3=60$；不含 A：$P^4_3=24$。\n含 A：$60-24=36$。"
+  },
+  {
+   "title": "例 10（骰子概率）",
+   "question": "掷两颗公平骰子，求点数和为 5 的概率。",
+   "solution": "和为 5：(1,4),(2,3),(3,2),(4,1) 共 4 种，总数 36。\n概率 $=\\frac{4}{36}=\\frac{1}{9}$。"
+  },
+  {
+   "title": "例 11（条件概率）",
+   "question": "从 5 男 3 女中随机选 2 人。已知至少 1 男，求两人都是男生的概率。",
+   "solution": "总数 $C^8_2=28$；全女 $C^3_2=3$，至少 1 男 $=25$。\n全男 $C^5_2=10$；所求 $=\\frac{10}{25}=\\frac{2}{5}$。"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Section A  Multiple Choice",
+   "note": "Q1–8: HKDSE 2017 Mathematics Compulsory Part Paper 2 (verbatim). Q9–10: 原创.",
+   "questions": [
+    {
+     "n": "1",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2017 Math CP2 Q1",
+     "stem": "$3m^2-5mn+2n^2+m-n=$",
+     "options": [
+      "$(m-n)(3m-2n+1)$",
+      "$(m-n)(3m+2n+1)$",
+      "$(m+n)(3m-2n-1)$",
+      "$(m+n)(3m+2n-1)$"
+     ],
+     "answer": "A",
+     "solution": "$3m^2-5mn+2n^2=(m-n)(3m-2n)$，再提出 $(m-n)$：$(m-n)(3m-2n+1)$。",
+     "id": "2026-12-01-q1"
+    },
+    {
+     "n": "2",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2017 Math CP2 Q5",
+     "stem": "The solution of $6-x<2x-3$ or $7-3x>1$ is",
+     "options": [
+      "$x<2$",
+      "$x>3$",
+      "$2<x<3$",
+      "$x<2$ or $x>3$"
+     ],
+     "answer": "D",
+     "solution": "$6-x<2x-3 \\Rightarrow x>3$；$7-3x>1 \\Rightarrow x<2$。“or”取并集。",
+     "id": "2026-12-01-q2"
+    },
+    {
+     "n": "3",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2017 Math CP2 Q6",
+     "stem": "Let $k$ be a constant. If $f(x)=2x^2-5x+k$, then $f(2)-f(-2)=$",
+     "options": [
+      "$-20$",
+      "$0$",
+      "$16$",
+      "$2k$"
+     ],
+     "answer": "A",
+     "solution": "$f(2)=-2+k$，$f(-2)=18+k$，相减得 $-20$。",
+     "id": "2026-12-01-q3"
+    },
+    {
+     "n": "4",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2017 Math CP2 Q7",
+     "stem": "Let $p(x)=2x^2-11x+c$, where $c$ is a constant. If $p(x)$ is divisible by $x-7$, find the remainder when $p(x)$ is divided by $2x+1$.",
+     "options": [
+      "$-26$",
+      "$-15$",
+      "$15$",
+      "$26$"
+     ],
+     "answer": "B",
+     "solution": "$p(7)=98-77+c=0 \\Rightarrow c=-21$。\n余数 $=p\\left(-\\frac{1}{2}\\right)=\\frac{1}{2}+\\frac{11}{2}-21=-15$。",
+     "id": "2026-12-01-q4"
+    },
+    {
+     "n": "5",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2017 Math CP2 Q8",
+     "stem": "If $m$ and $n$ are constants such that $4x^2+m(x+1)+28\\equiv mx(x+3)+n(x-4)$, then $n=$",
+     "options": [
+      "$-8$",
+      "$-7$",
+      "$4$",
+      "$16$"
+     ],
+     "answer": "A",
+     "solution": "比较 $x^2$ 系数：$m=4$；比较 $x$ 系数：$m=3m+n \\Rightarrow n=-2m=-8$（常数项 $32=32$ 核对）。",
+     "id": "2026-12-01-q5"
+    },
+    {
+     "n": "6",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2017 Math CP2 Q10",
+     "stem": "A sum of \\$2000 is deposited at an interest rate of 5% per annum for 4 years, compounded half-yearly. Find the interest correct to the nearest dollar.",
+     "options": [
+      "\\$400",
+      "\\$431",
+      "\\$437",
+      "\\$440"
+     ],
+     "answer": "C",
+     "solution": "$2000(1.025)^8-2000\\approx436.81$，即 \\$437。",
+     "id": "2026-12-01-q6"
+    },
+    {
+     "n": "7",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2017 Math CP2 Q12",
+     "stem": "It is given that $y$ is the sum of two parts, one part is a constant and the other part varies as $x^2$. When $x=1$, $y=7$ and when $x=2$, $y=13$. If $x=3$, then $y=$",
+     "options": [
+      "$19$",
+      "$20$",
+      "$23$",
+      "$47$"
+     ],
+     "answer": "C",
+     "solution": "$y=a+bx^2$：$a+b=7$，$a+4b=13 \\Rightarrow b=2, a=5$。$y=5+18=23$。",
+     "id": "2026-12-01-q7"
+    },
+    {
+     "n": "8",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2017 Math CP2 Q14",
+     "stem": "In the figure, $D$ is a point lying on $AC$ such that $BD$ is perpendicular to $AC$. It is given that $AC=14$ cm and $BD=12$ cm. If the area of $\\triangle ABD$ is greater than the area of $\\triangle BCD$ by 24 cm², then the perimeter of $\\triangle ABC$ is",
+     "options": [
+      "30 cm",
+      "42 cm",
+      "54 cm",
+      "84 cm"
+     ],
+     "answer": "B",
+     "solution": "$6(AD-DC)=24 \\Rightarrow AD-DC=4$，又 $AD+DC=14$，故 $AD=9$，$DC=5$。\n$AB=15$，$BC=13$，周界 $=14+15+13=42$ cm。",
+     "id": "2026-12-01-q8"
+    },
+    {
+     "n": "9",
+     "type": "mc",
+     "marks": 1,
+     "source": "原创",
+     "stem": "How many ways are there to choose 4 letters from the word SQUARE and arrange them in a row if the letter Q must be included?",
+     "options": [
+      "$60$",
+      "$120$",
+      "$240$",
+      "$360$"
+     ],
+     "answer": "C",
+     "solution": "$P^6_4-P^5_4=360-120=240$。",
+     "id": "2026-12-01-q9"
+    },
+    {
+     "n": "10",
+     "type": "mc",
+     "marks": 1,
+     "source": "原创",
+     "stem": "Two fair dice are thrown. Find the probability that the sum of the numbers shown is 8.",
+     "options": [
+      "$\\frac{1}{6}$",
+      "$\\frac{5}{36}$",
+      "$\\frac{1}{9}$",
+      "$\\frac{7}{36}$"
+     ],
+     "answer": "B",
+     "solution": "(2,6),(3,5),(4,4),(5,3),(6,2) 共 5 种，$\\frac{5}{36}$。",
+     "id": "2026-12-01-q10"
+    }
+   ]
+  },
+  {
+   "title": "Section B  Structured Question",
+   "note": "Q11: 原创 (S5 Ch5–6 counting and probability).",
+   "questions": [
+    {
+     "n": "11",
+     "type": "written",
+     "marks": 6,
+     "source": "原创",
+     "official": false,
+     "stem": "A class has 6 boys and 4 girls. Three students are randomly selected from the class to form a committee.",
+     "parts": [
+      {
+       "label": "(a)",
+       "marks": 1,
+       "text": "Find the number of different committees that can be formed.",
+       "answer": "$C^{10}_3=120$ (1A)"
+      },
+      {
+       "label": "(b)",
+       "marks": 2,
+       "text": "Find the probability that the committee consists of exactly 2 girls.",
+       "answer": "$\\frac{C^4_2\\times C^6_1}{120}=\\frac{36}{120}$ (1M)\n$=\\frac{3}{10}$ (1A)"
+      },
+      {
+       "label": "(c)",
+       "marks": 1,
+       "text": "Find the probability that the committee consists of at least 1 girl.",
+       "answer": "$1-\\frac{C^6_3}{120}=1-\\frac{20}{120}=\\frac{5}{6}$ (1A)"
+      },
+      {
+       "label": "(d)",
+       "marks": 2,
+       "text": "Given that the committee consists of at least 1 girl, find the probability that it consists of exactly 2 girls.",
+       "answer": "$\\frac{36}{100}$ (1M)\n$=\\frac{9}{25}$ (1A)"
+      }
+     ],
+     "id": "2026-12-01-q11"
+    }
+   ]
+  }
+ ],
+ "answerNote": "Q1–8 are verbatim HKDSE 2017 CP Paper 2 questions; their answer letters are worked out here (推导答案, derived), not copied from the official answer key. Q9–11 are 原创, with 推导答案."
+}
