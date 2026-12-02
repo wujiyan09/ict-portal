@@ -1,0 +1,311 @@
+{
+ "v": 1,
+ "date": "2026-12-02",
+ "subject": "Physics",
+ "title": "Physics 每日练习卷",
+ "scope": "Mixed revision: Heat & Gases (specific/latent heat, internal energy, gas laws, kinetic theory) · Force & Motion · Waves",
+ "minutes": 30,
+ "marks": 25,
+ "scratch": true,
+ "keyPoints": [
+  "**Specific heat & mixing:** $Q = mc\\Delta T$. Heat lost by hot body = heat gained by cold body (no heat loss).",
+  "**Latent heat & internal energy:** $Q = m\\ell$ at constant temperature. During melting/boiling, energy goes into molecular PE (KE unchanged). On a temperature–time graph at the same heating rate: higher plateau = higher melting point; longer plateau = larger $\\ell$.",
+  "**Ice in water:** first check whether the water can supply $m_{ice}\\ell_f$ before reaching 0 °C; if yes, all ice melts and the leftover heat warms the whole mixture.",
+  "**Gas laws:** $\\frac{p_1V_1}{T_1} = \\frac{p_2V_2}{T_2}$ with $T$ in kelvin ($T = \\theta + 273$).",
+  "**Kinetic theory:** $E_K = \\frac{3}{2}\\frac{R}{N_A}T$, so $c_{r.m.s.} \\propto \\sqrt{T}$. Higher $T$ → faster molecules → more frequent and harder collisions with the wall → higher pressure.",
+  "**Kinematics:** $v = u + at$, $s = ut + \\frac{1}{2}at^2$, $v^2 = u^2 + 2as$. Stopping distance = thinking distance ($ut_{reaction}$) + braking distance ($\\frac{u^2}{2a}$).",
+  "**Newton's 2nd law & work:** $F = ma$; work done by braking force = loss in KE $= \\frac{1}{2}mv^2$.",
+  "**Waves:** $v = f\\lambda$, $T = \\frac{1}{f}$. Speed depends on the medium; frequency depends on the source and does not change when the wave enters a new medium."
+ ],
+ "examples": [
+  {
+   "title": "例 1（混合 / mixing）",
+   "question": "0.20 kg of water at 90 °C is mixed with 0.30 kg of water at 20 °C. Find the final temperature (no heat loss).",
+   "solution": "$0.20c(90 - T) = 0.30c(T - 20)$\n$18 - 0.2T = 0.3T - 6 \\Rightarrow T = 48$ °C"
+  },
+  {
+   "title": "例 2（冰放入水 / ice in water）",
+   "question": "0.10 kg of ice at 0 °C is put into 0.50 kg of water at 40 °C. Find the final temperature. ($\\ell_f = 3.34 \\times 10^5$ J kg⁻¹, $c_w = 4200$ J kg⁻¹ °C⁻¹)",
+   "solution": "Heat to melt ice $= 0.10 \\times 3.34 \\times 10^5 = 33\\,400$ J\nHeat water gives cooling to 0 °C $= 0.50 \\times 4200 \\times 40 = 84\\,000$ J > 33 400 J, so all ice melts.\nLeftover $= 50\\,600$ J warms 0.60 kg from 0 °C:\n$$T = \\frac{50600}{0.60 \\times 4200} = 20.1\\ ^\\circ\\text{C}$$"
+  },
+  {
+   "title": "例 3（气体定律与 $c_{r.m.s.}$）",
+   "question": "A fixed mass of ideal gas at $2.0 \\times 10^5$ Pa and 27 °C is compressed to one third of its volume and heated to 127 °C. (a) Find the new pressure. (b) Find $\\frac{c_{r.m.s.}\\text{ at }127^\\circ\\text{C}}{c_{r.m.s.}\\text{ at }27^\\circ\\text{C}}$.",
+   "solution": "(a) $p_2 = p_1 \\times \\frac{V_1}{V_2} \\times \\frac{T_2}{T_1} = 2.0 \\times 10^5 \\times 3 \\times \\frac{400}{300} = 8.0 \\times 10^5$ Pa\n(b) $c_{r.m.s.} \\propto \\sqrt{T}$: ratio $= \\sqrt{\\frac{400}{300}} = 1.15$"
+  },
+  {
+   "title": "例 4（运动学 / kinematics）",
+   "question": "(a) A ball is released from rest. Images are taken every 0.10 s; the ball has fallen 19.6 cm at the third image (t = 0.20 s). Estimate g. (b) A car at 20 m s⁻¹: reaction time 0.5 s, then deceleration 4 m s⁻². Find the stopping distance.",
+   "solution": "(a) $s = \\frac{1}{2}gt^2 \\Rightarrow 0.196 = \\frac{1}{2}g(0.20)^2 \\Rightarrow g = 9.8$ m s⁻²\n(b) Thinking $= 20 \\times 0.5 = 10$ m; braking $= \\frac{20^2}{2 \\times 4} = 50$ m; total $= 60$ m"
+  },
+  {
+   "title": "例 5（波 / waves）",
+   "question": "A wave of frequency 5.0 Hz has wavelength 0.80 m. It enters a medium where its speed is 2.0 m s⁻¹. Find its original speed and its new wavelength.",
+   "solution": "$v = f\\lambda = 5.0 \\times 0.80 = 4.0$ m s⁻¹\nFrequency unchanged: $\\lambda' = \\frac{2.0}{5.0} = 0.40$ m"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Section A  Multiple choice (9 marks)",
+   "note": "Q1–6: HKDSE 2017 Physics Paper 1A, official wording. Q7–9: 原创.",
+   "questions": [
+    {
+     "id": "2026-12-02-q1",
+     "n": "1",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2017 Paper 1A Q1",
+     "stem": "30 g of milk at 10°C is added to 120 g of coffee at 80°C. Assuming there is no heat loss to the surroundings, what is the final temperature of the mixture ?\nGiven: specific heat capacity of milk = 3800 J kg⁻¹ °C⁻¹\nspecific heat capacity of coffee = 4200 J kg⁻¹ °C⁻¹",
+     "options": [
+      "64.8°C",
+      "65.2°C",
+      "66.0°C",
+      "67.1°C"
+     ],
+     "answer": "D",
+     "solution": "Official key: D. (Working, 推导: $0.030(3800)(T-10) = 0.120(4200)(80-T) \\Rightarrow T = 67.1$ °C)",
+     "official": true
+    },
+    {
+     "id": "2026-12-02-q2",
+     "n": "2",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2017 Paper 1A Q2",
+     "stem": "Same mass of solids P and Q are heated at the same rate. The temperature-time graphs of the two substances are shown below.\nWhich of the following comparisons about their melting points and specific latent heats of fusion is correct ?\n| | higher melting point | larger specific latent heat of fusion |\n|---|---|---|\n| A. | P | P |\n| B. | P | Q |\n| C. | Q | P |\n| D. | Q | Q |",
+     "options": [
+      "higher melting point: P; larger specific latent heat of fusion: P",
+      "higher melting point: P; larger specific latent heat of fusion: Q",
+      "higher melting point: Q; larger specific latent heat of fusion: P",
+      "higher melting point: Q; larger specific latent heat of fusion: Q"
+     ],
+     "answer": "C",
+     "solution": "Official key: C. (推导: Q's plateau is at a higher temperature → higher melting point; P's plateau lasts longer at the same heating rate → larger $\\ell_f$.)",
+     "figure": "2026-12-02-q2.png",
+     "official": true
+    },
+    {
+     "id": "2026-12-02-q3",
+     "n": "3",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2017 Paper 1A Q3",
+     "stem": "Which of the following statements about the internal energy of a substance are correct ?\n(1) When a solid melts, the latent heat of fusion absorbed becomes potential energy of the molecules in the substance.\n(2) When a vapour condenses, its internal energy decreases.\n(3) When a liquid evaporates, the internal energy of the remaining liquid increases.",
+     "options": [
+      "(1) and (2) only",
+      "(1) and (3) only",
+      "(2) and (3) only",
+      "(1), (2) and (3)"
+     ],
+     "answer": "A",
+     "solution": "Official key: A. (推导: evaporation removes the fastest molecules, so the remaining liquid cools and its internal energy decreases; (3) is wrong.)",
+     "official": true
+    },
+    {
+     "id": "2026-12-02-q4",
+     "n": "4",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2017 Paper 1A Q4",
+     "stem": "The pressure of a fixed mass of an ideal gas at 10°C is $2 \\times 10^5$ N m⁻². If the volume of the gas is reduced to half of its original volume and its temperature is increased to 100°C, what would the pressure be ?",
+     "options": [
+      "$1.00 \\times 10^5$ N m⁻²",
+      "$1.32 \\times 10^5$ N m⁻²",
+      "$4.00 \\times 10^5$ N m⁻²",
+      "$5.27 \\times 10^5$ N m⁻²"
+     ],
+     "answer": "D",
+     "solution": "Official key: D. (推导: $p = 2 \\times 10^5 \\times 2 \\times \\frac{373}{283} = 5.27 \\times 10^5$ N m⁻²)",
+     "official": true
+    },
+    {
+     "id": "2026-12-02-q5",
+     "n": "5",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2017 Paper 1A Q5",
+     "stem": "Which of the following statements about the motion of any two objects is correct ?",
+     "options": [
+      "The object that takes a shorter time to complete the same path must have greater average speed.",
+      "The object that travels a greater distance in 1 s must have greater average velocity.",
+      "The object with greater velocity must have greater acceleration.",
+      "If the two objects have the same acceleration, they must be moving in the same direction."
+     ],
+     "answer": "A",
+     "solution": "Official key: A. (推导: same path = same distance, so shorter time ⇒ greater average speed. Distance ≠ displacement, so B fails.)",
+     "official": true
+    },
+    {
+     "id": "2026-12-02-q6",
+     "n": "6",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2017 Paper 1A Q6",
+     "stem": "A block is released from rest on an inclined plane as shown. The inclined plane makes an angle of 30° to the horizontal. The block moves with uniform acceleration, and travels a distance of 1 m in the first 3 s. Determine the acceleration of the block.",
+     "options": [
+      "0.22 m s⁻²",
+      "0.33 m s⁻²",
+      "4.91 m s⁻²",
+      "Cannot be determined as the frictional force acting on the block is unknown."
+     ],
+     "answer": "A",
+     "solution": "Official key: A. (推导: $1 = \\frac{1}{2}a(3)^2 \\Rightarrow a = 0.22$ m s⁻²; kinematics alone is enough.)",
+     "figure": "2026-12-02-q6.png",
+     "official": true
+    },
+    {
+     "id": "2026-12-02-q7",
+     "n": "7",
+     "type": "mc",
+     "marks": 1,
+     "source": "原创",
+     "stem": "A sound wave of frequency 680 Hz travels from air into water. The speed of sound is 340 m s⁻¹ in air and 1500 m s⁻¹ in water. Which of the following is correct for the wave in water ?",
+     "options": [
+      "Frequency stays 680 Hz; wavelength becomes 2.21 m",
+      "Frequency becomes 3000 Hz; wavelength stays 0.50 m",
+      "Frequency stays 680 Hz; wavelength becomes 0.113 m",
+      "Frequency and wavelength both stay the same"
+     ],
+     "answer": "A",
+     "solution": "推导答案: frequency is set by the source; $\\lambda = \\frac{1500}{680} = 2.21$ m."
+    },
+    {
+     "id": "2026-12-02-q8",
+     "n": "8",
+     "type": "mc",
+     "marks": 1,
+     "source": "原创",
+     "stem": "A fixed mass of ideal gas has pressure $p$ at 27 °C. It is heated to 127 °C while its volume is doubled. What is the new pressure ?",
+     "options": [
+      "$\\frac{p}{2}$",
+      "$\\frac{2p}{3}$",
+      "$\\frac{4p}{3}$",
+      "$\\frac{8p}{3}$"
+     ],
+     "answer": "B",
+     "solution": "推导答案: $p_2 = p \\times \\frac{1}{2} \\times \\frac{400}{300} = \\frac{2p}{3}$."
+    },
+    {
+     "id": "2026-12-02-q9",
+     "n": "9",
+     "type": "mc",
+     "marks": 1,
+     "source": "原创",
+     "stem": "0.20 kg of ice at 0 °C is put into 1.0 kg of water at 30 °C in an insulated container. Find the final temperature. ($\\ell_f = 3.34 \\times 10^5$ J kg⁻¹, $c_w = 4200$ J kg⁻¹ °C⁻¹)",
+     "options": [
+      "0 °C",
+      "11.7 °C",
+      "13.3 °C",
+      "25.0 °C"
+     ],
+     "answer": "B",
+     "solution": "推导答案: melt ice: 66 800 J; water to 0 °C gives 126 000 J, so all melts. Leftover 59 200 J: $T = \\frac{59200}{1.2 \\times 4200} = 11.7$ °C."
+    }
+   ]
+  },
+  {
+   "title": "Section B  Structured questions (16 marks)",
+   "note": "Q10–11: HKDSE 2017 Physics Paper 1B, official wording. Q12–13: 原创.",
+   "questions": [
+    {
+     "id": "2026-12-02-q10",
+     "n": "10",
+     "type": "written",
+     "marks": 4,
+     "source": "HKDSE 2017 Paper 1B Q3",
+     "official": true,
+     "stem": "The average kinetic energy of one monatomic gas molecule at temperature $T$ is given by\n$$E_K = \\frac{3}{2}\\left(\\frac{R}{N_A}\\right)T,$$\nwhere $R$ is the universal gas constant and $N_A$ is the Avogadro constant. A monatomic gas is heated from 300 K to 350 K under fixed volume.",
+     "parts": [
+      {
+       "label": "(a)",
+       "marks": 2,
+       "text": "Estimate the ratio of the root-mean-square speed ($c_{r.m.s.}$) of the gas molecules at the two temperatures ($\\frac{c_{r.m.s.}\\text{ at }350\\text{ K}}{c_{r.m.s.}\\text{ at }300\\text{ K}}$).",
+       "answer": "$\\frac{(c_{rms})_f}{c_{rms}} = \\sqrt{\\frac{T_f}{T}}$ [1M]\n$= \\sqrt{\\frac{350}{300}} = 1.08$ [1A]"
+      },
+      {
+       "label": "(b)",
+       "marks": 2,
+       "text": "Thus, using kinetic theory, explain why the gas pressure would increase.",
+       "answer": "The speed of the gas molecules increases. [1A] They collide more frequently and violently with the wall of the container. [1A] Thus, the pressure increases."
+      }
+     ]
+    },
+    {
+     "id": "2026-12-02-q11",
+     "n": "11",
+     "type": "written",
+     "marks": 2,
+     "source": "HKDSE 2017 Paper 1B Q4(a)(i)",
+     "official": true,
+     "figure": "2026-12-02-q11.png",
+     "stem": "A steel ball bearing is released from rest at time $t$ = 0. A stroboscopic photo is taken at 0.05 s time intervals. The results are shown in Figure 4.1 (images at 0, 1.3 cm, 4.9 cm and 11.0 cm). Neglect air resistance.",
+     "parts": [
+      {
+       "label": "(i)",
+       "marks": 2,
+       "text": "Estimate the acceleration due to gravity using the data in Figure 4.1.",
+       "answer": "By $s = ut + \\frac{1}{2}gt^2$: $0.11 = \\frac{1}{2}g(0.05 \\times 3)^2$ [1M]\n$g = 9.78$ m s⁻² [1A]"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-02-q12",
+     "n": "12",
+     "type": "written",
+     "marks": 5,
+     "source": "原创",
+     "stem": "A transverse wave travels to the right along a long rope at 2.4 m s⁻¹. The distance between two adjacent crests is 0.60 m. The amplitude is 5.0 cm.",
+     "parts": [
+      {
+       "label": "(a)",
+       "marks": 2,
+       "text": "Find the frequency and the period of the wave.",
+       "answer": "$f = \\frac{v}{\\lambda} = \\frac{2.4}{0.60} = 4.0$ Hz (1)\n$T = \\frac{1}{f} = 0.25$ s (1)"
+      },
+      {
+       "label": "(b)",
+       "marks": 1,
+       "text": "A particle P on the rope is at a crest at $t$ = 0. Find its displacement at $t$ = 0.375 s.",
+       "answer": "0.375 s = 1.5 T, so P is at a trough: displacement = −5.0 cm (1)"
+      },
+      {
+       "label": "(c)",
+       "marks": 2,
+       "text": "The source frequency is doubled. State and explain what happens to the wave speed and the wavelength on the same rope.",
+       "answer": "Speed unchanged, since it depends only on the medium (rope) (1)\nWavelength halves to 0.30 m since $\\lambda = \\frac{v}{f}$ (1)"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-02-q13",
+     "n": "13",
+     "type": "written",
+     "marks": 5,
+     "source": "原创",
+     "stem": "A car of mass 1200 kg moves at 25 m s⁻¹ on a level road. The driver sees a danger, reacts after 0.60 s, then brakes with a constant braking force of 6000 N until the car stops.",
+     "parts": [
+      {
+       "label": "(a)",
+       "marks": 1,
+       "text": "Find the deceleration of the car while braking.",
+       "answer": "$a = \\frac{F}{m} = \\frac{6000}{1200} = 5.0$ m s⁻² (1)"
+      },
+      {
+       "label": "(b)",
+       "marks": 3,
+       "text": "Find the total stopping distance.",
+       "answer": "Thinking distance $= 25 \\times 0.60 = 15$ m (1)\nBraking distance $= \\frac{25^2}{2 \\times 5.0} = 62.5$ m (1)\nTotal $= 77.5$ m (1)"
+      },
+      {
+       "label": "(c)",
+       "marks": 1,
+       "text": "Find the work done by the braking force.",
+       "answer": "$W = \\frac{1}{2}mv^2 = \\frac{1}{2}(1200)(25)^2 = 3.75 \\times 10^5$ J (1)"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "answerNote": "Q1–6: official HKEAA 2017 Paper 1A answer key (working shown is 推导). Q10–11: official HKEAA 2017 Paper 1B marking scheme. Q7–9, Q12–13 (原创): 推导答案 (derived)."
+}
