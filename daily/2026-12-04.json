@@ -1,0 +1,282 @@
+{
+ "v": 1,
+ "date": "2026-12-04",
+ "subject": "Chemistry",
+ "title": "Chemistry 每日练习卷",
+ "scope": "S4–S5 revision: electrolysis, preferential discharge, electroplating, redox mole ratio, fuel cells, E.C.S.",
+ "minutes": 30,
+ "marks": 25,
+ "scratch": true,
+ "keyPoints": [
+  "**E.C.S. direction:** the higher a metal, the stronger a reducing agent; the lower a metal ion (e.g. Ag⁺, Cu²⁺), the stronger an oxidising agent.",
+  "**Preferential discharge (aqueous):** depends on (1) position in the E.C.S., (2) concentration, (3) electrode type. Always name what is compared: \"Cl⁻ is discharged in preference to OH⁻ because [Cl⁻] ≫ [OH⁻]\".",
+  "**Common electrode equations:** 4OH⁻ → O₂ + 2H₂O + 4e⁻; 2Cl⁻ → Cl₂ + 2e⁻; 2H⁺ + 2e⁻ → H₂; Cu²⁺ + 2e⁻ → Cu; Cu → Cu²⁺ + 2e⁻ (copper anode).",
+  "**Observation answers:** colour change \"from … to …\"; gas bubbles + colour; electrode becomes thinner / reddish brown solid deposited.",
+  "**Electroplating:** object = cathode, plating metal = anode, electrolyte contains ions of the plating metal; [Cu²⁺] stays the same, so no observable change in the solution.",
+  "**Electrons and moles:** $n(e^-) = N/L$ ($L = 6.02 \\times 10^{23}$); Cu²⁺ + 2e⁻ → Cu so $n(\\text{Cu}) = n(e^-)/2$; Cl₂ and H₂ need 2 mol e⁻ per mol, O₂ needs 4.",
+  "**Alkaline fuel cell:** anode H₂ + 2OH⁻ → 2H₂O + 2e⁻; cathode O₂ + 2H₂O + 4e⁻ → 4OH⁻.",
+  "**Oxidation number / redox ratio:** sum of O.N. = charge; mole ratio from balancing electrons lost = electrons gained."
+ ],
+ "examples": [
+  {
+   "title": "例题 1（oxidation number + electrode MC）",
+   "question": "In the electrolysis of molten MgCl₂, what is the O.N. of Mg in MgCl₂, and at which electrode is Mg formed?",
+   "solution": "Cl = −1, so Mg = +2.\nMg²⁺ + 2e⁻ → Mg is reduction, which happens at the cathode."
+  },
+  {
+   "title": "例题 2（electrolysis product MC）",
+   "question": "Dilute H₂SO₄(aq) is electrolysed with platinum electrodes. What forms at each electrode?",
+   "solution": "Cathode: H⁺ is the only cation: 2H⁺ + 2e⁻ → H₂.\nAnode: OH⁻ is discharged in preference to SO₄²⁻ (E.C.S.): 4OH⁻ → O₂ + 2H₂O + 4e⁻.\nSo H₂ at the cathode and O₂ at the anode (volume ratio 2 : 1)."
+  },
+  {
+   "title": "例题 3（redox mole ratio MC）",
+   "question": "How many moles of Fe²⁺ are oxidised by 0.0100 mol of MnO₄⁻ in acid? (MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O; Fe²⁺ → Fe³⁺ + e⁻)",
+   "solution": "Each MnO₄⁻ gains 5e⁻, each Fe²⁺ loses 1e⁻.\n$n(\\text{Fe}^{2+}) = 5 \\times 0.0100 = 0.0500$ mol."
+  },
+  {
+   "title": "例题 4（E.C.S. MC）",
+   "question": "Which is the strongest reducing agent: Na, Zn, Cu or Ag?",
+   "solution": "Reducing power goes down the E.C.S. Na is highest, so Na is the strongest reducing agent."
+  },
+  {
+   "title": "例题 5（electroplating structured）",
+   "question": "Silver is plated onto a brass key. State the anode, the cathode and the electrolyte, and write the cathode half equation.",
+   "solution": "Anode: silver; cathode: the key (connected to the negative terminal); electrolyte: AgNO₃(aq).\nAg⁺ + e⁻ → Ag"
+  },
+  {
+   "title": "例题 6（preferential discharge, full answer）",
+   "question": "Concentrated KBr(aq) is electrolysed with carbon electrodes. Explain the anode product.",
+   "solution": "Br⁻ and OH⁻ both move to the anode.\nBr⁻ is discharged in preference to OH⁻ because [Br⁻] ≫ [OH⁻].\n2Br⁻ → Br₂ + 2e⁻; the solution near the anode turns from colourless to yellow/orange."
+  },
+  {
+   "title": "例题 7（electrons → mass / gas volume）",
+   "question": "$3.01 \\times 10^{22}$ electrons pass during electrolysis of CuSO₄(aq) with copper electrodes. Mass of Cu deposited? (Cu = 63.5)",
+   "solution": "$n(e^-) = 3.01\\times10^{22}/6.02\\times10^{23} = 0.0500$ mol\n$n(\\text{Cu}) = 0.0500/2 = 0.0250$ mol\nmass $= 0.0250 \\times 63.5 = 1.59$ g"
+  },
+  {
+   "title": "例题 8（fuel cell equations）",
+   "question": "A methane fuel cell runs in acid. Write the cathode half equation and say what the electrons do in the external circuit.",
+   "solution": "Cathode: O₂ + 4H⁺ + 4e⁻ → 2H₂O.\nElectrons flow from the anode (where CH₄ is oxidised) through the external circuit to the cathode."
+  }
+ ],
+ "sections": [
+  {
+   "title": "Section A: MC (1 mark each, 5 marks)",
+   "note": "Q1–3 HKDSE past papers (verbatim, via school \"Redox past paper by question type\"); Q4–5 原创.",
+   "questions": [
+    {
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2013 P1A Q17",
+     "official": true,
+     "stem": "Potassium peroxodisulphate (K₂S₂O₈) can be obtained from the electrolysis of a saturated solution of potassium hydrogensulphate (KHSO₄). Which of the following correctly describes the oxidation number of sulphur in KHSO₄, and the electrode at which K₂S₂O₈ is produced during the electrolysis?",
+     "options": [
+      "O.N. of S: +6; electrode: Anode",
+      "O.N. of S: +6; electrode: Cathode",
+      "O.N. of S: +4; electrode: Anode",
+      "O.N. of S: +4; electrode: Cathode"
+     ],
+     "answer": "A",
+     "solution": "KHSO₄: (+1) + (+1) + x + 4(−2) = 0, so x = +6. 2HSO₄⁻ → S₂O₈²⁻ + 2H⁺ + 2e⁻ loses electrons (the peroxide O goes from −2 to −1), so it is an oxidation and happens at the anode.",
+     "id": "2026-12-04-q1",
+     "n": "1"
+    },
+    {
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2022 P1A Q11",
+     "official": true,
+     "stem": "In the electrolysis of 1.0 M CuSO₄(aq), copper cathode and carbon anode are used. Which of the following combinations is correct?",
+     "options": [
+      "Cathode: Copper dissolves; Anode: Oxygen is formed",
+      "Cathode: Copper dissolves; Anode: Sulphur dioxide is formed",
+      "Cathode: Copper is deposited; Anode: Oxygen is formed",
+      "Cathode: Copper is deposited; Anode: Sulphur dioxide is formed"
+     ],
+     "answer": "C",
+     "solution": "Cathode: Cu²⁺ + 2e⁻ → Cu (copper deposited). Carbon anode is inert, OH⁻ is discharged in preference to SO₄²⁻: 4OH⁻ → O₂ + 2H₂O + 4e⁻.",
+     "id": "2026-12-04-q2",
+     "n": "2"
+    },
+    {
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2020 P1A Q12",
+     "official": true,
+     "stem": "Refer to the following half equations:\nC₂O₄²⁻(aq) → 2CO₂(g) + 2e⁻\nMnO₄⁻(aq) + 8H⁺(aq) + 5e⁻ → Mn²⁺(aq) + 4H₂O(l)\nWhat is the minimum volume of 0.010 M acidified KMnO₄(aq) required to completely oxidise 15.00 cm³ of 0.020 M Na₂C₂O₄(aq)?",
+     "options": [
+      "6.00 cm³",
+      "12.00 cm³",
+      "15.00 cm³",
+      "75.00 cm³"
+     ],
+     "answer": "B",
+     "solution": "$n(\\text{C}_2\\text{O}_4^{2-}) = 0.020 \\times 0.01500 = 3.0 \\times 10^{-4}$ mol. MnO₄⁻ : C₂O₄²⁻ = 2 : 5, so $n(\\text{MnO}_4^-) = 1.2 \\times 10^{-4}$ mol; $V = 1.2\\times10^{-4}/0.010 = 0.0120$ dm³ = 12.00 cm³.",
+     "id": "2026-12-04-q3",
+     "n": "3"
+    },
+    {
+     "type": "mc",
+     "marks": 1,
+     "source": "原创",
+     "stem": "Part of the electrochemical series is: K > Mg > Zn > Fe > Cu > Ag. Which of the following ions is the STRONGEST oxidising agent?",
+     "options": [
+      "K⁺(aq)",
+      "Zn²⁺(aq)",
+      "Cu²⁺(aq)",
+      "Ag⁺(aq)"
+     ],
+     "answer": "D",
+     "solution": "The lower the metal in the E.C.S., the more easily its ion gains electrons. Ag is lowest, so Ag⁺ is the strongest oxidising agent. (K is the strongest reducing agent: do not read the series the wrong way round.)",
+     "id": "2026-12-04-q4",
+     "n": "4"
+    },
+    {
+     "type": "mc",
+     "marks": 1,
+     "source": "原创",
+     "stem": "Very dilute NaCl(aq) is electrolysed using carbon electrodes. Which of the following correctly states the main product at the anode and the reason?",
+     "options": [
+      "Cl₂, because [Cl⁻] is higher than [OH⁻]",
+      "O₂, because OH⁻ is preferentially discharged over Cl⁻ as the concentration effect is small",
+      "Cl₂, because Cl⁻ is lower than OH⁻ in the E.C.S.",
+      "H₂, because H⁺ is discharged in preference to Na⁺"
+     ],
+     "answer": "B",
+     "solution": "In very dilute NaCl(aq), [Cl⁻] is too low for the concentration effect to matter, so the E.C.S. position decides: OH⁻ is discharged in preference to Cl⁻. 4OH⁻ → O₂ + 2H₂O + 4e⁻. (H₂ forms at the cathode, not the anode.)",
+     "id": "2026-12-04-q5",
+     "n": "5"
+    }
+   ]
+  },
+  {
+   "title": "Section B: Structured (20 marks)",
+   "note": "Q6 HKDSE 2015 P1B Q7 (verbatim, official marking scheme); Q7–8 原创, targeting UT3 weak points.",
+   "questions": [
+    {
+     "type": "written",
+     "marks": 8,
+     "source": "HKDSE 2015 P1B Q7",
+     "official": true,
+     "figure": "2026-12-04-q6.png",
+     "stem": "Refer to the set-up for electroplating an object shown in the diagram below.",
+     "parts": [
+      {
+       "label": "(a)",
+       "marks": 1,
+       "text": "Explain why oily dirts on the object should be removed before electroplating.",
+       "answer": "Oily dirt hinders the conduction of electricity / hinders the plating of copper on the object (or a specific result, e.g. the copper layer will easily flake off / the surface will not be smooth). (1)"
+      },
+      {
+       "label": "(b)",
+       "marks": 1,
+       "text": "Copper(II) sulphate is an electrolyte. What is meant by the term 'electrolyte'?",
+       "answer": "A compound that conducts electricity when molten or dissolved in water / consists of mobile ions when molten or in water, and is decomposed by electricity. (1)"
+      },
+      {
+       "label": "(c)",
+       "marks": 1,
+       "text": "List ALL the ions existing in the solution.",
+       "answer": "Cu²⁺, SO₄²⁻, H⁺, OH⁻ (1)"
+      },
+      {
+       "label": "(d)",
+       "marks": 1,
+       "text": "Explain why copper(II) ions are preferentially discharged during the electroplating process.",
+       "answer": "Cu²⁺ has a higher oxidising power than H⁺ / Cu²⁺ is lower than H⁺ in the E.C.S. / Cu²⁺ is reduced more readily than H⁺. (1)"
+      },
+      {
+       "label": "(e)",
+       "marks": 1,
+       "text": "Write the half equation of the change that occurs at the anode.",
+       "answer": "Cu → Cu²⁺ + 2e⁻ (1)"
+      },
+      {
+       "label": "(f)",
+       "marks": 1,
+       "text": "State the observable change, if any, in the solution during the electroplating process.",
+       "answer": "No observable change (NOT accepted: \"no reaction\"). (1)"
+      },
+      {
+       "label": "(g)",
+       "marks": 2,
+       "text": "It is known that $2.28 \\times 10^{22}$ electrons have passed through the external circuit during the electroplating process. Calculate the mass of copper that would theoretically be plated on the object.\n(Relative atomic mass: Cu = 63.5; Avogadro's constant = $6.02 \\times 10^{23}$ mol⁻¹)",
+       "answer": "$n(e^-) = 2.28 \\times 10^{22} / 6.02 \\times 10^{23} = 0.0379$ mol (1)\nmass of Cu $= 0.0379 \\times 63.5 / 2 = 1.20$ g (1) (accept 1.20–1.21 g)"
+      }
+     ],
+     "id": "2026-12-04-q6",
+     "n": "6"
+    },
+    {
+     "type": "written",
+     "marks": 7,
+     "source": "原创",
+     "stem": "Concentrated NaCl(aq) containing a few drops of universal indicator is electrolysed using carbon electrodes. The solution is green at the start.",
+     "parts": [
+      {
+       "label": "(a)",
+       "marks": 2,
+       "text": "Write the half equation at the anode, and explain why this ion is discharged.",
+       "answer": "2Cl⁻ → Cl₂ + 2e⁻ (1)\nCl⁻ is discharged in preference to OH⁻ because [Cl⁻] ≫ [OH⁻] (must name OH⁻ and the concentration reason). (1)"
+      },
+      {
+       "label": "(b)",
+       "marks": 1,
+       "text": "Write the half equation at the cathode.",
+       "answer": "2H⁺ + 2e⁻ → H₂ (accept 2H₂O + 2e⁻ → H₂ + 2OH⁻) (1)"
+      },
+      {
+       "label": "(c)",
+       "marks": 2,
+       "text": "State the colour change of the solution around the cathode, and explain it.",
+       "answer": "From green to blue / purple (must use \"from … to …\"). (1)\nH⁺ is removed, so [OH⁻] > [H⁺] and the solution becomes alkaline; Na⁺ is not discharged. (1)"
+      },
+      {
+       "label": "(d)",
+       "marks": 2,
+       "text": "0.0300 mol of electrons pass through the circuit. Calculate the volume of gas formed at the anode at room temperature and pressure. (Molar volume at r.t.p. = 24.0 dm³)",
+       "answer": "$n(\\text{Cl}_2) = 0.0300 / 2 = 0.0150$ mol (1)\n$V = 0.0150 \\times 24.0 = 0.360$ dm³ (1)"
+      }
+     ],
+     "id": "2026-12-04-q7",
+     "n": "7"
+    },
+    {
+     "type": "written",
+     "marks": 5,
+     "source": "原创",
+     "stem": "A hydrogen–oxygen fuel cell uses concentrated KOH(aq) as the electrolyte and porous nickel electrodes.",
+     "parts": [
+      {
+       "label": "(a)",
+       "marks": 2,
+       "text": "Write the half equation at each electrode.",
+       "answer": "Anode: H₂ + 2OH⁻ → 2H₂O + 2e⁻ (1)\nCathode: O₂ + 2H₂O + 4e⁻ → 4OH⁻ (1)"
+      },
+      {
+       "label": "(b)",
+       "marks": 1,
+       "text": "The concentration of KOH(aq) decreases slowly while the cell works. Explain.",
+       "answer": "Overall 2H₂ + O₂ → 2H₂O: water is formed and dilutes the KOH(aq) (OH⁻ used at the anode is regenerated at the cathode). (1)"
+      },
+      {
+       "label": "(c)",
+       "marks": 1,
+       "text": "Besides speeding up the reaction, state one other function of the nickel electrodes.",
+       "answer": "They conduct electricity / are porous so the gases can diffuse to meet the electrolyte. (1)"
+      },
+      {
+       "label": "(d)",
+       "marks": 1,
+       "text": "State one advantage of a car powered by this fuel cell over a petrol car, in terms of emissions.",
+       "answer": "The only product is water: no CO₂ / CO / NOₓ / unburnt hydrocarbons are emitted. (1)"
+      }
+     ],
+     "id": "2026-12-04-q8",
+     "n": "8"
+    }
+   ]
+  }
+ ],
+ "answerNote": "Q6 answers follow the official HKEAA marking scheme. MC keys for Q1–3 and all answers for Q4–5, Q7–8 are 推导答案 (derived)."
+}
