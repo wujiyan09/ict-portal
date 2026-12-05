@@ -1,0 +1,371 @@
+{
+ "v": 1,
+ "date": "2026-12-05",
+ "subject": "ICT",
+ "title": "ICT 每日练习",
+ "scope": "S4 至今（不含 PHP）：数据表示、电脑系统、网络、算法、资讯伦理、选修 A 数据库",
+ "minutes": 30,
+ "marks": 30,
+ "scratch": false,
+ "keyPoints": [
+  "**Verification vs validation:** verification = data entered/copied correctly (double entry, proofreading); validation = data reasonable (type, range, presence, format, check digit).",
+  "**Compression:** JPG/MP3/MP4/ZIP are already compressed, so zipping them barely shrinks them; text/HTML/DOC compress well.",
+  "**Two's complement (8-bit):** negative $= $ invert bits of the positive value, then add 1. Range $-128$ to $127$.",
+  "**Hardware:** router links different networks; switch forwards within a LAN; SSD has no moving parts (small, light, fast); fetch–decode–execute uses registers (PC, MAR, MDR, IR).",
+  "**DNS:** turns a domain name into an IP address. Works by IP but not by URL → DNS problem.",
+  "**Boolean logic:** evaluate brackets first; TRUE OR anything = TRUE; anything AND FALSE = FALSE.",
+  "**Encryption:** stops intercepted data from being read; it does not stop interception or deletion.",
+  "**Keys:** primary key = unique, not null; foreign key = field that refers to another table's primary key.",
+  "**Normalisation:** remove repeating data. 3NF: every non-key field depends on the key, the whole key, and nothing but the key.",
+  "**SQL:** `SELECT ... FROM ... WHERE ... GROUP BY ... HAVING ... ORDER BY`; aggregate: COUNT, SUM, AVG, MAX, MIN; HAVING filters groups.",
+  "**Subnetting:** network address = IP AND mask; usable hosts $= 2^h - 2$."
+ ],
+ "examples": [
+  {
+   "title": "例 1（选择题：资料检查）",
+   "question": "网上表格要求输入出生日期，系统拒绝 31/02/2009。这是 verification 还是 validation？",
+   "solution": "Validation（合理性检查）：系统检查日期是否存在，不是检查有没有抄错。"
+  },
+  {
+   "title": "例 2（选择题：补码）",
+   "question": "写出 −20 的 8 位补码。",
+   "solution": "+20 = 0001 0100 → 取反 1110 1011 → 加 1 = 1110 1100。"
+  },
+  {
+   "title": "例 3（选择题：子网）",
+   "question": "IP 10.0.0.150，掩码 255.255.255.224。求网络地址。",
+   "solution": "150 = 1001 0110，AND 1110 0000 = 1000 0000 = 128，网络地址 10.0.0.128；主机位 5，$2^5-2=30$ 部主机。"
+  },
+  {
+   "title": "例 4（结构题：SQL 输出）",
+   "question": "表 BOOK(ID, TYPE, PRICE)：(1,A,50) (2,B,30) (3,A,70) (4,B,20) (5,C,40)。写出 SELECT TYPE, AVG(PRICE) FROM BOOK GROUP BY TYPE HAVING AVG(PRICE) > 30 的输出。",
+   "solution": "A 组平均 60，B 组 25，C 组 40。HAVING 去掉 B。\n输出：A 60；C 40。"
+  },
+  {
+   "title": "例 5（结构题：正规化）",
+   "question": "表 LOAN(LOAN_ID, BOOK_ID, BOOK_TITLE, STU_ID) 有什么问题？怎样拆？",
+   "solution": "BOOK_TITLE 只依赖 BOOK_ID，同一书名重复储存，改书名要改多处（更新异常）。\n拆成 LOAN(LOAN_ID, BOOK_ID, STU_ID) 主键 LOAN_ID，BOOK(BOOK_ID, BOOK_TITLE) 主键 BOOK_ID；LOAN.BOOK_ID 是外键。"
+  },
+  {
+   "title": "例 6（结构题：文字解释）",
+   "question": "学校把学生成绩放上网让家长查看。写出一个保护资料的方法并说明它防止什么威胁。",
+   "solution": "设个人账户和密码，只让家长看自己子女的成绩 (1)，防止未经授权的人查看其他学生成绩（私隐外泄）(1)。答题要点：方法 + 对应威胁，各一分。"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Section A 选择题 · DSE 真题（每题 1 分，共 10 分）",
+   "note": "出处：HKDSE 2018 ICT 卷一 Section A，原文照录；答案为官方答案。",
+   "questions": [
+    {
+     "id": "2026-12-05-q1",
+     "n": "1",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2018 ICT Paper 1 Section A Q3",
+     "stem": "When changing the password of a school Intranet account, which of the following is an example of data verification?",
+     "options": [
+      "Input a new password twice.",
+      "Input a new password and a mobile phone number.",
+      "Input a new password that consists of at least one special character.",
+      "Input the old password and a new password."
+     ],
+     "answer": "A",
+     "solution": "官方答案 A。推导说明：Double entry (typing the same data twice) is verification; C is a validation rule."
+    },
+    {
+     "id": "2026-12-05-q2",
+     "n": "2",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2018 ICT Paper 1 Section A Q4",
+     "stem": "The file sizes of the following original files are all 1 MB. Under normal circumstances, after compressing them, which compressed file has the largest file size?",
+     "options": [
+      "testA.html → testA.zip",
+      "testB.doc → testB.zip",
+      "testC.txt → testC.zip",
+      "testD.jpg → testD.zip"
+     ],
+     "answer": "D",
+     "solution": "官方答案 D。推导说明：JPEG is already compressed, so zipping it barely reduces its size."
+    },
+    {
+     "id": "2026-12-05-q3",
+     "n": "3",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2018 ICT Paper 1 Section A Q9",
+     "stem": "Which of the following is the 8-bit two's complement representation of the decimal value -8?",
+     "options": [
+      "1000 1000",
+      "1111 1000",
+      "1000 0000",
+      "0000 1000"
+     ],
+     "answer": "B",
+     "solution": "官方答案 B。推导说明：+8 = 0000 1000; invert to 1111 0111 and add 1 to get 1111 1000."
+    },
+    {
+     "id": "2026-12-05-q4",
+     "n": "4",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2018 ICT Paper 1 Section A Q2",
+     "stem": "A database table PROD has seven records, as shown below:\n| PNAME | WEIGHT | PSTAT |\n|---|---|---|\n| SALT | 1 | A |\n| SUGAR | 1 | P |\n| SHAMPOO | 1 | P |\n| TOOTHPASTE | 3 | P |\n| ORANGE | 4 | S |\n| CHARCOAL | 5 | P |\n| NOODLES | 6 | S |\nWhat would be the output after executing the following SQL command?\n```\nSELECT MAX(WEIGHT) FROM PROD WHERE PSTAT <> 'S'\n```",
+     "options": [
+      "1",
+      "5",
+      "6",
+      "11"
+     ],
+     "answer": "B",
+     "solution": "官方答案 B。推导说明：Excluding PSTAT 'S' leaves weights 1,1,1,3,5; the maximum is 5."
+    },
+    {
+     "id": "2026-12-05-q5",
+     "n": "5",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2018 ICT Paper 1 Section A Q16",
+     "stem": "A router should be used to connect ________.",
+     "options": [
+      "two different networks",
+      "a printer and a local area network",
+      "two computers",
+      "a computer to a server"
+     ],
+     "answer": "A",
+     "solution": "官方答案 A。推导说明：A router forwards packets between different networks."
+    },
+    {
+     "id": "2026-12-05-q6",
+     "n": "6",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2018 ICT Paper 1 Section A Q18",
+     "stem": "Why is a solid state drive (SSD) commonly used in mobile devices instead of a hard disk drive?",
+     "options": [
+      "The physical size of a SSD is smaller.",
+      "The storage capacity of a SSD is smaller.",
+      "The data access rate of a SSD is lower.",
+      "Mobile devices do not support hard disk drives."
+     ],
+     "answer": "A",
+     "solution": "官方答案 A。推导说明：SSDs have no moving parts and are small and light, which suits mobile devices."
+    },
+    {
+     "id": "2026-12-05-q7",
+     "n": "7",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2018 ICT Paper 1 Section A Q22",
+     "stem": "Which of the following statements about the fetch-decode-execute cycle in a CPU is correct?",
+     "options": [
+      "Registers are used in the cycle.",
+      "The cycle is an assembly language program.",
+      "The sequence of the instructions in the cycle mainly depends on the CPU clock rate.",
+      "The cycle is mainly used to perform arithmetic operations."
+     ],
+     "answer": "A",
+     "solution": "官方答案 A。推导说明：The cycle uses registers such as the PC, MAR, MDR and IR."
+    },
+    {
+     "id": "2026-12-05-q8",
+     "n": "8",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2018 ICT Paper 1 Section A Q27",
+     "stem": "Amy can browse the web site of ABC School through its IP address, but not its URL. What is the possible reason for this?",
+     "options": [
+      "The corresponding web pages have not been uploaded onto the web server.",
+      "The domain name system (DNS) server is temporarily out of service.",
+      "The browser in use is not the latest version.",
+      "Some plug-ins for the browser in use have not been installed."
+     ],
+     "answer": "B",
+     "solution": "官方答案 B。推导说明：The site works by IP, so only the name-to-IP lookup (DNS) is failing."
+    },
+    {
+     "id": "2026-12-05-q9",
+     "n": "9",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2018 ICT Paper 1 Section A Q33",
+     "stem": "Suppose that X = 1, Y = 2 and Z = 3. Which of the following Boolean expressions is 'true'?",
+     "options": [
+      "((X = 1) AND (Y > -2)) AND (Z > 3)",
+      "((X = 1) AND (Y > -2)) OR (Z > 3)",
+      "((X = 1) OR (Y > -2)) AND (Z > 3)",
+      "(X = 1) AND ((Y > -2) AND (Z > 3))"
+     ],
+     "answer": "B",
+     "solution": "官方答案 B。推导说明：Z > 3 is false, so only the expression joined by OR to Z > 3 can be true: true OR false = true."
+    },
+    {
+     "id": "2026-12-05-q10",
+     "n": "10",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2018 ICT Paper 1 Section A Q38",
+     "stem": "What is/are the major benefit(s) of using data encryption for transferring confidential information over the Internet?\n\n(1) Hackers cannot collect the encrypted data easily.\n(2) Hackers cannot read the confidential information easily.\n(3) Hackers cannot delete the confidential information easily.",
+     "options": [
+      "(1) only",
+      "(2) only",
+      "(1) and (3) only",
+      "(2) and (3) only"
+     ],
+     "answer": "B",
+     "solution": "官方答案 B。推导说明：Encryption stops data being read, not intercepted or deleted."
+    }
+   ]
+  },
+  {
+   "title": "Section B 选择题 · 原创（每题 1 分，共 3 分）",
+   "note": "出处：原创，按 DSE 卷一风格编写（数据库、子网）。",
+   "questions": [
+    {
+     "id": "2026-12-05-q11",
+     "n": "11",
+     "type": "mc",
+     "marks": 1,
+     "source": "原创",
+     "stem": "In a relational database, which of the following is the main purpose of a foreign key?",
+     "options": [
+      "To make every record in a table unique.",
+      "To link a record in one table to a record in another table.",
+      "To speed up sorting of a table.",
+      "To encrypt sensitive fields."
+     ],
+     "answer": "B",
+     "solution": "推导答案 B。外键引用另一表的主键，用来建立表与表之间的关系；令记录唯一的是主键。"
+    },
+    {
+     "id": "2026-12-05-q12",
+     "n": "12",
+     "type": "mc",
+     "marks": 1,
+     "source": "原创",
+     "stem": "A table ORDERS(ORDER_ID, CUST_ID, CUST_NAME, DATE) stores CUST_NAME, which depends only on CUST_ID. What is the main problem with this design?",
+     "options": [
+      "It cannot have a primary key.",
+      "It causes data redundancy and possible update anomalies.",
+      "It cannot be queried with SQL.",
+      "It uses too many data types."
+     ],
+     "answer": "B",
+     "solution": "推导答案 B。CUST_NAME 依赖非主键字段 CUST_ID（传递依赖），同一客户名重复储存，修改时容易不一致；应拆表以达到 3NF。"
+    },
+    {
+     "id": "2026-12-05-q13",
+     "n": "13",
+     "type": "mc",
+     "marks": 1,
+     "source": "原创",
+     "stem": "A host has IP address 192.168.5.77 and subnet mask 255.255.255.192. What is its network address?",
+     "options": [
+      "192.168.5.0",
+      "192.168.5.64",
+      "192.168.5.77",
+      "192.168.5.127"
+     ],
+     "answer": "B",
+     "solution": "推导答案 B。77 = 0100 1101，AND 1100 0000 = 0100 0000 = 64，网络地址 192.168.5.64。"
+    }
+   ]
+  },
+  {
+   "title": "Section C 结构题 · DSE 真题（7 分）",
+   "note": "出处：HKDSE 2018 ICT 卷一 Section B 第 4 题 (a)–(c)，原文照录。",
+   "questions": [
+    {
+     "id": "2026-12-05-q14",
+     "n": "14",
+     "type": "written",
+     "marks": 7,
+     "source": "HKDSE 2018 ICT Paper 1 Section B Q4(a)–(c)",
+     "official": true,
+     "stem": "Ms Wong uses a database table ACT to store information on extra-curricular activities in her school. Suppose that ACT has the following five records:\n| CODE | NAME | TYPE | QUOTA | TEACHER |\n|---|---|---|---|---|\n| 10207 | English Club | A | 20 | John Ho |\n| 10102 | Chinese Club | A | 40 | Mary Li |\n| 20215 | Japanese Club | B | 10 | Peter Wong |\n| 44002 | Chess Club | B | 25 | Greg Li |\n| 40105 | Mathematics Club | A | 30 | Greg Li |",
+     "parts": [
+      {
+       "label": "(a)",
+       "marks": 1,
+       "text": "Explain why TEACHER cannot be a primary key for ACT. Use an example to illustrate your answer.",
+       "answer": "There are two identical teacher names (Greg Li) in the last two records. (1)"
+      },
+      {
+       "label": "(b)",
+       "marks": 2,
+       "text": "What is the output after executing the following SQL command?\n```\nSELECT TYPE, SUM(QUOTA) FROM ACT GROUP BY TYPE\n```",
+       "answer": "```\nA  90\nB  35\n```\n(1) SUM  (1) GROUP"
+      },
+      {
+       "label": "(c)(i)",
+       "marks": 1,
+       "text": "Ms Wong defines a rule in CODE for validation: the sum of the five digits of a value in CODE is divisible by 10.\nIn the five records, which value in CODE is invalid?",
+       "answer": "10102 (1)"
+      },
+      {
+       "label": "(c)(ii)",
+       "marks": 2,
+       "text": "QUOTA stores the quota for each activity. Suggest two validation checks on QUOTA.",
+       "answer": "Any two (1×2): Type check (character) / Range check / Presence check"
+      },
+      {
+       "label": "(c)(iii)",
+       "marks": 1,
+       "text": "Ms Wong finds that incorrect data can still be entered into the database table even when validation checks are applied. Suggest a way to improve the accuracy of the input data.",
+       "answer": "Double entry, printout for checking. / Verification (1)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Section D 结构题 · 原创（10 分）",
+   "note": "出处：原创，选修 A 数据库：正规化与 SQL。",
+   "questions": [
+    {
+     "id": "2026-12-05-q15",
+     "n": "15",
+     "type": "written",
+     "marks": 10,
+     "source": "原创",
+     "stem": "A school stores club membership in one table JOIN:\n\n| SID | SNAME | CLASS | CLUB_CODE | CLUB_NAME |\n|---|---|---|---|---|\n| 1001 | Amy Chan | 5A | C01 | Chess |\n| 1002 | Ben Lee | 5B | C02 | Robotics |\n| 1003 | Carol Ho | 5A | C01 | Chess |\n| 1004 | Dan Wu | 5C | C03 | Drama |",
+     "parts": [
+      {
+       "label": "(a)",
+       "marks": 2,
+       "text": "Give one problem of storing CLUB_NAME in this table, and suggest how to split JOIN into two tables (give each table's fields and primary key).",
+       "answer": "问题：同一 CLUB_NAME 重复储存，改名时要改多笔记录，容易不一致（数据冗余 / 更新异常）(1)\n拆表：STUDENT(SID, SNAME, CLASS, CLUB_CODE)，主键 SID；CLUB(CLUB_CODE, CLUB_NAME)，主键 CLUB_CODE (1)"
+      },
+      {
+       "label": "(b)",
+       "marks": 2,
+       "text": "After splitting, write an SQL command to list SNAME and CLUB_NAME of all students in class 5A.",
+       "answer": "```\nSELECT S.SNAME, C.CLUB_NAME\nFROM STUDENT S, CLUB C\nWHERE S.CLUB_CODE = C.CLUB_CODE AND S.CLASS = '5A'\n```\n(1) 正确连接条件 (1) WHERE CLASS = '5A'"
+      },
+      {
+       "label": "(c)",
+       "marks": 2,
+       "text": "Write an SQL command to show each CLUB_CODE and the number of students in it, only for clubs with at least 2 students.",
+       "answer": "```\nSELECT CLUB_CODE, COUNT(*)\nFROM STUDENT\nGROUP BY CLUB_CODE\nHAVING COUNT(*) >= 2\n```\n(1) COUNT + GROUP BY (1) HAVING"
+      },
+      {
+       "label": "(d)",
+       "marks": 1,
+       "text": "What is the output of the SQL command in (c) for the data above?",
+       "answer": "C01  2 (1)"
+      },
+      {
+       "label": "(e)",
+       "marks": 3,
+       "text": "The school web server holds this database. Students access it from home through the Internet. Suggest one measure to protect the data during transmission and one measure to control who can access the database. Explain one drawback of keeping all student records in one central database.",
+       "answer": "传输：用 HTTPS/SSL 加密 (1)\n存取控制：账户密码 / 按角色设定权限，例如学生只可读自己的记录 (1)\n坏处：一旦服务器被入侵或故障，所有记录同时外泄或无法使用（私隐风险 / 单点故障）(1)"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "answerNote": "Section A 与 Section C 为 HKEAA 官方答案 / 评分准则（选择题的说明为推导）；Section B 与 Section D 为原创题，答案为推导答案。"
+}
