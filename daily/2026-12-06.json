@@ -1,0 +1,287 @@
+{
+ "v": 1,
+ "date": "2026-12-06",
+ "subject": "Maths Core",
+ "title": "Maths Core 每日练习卷",
+ "scope": "S4 至 S5 Ch5–6（因式分解、恒等式、余式定理、判别式、不等式、变分、排列组合、概率）",
+ "minutes": 25,
+ "marks": 16,
+ "scratch": true,
+ "keyPoints": [
+  "**Difference of two squares:** $a^2-b^2=(a-b)(a+b)$; group a perfect square first, e.g. $b^2-2b+1=(b-1)^2$.",
+  "**Identities:** if two polynomials are identical, compare coefficients of each power of $x$.",
+  "**Remainder theorem:** remainder of $f(x)\\div(x-k)$ is $f(k)$; for $x+2$ use $f(-2)$.",
+  "**Discriminant:** for $ax^2+bx+c=0$, $\\Delta=b^2-4ac$; no real roots $\\Leftrightarrow \\Delta<0$. Move all terms to one side first.",
+  "**Compound inequalities:** 'and' = overlap; 'or' = union. Reverse the sign when dividing by a negative number.",
+  "**Joint variation:** '$z$ varies directly as $x$ and inversely as $y$' means $z=\\frac{kx}{y}$.",
+  "**Counting:** $n$ objects with one repeated $r$ times: $\\frac{n!}{r!}$ arrangements; 'next to each other' = bundle them, then multiply by internal arrangements; $C^n_r=\\frac{n!}{r!(n-r)!}$; 'at least one' = total $-$ none.",
+  "**Probability:** $P(E')=1-P(E)$; independent events multiply; $P(A\\mid B)=\\frac{P(A\\cap B)}{P(B)}$."
+ ],
+ "examples": [
+  {
+   "title": "例 1（平方差因式分解）",
+   "question": "因式分解 $x^2-y^2-6y-9$。",
+   "solution": "$y^2+6y+9=(y+3)^2$。\n原式 $=x^2-(y+3)^2=(x-y-3)(x+y+3)$。"
+  },
+  {
+   "title": "例 2（恒等式）",
+   "question": "若 $x^2+a(x-1)+b\\equiv(x+3)(x-1)$，求 $a,b$。",
+   "solution": "右边 $=x^2+2x-3$，左边 $=x^2+ax-a+b$。\n$a=2$；$-a+b=-3 \\Rightarrow b=-1$。"
+  },
+  {
+   "title": "例 3（余式定理）",
+   "question": "求 $g(x)=2x^3-x+5$ 除以 $x+1$ 的余数。",
+   "solution": "余数 $=g(-1)=-2+1+5=4$。"
+  },
+  {
+   "title": "例 4（判别式）",
+   "question": "若 $x^2+4x=k-1$ 有两个相等实根，求 $k$。",
+   "solution": "$x^2+4x+(1-k)=0$，$\\Delta=16-4(1-k)=0 \\Rightarrow 12+4k=0 \\Rightarrow k=-3$。"
+  },
+  {
+   "title": "例 5（复合不等式）",
+   "question": "解 $3-x\\le1$ 且 $2x-10<0$。",
+   "solution": "$3-x\\le1 \\Rightarrow x\\ge2$；$2x<10 \\Rightarrow x<5$。\n重叠：$2\\le x<5$。"
+  },
+  {
+   "title": "例 6（联变）",
+   "question": "$w$ 随 $u^2$ 正变、随 $v$ 反变。$u=2,v=3$ 时 $w=8$。求 $u=3,v=6$ 时的 $w$。",
+   "solution": "$w=\\frac{ku^2}{v}$：$8=\\frac{4k}{3} \\Rightarrow k=6$。\n$w=\\frac{6\\times9}{6}=9$。"
+  },
+  {
+   "title": "例 7（两袋抽球）",
+   "question": "甲袋有 1 红 2 白，乙袋有 2 红 1 蓝。各抽一球，求两球同色的概率。",
+   "solution": "只能同为红：$\\frac{1}{3}\\times\\frac{2}{3}=\\frac{2}{9}$。"
+  },
+  {
+   "title": "例 8（相邻排列）",
+   "question": "3 个男生和 3 个女生随机排成一行，求 3 个女生全部相邻的概率。",
+   "solution": "把 3 女生绑成一组：$4!\\times3!=144$。\n概率 $=\\frac{144}{6!}=\\frac{144}{720}=\\frac{1}{5}$。"
+  },
+  {
+   "title": "例 9（重复字母排列）",
+   "question": "用 LETTER 的全部字母可组成多少种排列？",
+   "solution": "6 个字母，E 两次、T 两次：$\\frac{6!}{2!\\,2!}=180$。"
+  },
+  {
+   "title": "例 10（至少一个）",
+   "question": "从 6 个数学学会成员和 3 个物理学会成员中选 3 人，至少有 1 个物理学会成员的选法有多少？",
+   "solution": "$C^9_3-C^6_3=84-20=64$。"
+  },
+  {
+   "title": "例 11（条件概率）",
+   "question": "掷两颗骰子。已知点数和不是 12，求两颗点数相同的概率。",
+   "solution": "$P(\\text{和}\\ne12)=\\frac{35}{36}$；相同且和不为 12：5 种，$\\frac{5}{36}$。\n所求 $=\\frac{5/36}{35/36}=\\frac{1}{7}$。"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Section A  真题（HKEAA Sample Paper）",
+   "note": "Q1–8: HKDSE Mathematics Compulsory Part Sample Paper, Paper 2, official wording",
+   "questions": [
+    {
+     "id": "2026-12-06-q1",
+     "n": "1",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE Mathematics CP Sample Paper, Paper 2 Q3",
+     "stem": "$a^2-b^2+2b-1=$",
+     "options": [
+      "$(a-b-1)(a+b-1)$",
+      "$(a-b-1)(a+b+1)$",
+      "$(a-b+1)(a+b-1)$",
+      "$(a-b+1)(a-b-1)$"
+     ],
+     "answer": "C",
+     "solution": "$a^2-(b^2-2b+1)=a^2-(b-1)^2=(a-b+1)(a+b-1)$。"
+    },
+    {
+     "id": "2026-12-06-q2",
+     "n": "2",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE Mathematics CP Sample Paper, Paper 2 Q4",
+     "stem": "Let $p$ and $q$ be constants. If $x^2+p(x+5)+q\\equiv(x-2)(x+5)$, then $q=$",
+     "options": [
+      "$-25$",
+      "$-10$",
+      "$3$",
+      "$5$"
+     ],
+     "answer": "A",
+     "solution": "右边 $=x^2+3x-10$；左边 $=x^2+px+5p+q$。\n比较 $x$ 项：$p=3$；常数项：$15+q=-10 \\Rightarrow q=-25$。"
+    },
+    {
+     "id": "2026-12-06-q3",
+     "n": "3",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE Mathematics CP Sample Paper, Paper 2 Q5",
+     "stem": "Let $f(x)=x^3+2x^2-7x+3$. When $f(x)$ is divided by $x+2$, the remainder is",
+     "options": [
+      "$3$",
+      "$5$",
+      "$17$",
+      "$33$"
+     ],
+     "answer": "C",
+     "solution": "余数 $=f(-2)=-8+8+14+3=17$。"
+    },
+    {
+     "id": "2026-12-06-q4",
+     "n": "4",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE Mathematics CP Sample Paper, Paper 2 Q7",
+     "stem": "Find the range of values of $k$ such that the quadratic equation $x^2-6x=2-k$ has no real roots.",
+     "options": [
+      "$k<-7$",
+      "$k>-7$",
+      "$k<11$",
+      "$k>11$"
+     ],
+     "answer": "D",
+     "solution": "$x^2-6x+(k-2)=0$，无实根：$\\Delta=36-4(k-2)<0 \\Rightarrow 44-4k<0 \\Rightarrow k>11$。"
+    },
+    {
+     "id": "2026-12-06-q5",
+     "n": "5",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE Mathematics CP Sample Paper, Paper 2 Q9",
+     "stem": "The solution of $5-2x<3$ and $4x+8>0$ is",
+     "options": [
+      "$x>-2$",
+      "$x>-1$",
+      "$x>1$",
+      "$-2<x<1$"
+     ],
+     "answer": "C",
+     "solution": "$5-2x<3 \\Rightarrow x>1$；$4x+8>0 \\Rightarrow x>-2$。“且”取重叠：$x>1$。"
+    },
+    {
+     "id": "2026-12-06-q6",
+     "n": "6",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE Mathematics CP Sample Paper, Paper 2 Q14",
+     "stem": "It is given that $z$ varies directly as $x$ and inversely as $y$. When $x=3$ and $y=4$, $z=18$. When $x=2$ and $z=8$, $y=$",
+     "options": [
+      "$1$",
+      "$3$",
+      "$6$",
+      "$9$"
+     ],
+     "answer": "C",
+     "solution": "设 $z=\\frac{kx}{y}$：$18=\\frac{3k}{4} \\Rightarrow k=24$。\n$8=\\frac{24\\times2}{y} \\Rightarrow y=6$。"
+    },
+    {
+     "id": "2026-12-06-q7",
+     "n": "7",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE Mathematics CP Sample Paper, Paper 2 Q43",
+     "stem": "Bag A contains 2 red balls, 3 green balls and 4 white balls while bag B contains 2 red balls, 3 green balls and 4 yellow balls. If one ball is drawn randomly from each bag, then the probability that the two balls drawn are of different colours is",
+     "options": [
+      "$\\frac{13}{81}$",
+      "$\\frac{29}{81}$",
+      "$\\frac{52}{81}$",
+      "$\\frac{68}{81}$"
+     ],
+     "answer": "D",
+     "solution": "同色只可能红或绿：$\\frac{2}{9}\\cdot\\frac{2}{9}+\\frac{3}{9}\\cdot\\frac{3}{9}=\\frac{13}{81}$。\n不同色 $=1-\\frac{13}{81}=\\frac{68}{81}$。"
+    },
+    {
+     "id": "2026-12-06-q8",
+     "n": "8",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE Mathematics CP Sample Paper, Paper 2 Q44",
+     "stem": "If 2 girls and 5 boys randomly form a queue, find the probability that the two girls are next to each other in the queue.",
+     "options": [
+      "$\\frac{1}{7}$",
+      "$\\frac{2}{7}$",
+      "$\\frac{6}{7}$",
+      "$\\frac{1}{21}$"
+     ],
+     "answer": "B",
+     "solution": "把两女生绑成一组：$6!\\times2!$ 种。\n概率 $=\\frac{6!\\times2}{7!}=\\frac{2}{7}$。"
+    }
+   ]
+  },
+  {
+   "title": "Section B  原创",
+   "note": "Q9–11 原创",
+   "questions": [
+    {
+     "id": "2026-12-06-q9",
+     "n": "9",
+     "type": "mc",
+     "marks": 1,
+     "source": "原创",
+     "stem": "How many different arrangements can be made using all the letters of the word SCHOOL?",
+     "options": [
+      "$120$",
+      "$360$",
+      "$720$",
+      "$180$"
+     ],
+     "answer": "B",
+     "solution": "6 个字母，O 重复 2 次：$\\frac{6!}{2!}=360$。"
+    },
+    {
+     "id": "2026-12-06-q10",
+     "n": "10",
+     "type": "mc",
+     "marks": 1,
+     "source": "原创",
+     "stem": "A committee of 4 members is to be formed from 5 boys and 4 girls. How many committees contain at least one girl?",
+     "options": [
+      "$121$",
+      "$126$",
+      "$120$",
+      "$116$"
+     ],
+     "answer": "A",
+     "solution": "总数 $C^9_4=126$，全男生 $C^5_4=5$。\n至少一女 $=126-5=121$。"
+    },
+    {
+     "id": "2026-12-06-q11",
+     "n": "11",
+     "type": "written",
+     "marks": 6,
+     "source": "原创",
+     "official": false,
+     "stem": "A box contains 4 red balls, 3 blue balls and 2 green balls. All the balls are different. Three balls are drawn randomly from the box at the same time.",
+     "parts": [
+      {
+       "label": "(a)",
+       "marks": 1,
+       "text": "How many different combinations of 3 balls are possible?",
+       "answer": "$C^9_3=84$ (1A)"
+      },
+      {
+       "label": "(b)",
+       "marks": 2,
+       "text": "Find the probability that the 3 balls are of the same colour.",
+       "answer": "同色：$C^4_3+C^3_3=4+1=5$ (1M)\n概率 $=\\frac{5}{84}$ (1A)"
+      },
+      {
+       "label": "(c)",
+       "marks": 1,
+       "text": "Find the probability that the 3 balls are of 3 different colours.",
+       "answer": "$\\frac{4\\times3\\times2}{84}=\\frac{24}{84}=\\frac{2}{7}$ (1A)"
+      },
+      {
+       "label": "(d)",
+       "marks": 2,
+       "text": "Given that the 3 balls are not all of the same colour, find the probability that they are of 3 different colours.",
+       "answer": "$P(\\text{not same})=1-\\frac{5}{84}=\\frac{79}{84}$ (1M)\n所求 $=\\frac{24/84}{79/84}=\\frac{24}{79}$ (1A)"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "answerNote": "Q1–8 are verbatim HKDSE Maths CP Sample Paper 2 questions; their answer letters and working are 推导答案 (derived), not copied from the official key. Q9–11 are 原创, with 推导答案."
+}
