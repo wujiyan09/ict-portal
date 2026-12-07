@@ -1,0 +1,330 @@
+{
+ "v": 1,
+ "date": "2026-12-07",
+ "subject": "Physics",
+ "title": "Physics 每日练习卷",
+ "scope": "Mixed revision: Heat & Gases (heat transfer, specific/latent heat, gas laws, kinetic theory) · Force & Motion (Newton's laws, kinematics, momentum, energy & power) · Waves",
+ "minutes": 30,
+ "marks": 27,
+ "scratch": true,
+ "keyPoints": [
+  "**Heat transfer:** Conduction rate depends on the material: a good conductor (tile) takes energy from your foot faster than an insulator (carpet), even at the same temperature.",
+  "**Specific heat & mixing:** $Q = mc\\Delta T$. Energy lost by hot body = energy gained by cold body (no heat loss).",
+  "**Latent heat:** $Q = m\\ell$ at constant temperature; with a heater of power $P$: $Pt = m\\ell$.",
+  "**Gas laws:** $pV$ = const (Boyle, fixed $T$); $\\frac{p_1V_1}{T_1} = \\frac{p_2V_2}{T_2}$, $T$ in kelvin ($T = \\theta + 273$). At the same $p$ and $T$, equal volumes of ideal gases hold the same number of molecules.",
+  "**Kinetic theory:** molecules hit the wall, change momentum → force on wall; pressure = force / area. $c_{r.m.s.} \\propto \\sqrt{T/m}$ for a gas of molecular mass $m$.",
+  "**Kinematics:** $v = u + at$, $s = ut + \\frac{1}{2}at^2$, $v^2 = u^2 + 2as$; free fall $a = g = 10$ m s⁻².",
+  "**Newton's laws:** net force $F_{net} = ma$ (e.g. $F - f = ma$ with friction $f$). In a lift: $R - mg = ma$ (reading $R$ is larger when accelerating upwards).",
+  "**Momentum:** for a collision where objects stick together: $m_1u_1 + m_2u_2 = (m_1 + m_2)v$ (take one direction as positive).",
+  "**Energy & power:** $E_K = \\frac{1}{2}mv^2$; average power $P = \\frac{E}{t}$. Going uphill, part of the work done becomes gravitational PE.",
+  "**Waves:** $v = f\\lambda$; frequency is fixed by the source, so in a new medium $\\lambda \\propto v$."
+ ],
+ "examples": [
+  {
+   "title": "例 1（选择题：热传递/潜热）",
+   "question": "A 500 W heater is put into 0.40 kg of ice at 0 °C. How long does it take to melt all the ice? ($\\ell_f = 3.34 \\times 10^5$ J kg⁻¹, no heat loss)",
+   "solution": "$Pt = m\\ell_f$\n$t = \\frac{0.40 \\times 3.34 \\times 10^5}{500} = 267$ s"
+  },
+  {
+   "title": "例 2（选择题：气体）",
+   "question": "A fixed mass of gas at 27 °C and $1.0 \\times 10^5$ Pa is heated at constant volume to 177 °C. Find the new pressure.",
+   "solution": "$\\frac{p_2}{p_1} = \\frac{T_2}{T_1} = \\frac{450}{300}$\n$p_2 = 1.5 \\times 10^5$ Pa"
+  },
+  {
+   "title": "例 3（选择题：牛顿定律/升降机）",
+   "question": "A 60 kg man stands on a balance in a lift that accelerates downwards at 2 m s⁻². Find the reading of the balance. ($g = 10$ m s⁻²)",
+   "solution": "Take downwards as positive: $mg - R = ma$\n$R = 60(10 - 2) = 480$ N (less than his weight 600 N)"
+  },
+  {
+   "title": "例 4（选择题：动量/自由落体）",
+   "question": "(a) A 2 kg trolley at 3 m s⁻¹ hits a 1 kg trolley at rest and they stick together. Find their common speed. (b) A stone falls from rest. How far does it fall in the 3rd second?",
+   "solution": "(a) $2 \\times 3 + 0 = 3v \\Rightarrow v = 2$ m s⁻¹\n(b) $s(3) - s(2) = \\frac{1}{2}(10)(9) - \\frac{1}{2}(10)(4) = 45 - 20 = 25$ m"
+  },
+  {
+   "title": "例 5（选择题：波）",
+   "question": "A wave of frequency 10 Hz has wavelength 0.30 m in deep water. It enters shallow water where its speed is 2.0 m s⁻¹. Find the new wavelength.",
+   "solution": "$f$ stays 10 Hz.\n$\\lambda = \\frac{v}{f} = \\frac{2.0}{10} = 0.20$ m"
+  },
+  {
+   "title": "例 6（结构题：混合/比热）",
+   "question": "0.50 kg of copper at 90 °C is put into 0.40 kg of water at 25 °C. Find the final temperature. ($c_{Cu} = 390$, $c_w = 4200$ J kg⁻¹ °C⁻¹)",
+   "solution": "$0.50 \\times 390 (90 - T) = 0.40 \\times 4200 (T - 25)$\n$195(90 - T) = 1680(T - 25)$\n$17550 + 42000 = 1875T \\Rightarrow T = 31.8$ °C"
+  },
+  {
+   "title": "例 7（结构题：力与运动/能量与功率）",
+   "question": "A 1000 kg car accelerates from rest to 20 m s⁻¹ in 8.0 s on a level road. (a) Find its gain in KE and the average output power. (b) A 3 kg box is pulled from rest by 15 N against 6 N friction; find its acceleration and its speed after 2 s.",
+   "solution": "(a) $E_K = \\frac{1}{2}(1000)(20)^2 = 2.0 \\times 10^5$ J; $P = \\frac{2.0 \\times 10^5}{8.0} = 2.5 \\times 10^4$ W\n(b) $a = \\frac{15 - 6}{3} = 3$ m s⁻²; $v = 0 + 3 \\times 2 = 6$ m s⁻¹"
+  },
+  {
+   "title": "例 8（结构题：分子运动/波义耳定律）",
+   "question": "A syringe holds 60 cm³ of air at 100 kPa. The nozzle is sealed and the piston is pushed slowly (temperature constant) to 20 cm³. (a) Find the new pressure. (b) Explain, in terms of molecular motion, why the pressure increases.",
+   "solution": "(a) $p_2 = \\frac{100 \\times 60}{20} = 300$ kPa\n(b) Volume smaller → more molecules per unit volume → molecules hit the walls more frequently (speed unchanged since $T$ constant) → larger force per unit area."
+  }
+ ],
+ "sections": [
+  {
+   "title": "Section A  Multiple choice (9 marks)",
+   "note": "Q1–6: HKEAA HKDSE Physics Sample Paper, Paper 1A (Q1, 4, 6, 9, 12, 13), official wording. Q7–9: 原创.",
+   "questions": [
+    {
+     "id": "2026-12-07-q1",
+     "n": "1",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKEAA HKDSE Physics Sample Paper (2012 onwards), Paper 1A Q1",
+     "official": true,
+     "stem": "Cynthia places a piece of carpet on a tiled floor. After a while, she stands in bare feet with one foot on the tiled floor and the other on the carpet. She feels that the tiled floor is colder than the carpet. Which of the following best explains this phenomenon ?",
+     "options": [
+      "The tile is a better insulator of heat than the carpet.",
+      "The tile is at a lower temperature than the carpet.",
+      "The specific heat capacity of the tile is smaller than that of the carpet.",
+      "Energy transfers from Cynthia's foot to the tile at a greater rate than that to the carpet."
+     ],
+     "answer": "D",
+     "solution": "推导答案: both are at room temperature (same temperature after a while). Tile is a good conductor, so energy flows from the foot to the tile faster, which feels colder."
+    },
+    {
+     "id": "2026-12-07-q2",
+     "n": "2",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKEAA HKDSE Physics Sample Paper (2012 onwards), Paper 1A Q4",
+     "official": true,
+     "stem": "Two vessels contain hydrogen gas and oxygen gas respectively. Both gases have the same pressure and temperature and are assumed to be ideal. Which of the following physical quantities must be the same for the two gases ?",
+     "options": [
+      "The volume of the gas",
+      "The mass per unit volume of the gas",
+      "The r.m.s. speed of the gas molecules",
+      "The number of gas molecules per unit volume"
+     ],
+     "answer": "D",
+     "solution": "推导答案: $pV = NkT \\Rightarrow \\frac{N}{V} = \\frac{p}{kT}$, same for both. Volumes of the vessels are not given; densities and r.m.s. speeds differ because the molecular masses differ."
+    },
+    {
+     "id": "2026-12-07-q3",
+     "n": "3",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKEAA HKDSE Physics Sample Paper (2012 onwards), Paper 1A Q6",
+     "official": true,
+     "stem": "A 1 kg block is pulled by a horizontal force of 5 N and moves with an acceleration of 2 m s⁻² on a rough horizontal plane. Find the frictional force acting on the block.",
+     "options": [
+      "zero",
+      "2 N",
+      "3 N",
+      "7 N"
+     ],
+     "answer": "C",
+     "solution": "推导答案: $5 - f = 1 \\times 2 \\Rightarrow f = 3$ N"
+    },
+    {
+     "id": "2026-12-07-q4",
+     "n": "4",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKEAA HKDSE Physics Sample Paper (2012 onwards), Paper 1A Q9",
+     "official": true,
+     "stem": "Kelvin is standing on a balance inside a lift. The readings of the balance in three situations are:\n| Motion of the lift | Reading of the balance |\n|---|---|\n| moving upwards with a uniform speed | $R_1$ |\n| moving downwards with a uniform speed | $R_2$ |\n| moving upwards with an acceleration | $R_3$ |\nWhich relationship is correct ?",
+     "options": [
+      "$R_1 = R_2 > R_3$",
+      "$R_3 > R_1 = R_2$",
+      "$R_1 > R_2 > R_3$",
+      "$R_3 > R_1 > R_2$"
+     ],
+     "answer": "B",
+     "solution": "推导答案: uniform speed → $a = 0$ → $R_1 = R_2 = mg$. Accelerating upwards: $R_3 = m(g + a) > mg$."
+    },
+    {
+     "id": "2026-12-07-q5",
+     "n": "5",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKEAA HKDSE Physics Sample Paper (2012 onwards), Paper 1A Q12",
+     "official": true,
+     "stem": "Two small identical objects P and Q are released from rest from the top of a building 80 m above the ground. Q is released 1 s after P. Neglecting air resistance, what is the maximum vertical separation between P and Q in the air ?",
+     "options": [
+      "5 m",
+      "10 m",
+      "35 m",
+      "45 m"
+     ],
+     "answer": "C",
+     "solution": "推导答案: separation grows with time while both fall. P lands when $80 = \\frac{1}{2}(10)t^2$, $t = 4$ s. Q has then fallen for 3 s: $\\frac{1}{2}(10)(3)^2 = 45$ m. Separation $= 80 - 45 = 35$ m."
+    },
+    {
+     "id": "2026-12-07-q6",
+     "n": "6",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKEAA HKDSE Physics Sample Paper (2012 onwards), Paper 1A Q13",
+     "official": true,
+     "stem": "A car P of mass 1000 kg moves with a speed of 20 m s⁻¹ and makes a head-on collision with a car Q of mass 1500 kg, which was moving with a speed of 10 m s⁻¹ in the opposite direction before the collision. The two cars stick together after the collision. Find their common velocity immediately after the collision.",
+     "options": [
+      "2 m s⁻¹ along the original direction of P",
+      "2 m s⁻¹ along the original direction of Q",
+      "14 m s⁻¹ along the original direction of P",
+      "14 m s⁻¹ along the original direction of Q"
+     ],
+     "answer": "A",
+     "solution": "推导答案: $1000(20) - 1500(10) = 2500v \\Rightarrow v = +2$ m s⁻¹, i.e. along P's original direction."
+    },
+    {
+     "id": "2026-12-07-q7",
+     "n": "7",
+     "type": "mc",
+     "marks": 1,
+     "source": "原创",
+     "official": false,
+     "stem": "A 200 W heater is placed in 0.50 kg of ice at 0 °C. Assuming no heat loss, how long does it take to melt all the ice? ($\\ell_f = 3.34 \\times 10^5$ J kg⁻¹)",
+     "options": [
+      "418 s",
+      "835 s",
+      "1670 s",
+      "3340 s"
+     ],
+     "answer": "B",
+     "solution": "推导答案: $t = \\frac{m\\ell_f}{P} = \\frac{0.50 \\times 3.34 \\times 10^5}{200} = 835$ s"
+    },
+    {
+     "id": "2026-12-07-q8",
+     "n": "8",
+     "type": "mc",
+     "marks": 1,
+     "source": "原创",
+     "official": false,
+     "stem": "A water wave of frequency 20 Hz has a wavelength of 0.15 m. It enters a region where its speed is 2.4 m s⁻¹. What is its new wavelength?",
+     "options": [
+      "0.075 m",
+      "0.15 m",
+      "0.12 m",
+      "0.30 m"
+     ],
+     "answer": "C",
+     "solution": "推导答案: frequency unchanged; $\\lambda = \\frac{2.4}{20} = 0.12$ m"
+    },
+    {
+     "id": "2026-12-07-q9",
+     "n": "9",
+     "type": "mc",
+     "marks": 1,
+     "source": "原创",
+     "official": false,
+     "stem": "A fixed mass of ideal gas in a sealed rigid container is heated from 27 °C to 177 °C. Which of the following gives the new pressure and the new r.m.s. speed of the molecules? (original values: $p$ and $c$)",
+     "options": [
+      "$1.5p$ and $1.22c$",
+      "$1.5p$ and $1.5c$",
+      "$6.6p$ and $2.56c$",
+      "$1.22p$ and $1.5c$"
+     ],
+     "answer": "A",
+     "solution": "推导答案: $T$: 300 K → 450 K. Constant $V$: $p \\propto T$ → $1.5p$. $c_{r.m.s.} \\propto \\sqrt{T}$ → $\\sqrt{1.5}c = 1.22c$. (Using °C gives the wrong 6.6×.)"
+    }
+   ]
+  },
+  {
+   "title": "Section B  Structured questions (18 marks)",
+   "note": "Q10–11: HKEAA HKDSE Physics Sample Paper, Paper 1B (Q1(a)(b), Q2), official wording. Q12–13: 原创.",
+   "questions": [
+    {
+     "id": "2026-12-07-q10",
+     "n": "10",
+     "type": "written",
+     "marks": 4,
+     "source": "HKEAA HKDSE Physics Sample Paper (2012 onwards), Paper 1B Q1(a)(b)",
+     "official": true,
+     "stem": "A balloon containing 0.01 m³ of gas at a pressure of 100 kPa is placed inside a chamber. Air is slowly pumped out from the chamber while the temperature remains unchanged.",
+     "parts": [
+      {
+       "label": "(a)",
+       "marks": 2,
+       "text": "Explain, in terms of molecular motion, how the gas inside the balloon exerts a pressure on its inner surface.",
+       "answer": "推导答案: Gas molecules move randomly and collide with the inner surface of the balloon (1); each collision changes the momentum of the molecule, so the surface exerts a force on it and (by Newton's 3rd law) the molecules exert a force on the surface; pressure = this force per unit area (1)."
+      },
+      {
+       "label": "(b)",
+       "marks": 2,
+       "text": "Find the final pressure inside the balloon when its volume is doubled.",
+       "answer": "推导答案: Boyle's law $p_1V_1 = p_2V_2$ (1)\n$100 \\times 0.01 = p_2 \\times 0.02 \\Rightarrow p_2 = 50$ kPa (1)"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-07-q11",
+     "n": "11",
+     "type": "written",
+     "marks": 5,
+     "source": "HKEAA HKDSE Physics Sample Paper (2012 onwards), Paper 1B Q2",
+     "official": true,
+     "stem": "In a road test, John drives his car along a straight horizontal road. The car takes 9.3 s to accelerate from rest to 100 km h⁻¹. The total mass of John and his car is 1400 kg. (Note: 100 km h⁻¹ = 27.8 m s⁻¹)",
+     "parts": [
+      {
+       "label": "(a)",
+       "marks": 3,
+       "text": "Find the total kinetic energy of John and his car when travelling at 100 km h⁻¹. Hence estimate the average output power of the car during this acceleration.",
+       "answer": "推导答案: $E_K = \\frac{1}{2}(1400)(27.8)^2$ (1) $= 5.41 \\times 10^5$ J (1)\n$P = \\frac{5.41 \\times 10^5}{9.3} = 5.82 \\times 10^4$ W (1)"
+      },
+      {
+       "label": "(b)",
+       "marks": 2,
+       "text": "A similar road test is conducted on an inclined road. The car now takes more than 9.3 s to accelerate from rest to 100 km h⁻¹ along the road. Assume the output power of the car remains unchanged. Explain why it takes a longer time for the car to accelerate up an inclined road than along a horizontal road.",
+       "answer": "推导答案: Going up the slope, part of the energy output is converted into gravitational PE (a component of the weight acts down the slope) (1); so less energy per second goes into KE and it takes longer to reach the same KE (1)."
+      }
+     ]
+    },
+    {
+     "id": "2026-12-07-q12",
+     "n": "12",
+     "type": "written",
+     "marks": 5,
+     "source": "原创",
+     "official": false,
+     "stem": "A 0.30 kg aluminium block at 100 °C is dropped into 0.20 kg of water at 20 °C in a polystyrene cup. ($c_{Al} = 900$ J kg⁻¹ °C⁻¹, $c_w = 4200$ J kg⁻¹ °C⁻¹)",
+     "parts": [
+      {
+       "label": "(a)",
+       "marks": 3,
+       "text": "Assuming no heat loss, find the final temperature of the mixture.",
+       "answer": "推导答案: $0.30 \\times 900 (100 - T) = 0.20 \\times 4200 (T - 20)$ (1)\n$27000 - 270T = 840T - 16800$ (1)\n$T = \\frac{43800}{1110} = 39.5$ °C (1)"
+      },
+      {
+       "label": "(b)",
+       "marks": 2,
+       "text": "The measured final temperature is lower than your answer in (a). Give one reason, and suggest one precaution to reduce this difference.",
+       "answer": "推导答案: Energy is lost to the surroundings / to the cup and thermometer, or during the transfer of the block (1). Precaution: cover the cup with a lid / transfer the block quickly / stir and read the highest temperature (1)."
+      }
+     ]
+    },
+    {
+     "id": "2026-12-07-q13",
+     "n": "13",
+     "type": "written",
+     "marks": 4,
+     "source": "原创",
+     "official": false,
+     "stem": "A 2.0 kg block initially at rest on a rough horizontal floor is pulled by a horizontal force of 10 N. The friction on the block is 4.0 N throughout.",
+     "parts": [
+      {
+       "label": "(a)",
+       "marks": 1,
+       "text": "Find the acceleration of the block.",
+       "answer": "推导答案: $a = \\frac{10 - 4.0}{2.0} = 3.0$ m s⁻² (1)"
+      },
+      {
+       "label": "(b)",
+       "marks": 1,
+       "text": "Find the distance travelled in the first 4.0 s.",
+       "answer": "推导答案: $s = \\frac{1}{2}(3.0)(4.0)^2 = 24$ m (1)"
+      },
+      {
+       "label": "(c)",
+       "marks": 2,
+       "text": "At $t$ = 4.0 s the pulling force is removed. Find the further distance travelled before the block stops.",
+       "answer": "推导答案: $v = 3.0 \\times 4.0 = 12$ m s⁻¹; deceleration $= \\frac{4.0}{2.0} = 2.0$ m s⁻² (1)\n$s = \\frac{12^2}{2 \\times 2.0} = 36$ m (1)"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "answerNote": "Real questions: Q1–6 and Q10–11 (15 of 27 marks) from the HKEAA HKDSE Physics Sample Paper. No official marking scheme was available, so ALL answers on this paper are 推导答案 (derived)."
+}
