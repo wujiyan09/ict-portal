@@ -1,0 +1,188 @@
+{
+ "v": 1,
+ "date": "2026-12-08",
+ "subject": "M2",
+ "title": "M2 每日练习卷",
+ "scope": "S4 M2 至 Ch7 不定积分（综合复习：第一原理、二阶导数、分部积分、倍角公式、换元、归纳法）",
+ "minutes": 30,
+ "marks": 28,
+ "scratch": true,
+ "keyPoints": [
+  "**First principles:** $f'(x)=\\lim_{h \\to 0}\\frac{f(x+h)-f(x)}{h}$. Expand, cancel $f(x)$, divide by $h$, then let $h\\to0$.",
+  "**Product rule:** $(uv)'=u'v+uv'$; $\\frac{d}{dx}\\sin x=\\cos x$, $\\frac{d}{dx}\\cos x=-\\sin x$. For \"for all $x$\" questions, collect like terms and set the coefficient to $0$.",
+  "**Integration by parts:** $\\int u\\,dv=uv-\\int v\\,du$. With $\\ln x$, let $u=\\ln x$.",
+  "**Curve from slope:** $y=\\int(\\text{slope})\\,dx$, then use the given point to find $C$.",
+  "**Double angle:** $\\cos2\\theta=1-2\\sin^2\\theta=2\\cos^2\\theta-1$, $\\sin2\\theta=2\\sin\\theta\\cos\\theta$.",
+  "**Substitution:** $\\int\\frac{f'(x)}{\\sqrt{f(x)}}dx=2\\sqrt{f(x)}+C$; odd power of $\\sin$: keep one $\\sin x$, use $\\sin^2x=1-\\cos^2x$, let $u=\\cos x$.",
+  "**Induction:** check $n=1$; assume $n=m$; prove $n=m+1$; conclude. $\\sum_{k=a}^{b}=\\sum_{k=1}^{b}-\\sum_{k=1}^{a-1}$."
+ ],
+ "examples": [
+  {
+   "title": "例 1（第一原理求导）",
+   "question": "用第一原理求 $\\frac{d}{dx}(x^3)$。",
+   "solution": "$\\frac{(x+h)^3-x^3}{h}=\\frac{3x^2h+3xh^2+h^3}{h}=3x^2+3xh+h^2$\n$\\lim_{h \\to 0}(3x^2+3xh+h^2)=3x^2$"
+  },
+  {
+   "title": "例 2（二阶导数 + 求常数）",
+   "question": "设 $y=e^x\\sin x$。求常数 $k$ 使 $\\frac{d^2y}{dx^2}+k\\frac{dy}{dx}+2y=0$ 对所有 $x$ 成立。",
+   "solution": "$y'=e^x(\\sin x+\\cos x)$，$y''=e^x(\\sin x+\\cos x)+e^x(\\cos x-\\sin x)=2e^x\\cos x$。\n代入：$2e^x\\cos x+ke^x(\\sin x+\\cos x)+2e^x\\sin x=(2+k)e^x(\\sin x+\\cos x)=0$，故 $k=-2$。"
+  },
+  {
+   "title": "例 3（分部积分 + 求曲线）",
+   "question": "曲线斜率为 $xe^x$，且经过 $(0,3)$。求曲线方程。",
+   "solution": "$\\int xe^x\\,dx=xe^x-\\int e^x\\,dx=xe^x-e^x+C$。\n$(0,3)$：$-1+C=3$，$C=4$。$y=xe^x-e^x+4$。"
+  },
+  {
+   "title": "例 4（倍角公式求准确值）",
+   "question": "证明 $\\frac{\\sin2\\theta}{1+\\cos2\\theta}=\\tan\\theta$，并求 $\\tan\\frac{\\pi}{12}$ 的准确值。",
+   "solution": "左 $=\\frac{2\\sin\\theta\\cos\\theta}{2\\cos^2\\theta}=\\tan\\theta$。\n取 $\\theta=\\frac{\\pi}{12}$：$\\tan\\frac{\\pi}{12}=\\frac{1/2}{1+\\sqrt3/2}=\\frac{1}{2+\\sqrt3}=2-\\sqrt3$。"
+  },
+  {
+   "title": "例 5（换元积分）",
+   "question": "求 $\\int\\frac{2x}{\\sqrt{x^2+1}}dx$ 及 $\\int\\cos^3x\\,dx$。",
+   "solution": "设 $u=x^2+1$：$\\int u^{-1/2}du=2\\sqrt{x^2+1}+C$。\n$\\int(1-\\sin^2x)\\cos x\\,dx$，设 $u=\\sin x$：$=\\sin x-\\frac{\\sin^3x}{3}+C$。"
+  },
+  {
+   "title": "例 6（归纳法 + 求和）",
+   "question": "证明 $\\sum_{k=1}^{n}(2k-1)=n^2$，并求 $\\sum_{k=6}^{10}(2k-1)$。",
+   "solution": "$n=1$：左 $=1$=右。设 $n=m$ 成立，则 $\\sum_{k=1}^{m+1}(2k-1)=m^2+2m+1=(m+1)^2$，故对所有正整数 $n$ 成立。\n$\\sum_{k=6}^{10}=100-25=75$。"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Section A 真题（HKDSE 2015 M2，原文）",
+   "note": "HKDSE 2015 Mathematics Extended Part Module 2, Q1, Q2, Q4（官方原题原文）",
+   "questions": [
+    {
+     "n": "1",
+     "type": "written",
+     "marks": 4,
+     "source": "HKDSE 2015 M2 Q1",
+     "official": true,
+     "stem": "Find $\\frac{d}{dx}(x^5+4)$ from first principles.",
+     "answer": "$\\frac{d}{dx}(x^5+4)=\\lim_{h \\to 0}\\frac{[(x+h)^5+4]-(x^5+4)}{h}$ (1M)\n$=\\lim_{h \\to 0}\\frac{5x^4h+10x^3h^2+10x^2h^3+5xh^4+h^5}{h}$ (1M)\n$=\\lim_{h \\to 0}(5x^4+10x^3h+10x^2h^2+5xh^3+h^4)$ (1M)\n$=5x^4$ (1A)",
+     "id": "2026-12-08-q1"
+    },
+    {
+     "n": "2",
+     "type": "written",
+     "marks": 5,
+     "source": "HKDSE 2015 M2 Q2",
+     "official": true,
+     "stem": "Let $y=x\\sin x+\\cos x$.",
+     "parts": [
+      {
+       "label": "(a)",
+       "marks": 3,
+       "text": "Find $\\frac{dy}{dx}$ and $\\frac{d^2y}{dx^2}$.",
+       "answer": "$\\frac{dy}{dx}=\\sin x+x\\cos x-\\sin x=x\\cos x$ (1M+1A)\n$\\frac{d^2y}{dx^2}=\\cos x-x\\sin x$ (1A)"
+      },
+      {
+       "label": "(b)",
+       "marks": 2,
+       "text": "Let $k$ be a constant such that $x\\frac{d^2y}{dx^2}+k\\frac{dy}{dx}+xy=0$ for all real values of $x$. Find the value of $k$.",
+       "answer": "$x(\\cos x-x\\sin x)+kx\\cos x+x(x\\sin x+\\cos x)=(2+k)x\\cos x=0$ for all $x$ (1M)\n$k=-2$ (1A)"
+      }
+     ],
+     "id": "2026-12-08-q2"
+    },
+    {
+     "n": "3",
+     "type": "written",
+     "marks": 7,
+     "source": "HKDSE 2015 M2 Q4",
+     "official": true,
+     "stem": "",
+     "parts": [
+      {
+       "label": "(a)",
+       "marks": 3,
+       "text": "Using integration by parts, find $\\int x^2\\ln x\\,dx$.",
+       "answer": "$=\\int\\ln x\\,d\\left(\\frac{x^3}{3}\\right)=\\frac{x^3\\ln x}{3}-\\int\\frac{x^3}{3}\\cdot\\frac{1}{x}dx$ (1M)\n$=\\frac{x^3\\ln x}{3}-\\int\\frac{x^2}{3}dx$ (1M)\n$=\\frac{x^3\\ln x}{3}-\\frac{x^3}{9}+C$ (1A)"
+      },
+      {
+       "label": "(b)",
+       "marks": 4,
+       "text": "At any point $(x,y)$ on the curve $\\Gamma$, the slope of the tangent to $\\Gamma$ is $9x^2\\ln x$. It is given that $\\Gamma$ passes through the point $(1,4)$. Find the equation of $\\Gamma$.",
+       "answer": "$y=\\int9x^2\\ln x\\,dx=9\\left(\\frac{x^3\\ln x}{3}-\\frac{x^3}{9}\\right)+C=3x^3\\ln x-x^3+C$ (1M+1A)\n$4=0-1+C\\Rightarrow C=5$ (1M)\n$y=3x^3\\ln x-x^3+5$ (1A)"
+      }
+     ],
+     "id": "2026-12-08-q3"
+    }
+   ]
+  },
+  {
+   "title": "Section B 原创题",
+   "note": "原创 DSE 风格题（倍角公式、Ch7 换元积分、归纳法）",
+   "questions": [
+    {
+     "n": "4",
+     "type": "written",
+     "marks": 4,
+     "source": "原创",
+     "stem": "",
+     "parts": [
+      {
+       "label": "(a)",
+       "marks": 2,
+       "text": "Prove that $\\frac{1-\\cos2\\theta}{\\sin2\\theta}=\\tan\\theta$.",
+       "answer": "L.H.S. $=\\frac{2\\sin^2\\theta}{2\\sin\\theta\\cos\\theta}$ (1M)\n$=\\frac{\\sin\\theta}{\\cos\\theta}=\\tan\\theta$ (1)"
+      },
+      {
+       "label": "(b)",
+       "marks": 2,
+       "text": "Hence find the exact value of $\\tan\\frac{\\pi}{8}$.",
+       "answer": "$\\tan\\frac{\\pi}{8}=\\frac{1-\\cos\\frac{\\pi}{4}}{\\sin\\frac{\\pi}{4}}=\\frac{1-\\frac{\\sqrt2}{2}}{\\frac{\\sqrt2}{2}}$ (1M)\n$=\\sqrt2-1$ (1A)"
+      }
+     ],
+     "id": "2026-12-08-q4"
+    },
+    {
+     "n": "5",
+     "type": "written",
+     "marks": 4,
+     "source": "原创",
+     "stem": "Find",
+     "parts": [
+      {
+       "label": "(a)",
+       "marks": 2,
+       "text": "$\\int\\frac{x}{\\sqrt{x^2+9}}\\,dx$;",
+       "answer": "Let $u=x^2+9$, $du=2x\\,dx$: $\\int\\frac{1}{2}u^{-1/2}du$ (1M)\n$=\\sqrt{x^2+9}+C$ (1A)"
+      },
+      {
+       "label": "(b)",
+       "marks": 2,
+       "text": "$\\int\\sin^3x\\,dx$.",
+       "answer": "$=\\int(1-\\cos^2x)\\sin x\\,dx$; let $u=\\cos x$, $du=-\\sin x\\,dx$ (1M)\n$=-\\cos x+\\frac{\\cos^3x}{3}+C$ (1A)"
+      }
+     ],
+     "id": "2026-12-08-q5"
+    },
+    {
+     "n": "6",
+     "type": "written",
+     "marks": 4,
+     "source": "原创",
+     "stem": "",
+     "parts": [
+      {
+       "label": "(a)",
+       "marks": 3,
+       "text": "Using mathematical induction, prove that $\\sum_{k=1}^{n}\\frac{1}{k(k+1)}=\\frac{n}{n+1}$ for all positive integers $n$.",
+       "answer": "$n=1$: L.H.S. $=\\frac{1}{2}$, R.H.S. $=\\frac{1}{2}$, true. (1)\nAssume true for $n=m$. $\\sum_{k=1}^{m+1}\\frac{1}{k(k+1)}=\\frac{m}{m+1}+\\frac{1}{(m+1)(m+2)}=\\frac{m^2+2m+1}{(m+1)(m+2)}$ (1M)\n$=\\frac{m+1}{m+2}$, so true for $n=m+1$. By induction, true for all positive integers $n$. (1)"
+      },
+      {
+       "label": "(b)",
+       "marks": 1,
+       "text": "Hence evaluate $\\sum_{k=10}^{99}\\frac{1}{k(k+1)}$.",
+       "answer": "$=\\frac{99}{100}-\\frac{9}{10}=\\frac{9}{100}$ (1A)"
+      }
+     ],
+     "id": "2026-12-08-q6"
+    }
+   ]
+  }
+ ],
+ "answerNote": "所有答案均为推导答案（derived），依照 HKDSE 评分方式给分，并非 HKEAA 官方评分参考原文。Q1–Q3 题目为 HKDSE 2015 官方原题原文；分项分数为推导分配。"
+}

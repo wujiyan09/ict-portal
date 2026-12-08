@@ -2,6 +2,14 @@
  "v": 1,
  "days": [
   {
+   "date": "2026-12-08",
+   "subject": "M2",
+   "title": "M2 每日练习卷",
+   "minutes": 30,
+   "marks": 28,
+   "count": 6
+  },
+  {
    "date": "2026-12-07",
    "subject": "Physics",
    "title": "Physics 每日练习卷",
