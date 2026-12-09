@@ -1,0 +1,336 @@
+{
+ "v": 1,
+ "date": "2026-12-09",
+ "subject": "Chemistry",
+ "title": "Chemistry 每日练习卷",
+ "scope": "S4–S5 revision: oxidation numbers, redox ionic equations, E.C.S., chemical cells, secondary cells, acid–base titration",
+ "minutes": 30,
+ "marks": 26,
+ "scratch": true,
+ "keyPoints": [
+  "**Oxidation number (O.N.):** sum of O.N. in a compound = 0, in an ion = its charge. Usual values: O = −2, H = +1, F = −1, group I = +1, group II = +2.",
+  "**Oxidising / reducing agent:** the oxidising agent is reduced (its O.N. goes down, it gains electrons); the reducing agent is oxidised (O.N. goes up). Always quote the O.N. change with the element named.",
+  "**E.C.S.:** higher metal = stronger reducing agent; lower ion = stronger oxidising agent. In a chemical cell electrons flow from the metal higher in the E.C.S. (anode, negative) to the lower one (cathode, positive) through the external circuit, never through the salt bridge.",
+  "**Salt bridge:** completes the circuit and balances charges by moving ions; its ions must not react with the ions in either half-cell (e.g. no Cl⁻ with Ag⁺).",
+  "**Secondary cell recharging:** the discharge reactions run backwards. On recharging, the negative electrode is the cathode (reduction).",
+  "**Key colour changes:** MnO₄⁻(aq) purple → Mn²⁺ colourless; Cr₂O₇²⁻(aq) orange → Cr³⁺ green; I⁻ colourless → I₂ yellow/brown; Fe²⁺ pale green → Fe³⁺ yellow.",
+  "**Balancing a redox ionic equation:** write both half equations, multiply so electrons lost = electrons gained, add, cancel. Check atoms AND charges.",
+  "**Titration:** $n = c \\times V$ ($V$ in dm³). Use the mole ratio from the balanced equation. Methyl orange: yellow → orange at the end point (acid added from burette)."
+ ],
+ "examples": [
+  {
+   "title": "例题 1（O.N. MC）",
+   "question": "What is the oxidation number of S in Na₂S₂O₃?",
+   "solution": "2(+1) + 2x + 3(−2) = 0\n2x = 4, so x = +2."
+  },
+  {
+   "title": "例题 2（E.C.S. / reducing power MC）",
+   "question": "The tendency of the ions to be reduced increases in the order Zn²⁺ < Fe²⁺ < Ag⁺. Which metal is the strongest reducing agent?",
+   "solution": "An ion that is hard to reduce comes from a metal that is easy to oxidise. Zn²⁺ is the hardest to reduce, so Zn is the strongest reducing agent."
+  },
+  {
+   "title": "例题 3（secondary cell recharging MC）",
+   "question": "A lead-acid cell discharges: Pb + PbO₂ + 2H₂SO₄ → 2PbSO₄ + 2H₂O. Which reaction happens at the positive electrode when it is recharged?",
+   "solution": "Recharging reverses discharge. The positive electrode becomes the anode (oxidation):\nPbSO₄ + 2H₂O → PbO₂ + SO₄²⁻ + 4H⁺ + 2e⁻"
+  },
+  {
+   "title": "例题 4（does it form a halogen? MC）",
+   "question": "Does adding Cl₂(aq) to KBr(aq) form a halogen? Does adding I₂(aq) to KCl(aq)?",
+   "solution": "Cl₂ is a stronger oxidising agent than Br₂, so Cl₂ + 2Br⁻ → 2Cl⁻ + Br₂: yes.\nI₂ is weaker than Cl₂, so no reaction with Cl⁻: no."
+  },
+  {
+   "title": "例题 5（titration volume MC）",
+   "question": "What volume of 0.150 M NaOH neutralises 20.0 cm³ of 0.100 M H₂SO₄?",
+   "solution": "$n(\\text{H}_2\\text{SO}_4) = 0.100 \\times 0.0200 = 2.00 \\times 10^{-3}$ mol\nNaOH : H₂SO₄ = 2 : 1, so $n(\\text{NaOH}) = 4.00 \\times 10^{-3}$ mol\n$V = 4.00 \\times 10^{-3} / 0.150 = 0.0267$ dm³ = 26.7 cm³"
+  },
+  {
+   "title": "例题 6（observation + ionic equation, structured）",
+   "question": "Acidified KMnO₄(aq) is added to FeSO₄(aq). State the colour change of the KMnO₄ and write the ionic equation.",
+   "solution": "Purple KMnO₄ turns colourless (1).\nHalf equations: MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O; Fe²⁺ → Fe³⁺ + e⁻ (×5)\nMnO₄⁻ + 5Fe²⁺ + 8H⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O (1)"
+  },
+  {
+   "title": "例题 7（O.N. → oxidising agent, structured）",
+   "question": "In 2Al + Fe₂O₃ → Al₂O₃ + 2Fe, deduce the oxidising agent in terms of O.N.",
+   "solution": "O.N. of Fe drops from +3 in Fe₂O₃ to 0 in Fe (1), so Fe₂O₃ is reduced and is the oxidising agent (1)."
+  },
+  {
+   "title": "例题 8（titration calculation, structured）",
+   "question": "25.0 cm³ of KOH(aq) needs 18.00 cm³ of 0.120 M HNO₃. Find [KOH].",
+   "solution": "$n(\\text{HNO}_3) = 0.120 \\times 0.01800 = 2.16 \\times 10^{-3}$ mol = $n(\\text{KOH})$ (1 : 1)\n$[\\text{KOH}] = 2.16 \\times 10^{-3} / 0.0250 = 0.0864$ M"
+  },
+  {
+   "title": "例题 9（chemical cell explanation）",
+   "question": "A Zn|ZnSO₄ half-cell is joined to a Cu|CuSO₄ half-cell. State the electron flow and the cathode half equation.",
+   "solution": "Electrons flow from Zn to Cu in the external circuit, because Zn is higher in the E.C.S. and loses electrons more readily than Cu.\nCathode: Cu²⁺ + 2e⁻ → Cu"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Section A: MC (1 mark each, 7 marks)",
+   "note": "Q1–5 HKDSE past papers (verbatim, via school \"Redox past paper by question type\"); Q6–7 原创.",
+   "questions": [
+    {
+     "id": "2026-12-09-q1",
+     "n": "1",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2016 P1A Q11",
+     "stem": "In which of the following compounds does nitrogen have the highest oxidation number?",
+     "options": [
+      "NF₃",
+      "N₂H₄",
+      "NaNH₂",
+      "HONH₂"
+     ],
+     "answer": "A",
+     "solution": "O.N. of N: NF₃ +3; N₂H₄ −2; NaNH₂ −3; HONH₂ −1. Highest is NF₃.",
+     "official": true
+    },
+    {
+     "id": "2026-12-09-q2",
+     "n": "2",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2021 P1A Q7",
+     "stem": "The oxidation number of Pb in Pb₁₀(VO₄)₆F₂ is +2. What is the oxidation number of V?",
+     "options": [
+      "−3",
+      "+2",
+      "+4",
+      "+5"
+     ],
+     "answer": "D",
+     "solution": "10(+2) + 6[x + 4(−2)] + 2(−1) = 0 → 20 + 6x − 48 − 2 = 0 → x = +5.",
+     "official": true
+    },
+    {
+     "id": "2026-12-09-q3",
+     "n": "3",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2012 P1A Q13",
+     "stem": "The tendency of being reduced of six ionic species increases in the order as shown below:\nBa²⁺(aq) < Na⁺(aq) < Mg²⁺(aq) < H⁺(aq) < Cu²⁺(aq) < Hg²⁺(aq)\nWhich of the following statements is correct?",
+     "options": [
+      "Ba(s) does NOT react with H⁺(aq).",
+      "Na(s) has a stronger reducing power than Hg(l).",
+      "Hg²⁺(aq) is the weakest oxidizing agent among six species.",
+      "Displacement reaction occurs when Cu(s) is immersed in MgSO₄(aq)."
+     ],
+     "answer": "B",
+     "solution": "Na⁺ is much harder to reduce than Hg²⁺, so Na is much easier to oxidise than Hg: Na is the stronger reducing agent. A: Ba is above H, so it reacts. C: Hg²⁺ is the strongest oxidising agent. D: Cu is below Mg, no displacement.",
+     "official": true
+    },
+    {
+     "id": "2026-12-09-q4",
+     "n": "4",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2016 P1A Q15",
+     "stem": "The following equation shows the reaction when a secondary cell is discharging:\n2NiO(OH)(s) + Cd(s) + 2H₂O(l) → 2Ni(OH)₂(s) + Cd(OH)₂(s)\nWhich of the following half equations shows the change at the negative electrode when the cell is being recharged?",
+     "options": [
+      "Cd(s) + 2OH⁻(aq) → Cd(OH)₂(s) + 2e⁻",
+      "Cd(OH)₂(s) + 2e⁻ → Cd(s) + 2OH⁻(aq)",
+      "Ni(OH)₂(s) + OH⁻(aq) → NiO(OH)(s) + H₂O(l) + e⁻",
+      "NiO(OH)(s) + H₂O(l) + e⁻ → Ni(OH)₂(s) + OH⁻(aq)"
+     ],
+     "answer": "B",
+     "solution": "On discharge Cd is oxidised at the negative electrode. Recharging reverses this: Cd(OH)₂ is reduced back to Cd at the negative electrode.",
+     "official": true
+    },
+    {
+     "id": "2026-12-09-q5",
+     "n": "5",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2020 P1A Q19",
+     "stem": "Which of the following processes can form a halogen?\n(1) Electrolyse concentrated KCl(aq).\n(2) Add Na₂SO₄(s) to concentrated HBr(aq).\n(3) Add KI(s) to acidified KMnO₄(aq).",
+     "options": [
+      "(1) only",
+      "(2) only",
+      "(1) and (3) only",
+      "(2) and (3) only"
+     ],
+     "answer": "C",
+     "solution": "(1) Cl⁻ is discharged at the anode (high [Cl⁻]) → Cl₂. (2) Na₂SO₄ is not an oxidising agent, no Br₂. (3) MnO₄⁻ oxidises I⁻ to I₂.",
+     "official": true
+    },
+    {
+     "id": "2026-12-09-q6",
+     "n": "6",
+     "type": "mc",
+     "marks": 1,
+     "source": "原创",
+     "stem": "25.0 cm³ of 0.100 M H₂SO₄(aq) is exactly neutralised by 0.200 M NaOH(aq). What volume of NaOH(aq) is needed?",
+     "options": [
+      "12.5 cm³",
+      "25.0 cm³",
+      "50.0 cm³",
+      "6.25 cm³"
+     ],
+     "answer": "B",
+     "solution": "$n(\\text{H}_2\\text{SO}_4) = 2.50 \\times 10^{-3}$ mol; NaOH : H₂SO₄ = 2 : 1 → $n(\\text{NaOH}) = 5.00 \\times 10^{-3}$ mol; $V = 5.00\\times10^{-3}/0.200 = 0.0250$ dm³ = 25.0 cm³. (A forgets the 2 : 1 ratio.)"
+    },
+    {
+     "id": "2026-12-09-q7",
+     "n": "7",
+     "type": "mc",
+     "marks": 1,
+     "source": "原创",
+     "stem": "A chemical cell is made of a zinc strip in ZnSO₄(aq) and a copper strip in CuSO₄(aq), joined by a salt bridge of KNO₃(aq). Which of the following statements is/are correct?\n(1) The zinc strip is the anode.\n(2) K⁺ ions in the salt bridge move towards the copper half-cell.\n(3) The mass of the copper strip decreases.",
+     "options": [
+      "(1) only",
+      "(1) and (2) only",
+      "(2) and (3) only",
+      "(1), (2) and (3)"
+     ],
+     "answer": "B",
+     "solution": "(1) Zn is oxidised → anode. (2) Cu²⁺ is used up at the cathode, so cations (K⁺) move to the copper half-cell to balance charge. (3) Cu is deposited, so its mass increases."
+    }
+   ]
+  },
+  {
+   "title": "Section B: Structured (19 marks)",
+   "note": "Q8–10 HKDSE past papers (verbatim, via school \"Redox past paper by question type\"); Q11–12 原创.",
+   "questions": [
+    {
+     "id": "2026-12-09-q8",
+     "n": "8",
+     "type": "written",
+     "marks": 3,
+     "source": "HKDSE 2014 P1B Q9(b)",
+     "stem": "Consider the experiment below and answer the questions that follow.\nAcidified potassium permanganate solution is added to sodium sulphite solution.",
+     "parts": [
+      {
+       "label": "(i)",
+       "marks": 1,
+       "text": "State the expected colour change.",
+       "answer": "The solution changes from purple to colourless. (1)"
+      },
+      {
+       "label": "(ii)(1)",
+       "marks": 1,
+       "text": "For the reaction leading to the colour change, state the name of the type of reaction.",
+       "answer": "Redox reaction. (1)"
+      },
+      {
+       "label": "(ii)(2)",
+       "marks": 1,
+       "text": "For the reaction leading to the colour change, write the ionic equation for the reaction.",
+       "answer": "2MnO₄⁻ + 5SO₃²⁻ + 6H⁺ → 2Mn²⁺ + 5SO₄²⁻ + 3H₂O (1)"
+      }
+     ],
+     "official": true
+    },
+    {
+     "id": "2026-12-09-q9",
+     "n": "9",
+     "type": "written",
+     "marks": 2,
+     "source": "HKDSE 2015 P1B Q2(b)",
+     "stem": "Give one observable change and write one ionic equation for the following experiment.\nAdding sodium sulphite solution to acidified potassium dichromate solution until in excess.",
+     "parts": [
+      {
+       "label": "(i)",
+       "marks": 1,
+       "text": "Observable change.",
+       "answer": "The solution changes from orange to green. (1)"
+      },
+      {
+       "label": "(ii)",
+       "marks": 1,
+       "text": "Ionic equation.",
+       "answer": "Cr₂O₇²⁻ + 3SO₃²⁻ + 8H⁺ → 2Cr³⁺ + 3SO₄²⁻ + 4H₂O (1)"
+      }
+     ],
+     "official": true
+    },
+    {
+     "id": "2026-12-09-q10",
+     "n": "10",
+     "type": "written",
+     "marks": 3,
+     "source": "HKDSE 2016 P1B Q8(c)",
+     "stem": "Zinc-carbon cells are used in an experiment. The equation below shows the reaction that occurs in the zinc-carbon cells when the bulb lights up.\n2MnO₂(s) + 2NH₄Cl(aq) + Zn(s) → Mn₂O₃(s) + 2NH₃(aq) + H₂O(l) + ZnCl₂(aq)",
+     "parts": [
+      {
+       "label": "(i)",
+       "marks": 2,
+       "text": "Deduce, in terms of change in oxidation number, the oxidising agent in a zinc-carbon cell.",
+       "answer": "The O.N. of Mn decreases from +4 (in MnO₂) to +3 (in Mn₂O₃). (1)\nSo MnO₂ is reduced and is the oxidising agent. (1)"
+      },
+      {
+       "label": "(ii)",
+       "marks": 1,
+       "text": "Write a half equation for the change that occurs at the cathode in a zinc-carbon cell.",
+       "answer": "2MnO₂ + 2NH₄⁺ + 2e⁻ → Mn₂O₃ + 2NH₃ + H₂O (1)"
+      }
+     ],
+     "official": true
+    },
+    {
+     "id": "2026-12-09-q11",
+     "n": "11",
+     "type": "written",
+     "marks": 6,
+     "source": "原创",
+     "stem": "25.0 cm³ of Na₂CO₃(aq) is titrated with 0.100 M HCl(aq) using methyl orange as indicator. 22.50 cm³ of HCl(aq) is needed to reach the end point. (Relative atomic masses: H = 1.0, C = 12.0, O = 16.0, Na = 23.0)",
+     "parts": [
+      {
+       "label": "(a)",
+       "marks": 1,
+       "text": "State the colour change at the end point.",
+       "answer": "From yellow to orange. (1)"
+      },
+      {
+       "label": "(b)",
+       "marks": 1,
+       "text": "Write the chemical equation for the reaction.",
+       "answer": "Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂ (1)"
+      },
+      {
+       "label": "(c)",
+       "marks": 2,
+       "text": "Calculate the concentration of the Na₂CO₃(aq) in mol dm⁻³.",
+       "answer": "$n(\\text{HCl}) = 0.100 \\times 0.02250 = 2.25 \\times 10^{-3}$ mol (1)\n$n(\\text{Na}_2\\text{CO}_3) = 1.125 \\times 10^{-3}$ mol; concentration $= 1.125\\times10^{-3}/0.0250 = 0.0450$ mol dm⁻³ (1)"
+      },
+      {
+       "label": "(d)",
+       "marks": 2,
+       "text": "The solution was made by dissolving Na₂CO₃·10H₂O crystals in water to make 250.0 cm³ of solution. Calculate the mass of crystals used.",
+       "answer": "$n = 0.0450 \\times 0.2500 = 0.01125$ mol (1)\nMolar mass of Na₂CO₃·10H₂O = 286 g mol⁻¹; mass $= 0.01125 \\times 286 = 3.22$ g (1)"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-09-q12",
+     "n": "12",
+     "type": "written",
+     "marks": 5,
+     "source": "原创",
+     "stem": "A chemical cell is made of a magnesium strip in MgSO₄(aq) and a silver strip in AgNO₃(aq), joined by a salt bridge.",
+     "parts": [
+      {
+       "label": "(a)",
+       "marks": 2,
+       "text": "State and explain the direction of electron flow in the external circuit.",
+       "answer": "From the magnesium strip to the silver strip. (1)\nMg is higher in the E.C.S. than Ag / has a stronger reducing power / loses electrons more readily than Ag. (1)"
+      },
+      {
+       "label": "(b)",
+       "marks": 2,
+       "text": "Write the half equation at the anode and at the cathode.",
+       "answer": "Anode: Mg → Mg²⁺ + 2e⁻ (1)\nCathode: Ag⁺ + e⁻ → Ag (1)"
+      },
+      {
+       "label": "(c)",
+       "marks": 1,
+       "text": "Explain why KCl(aq) should NOT be used to make the salt bridge.",
+       "answer": "Cl⁻ from the salt bridge would react with Ag⁺ to form a white precipitate of AgCl (removing Ag⁺ from the half-cell). (1)"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "answerNote": "All answers in this paper are 推导答案 (derived), written to the HKDSE marking style; they are not copied from the official HKEAA marking schemes."
+}
