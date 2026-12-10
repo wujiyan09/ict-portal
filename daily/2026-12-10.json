@@ -1,0 +1,368 @@
+{
+ "v": 1,
+ "date": "2026-12-10",
+ "subject": "ICT",
+ "title": "ICT 每日练习",
+ "scope": "S4 至今（不含 PHP）：数据表示、电脑系统、网络、算法",
+ "minutes": 30,
+ "scratch": false,
+ "keyPoints": [
+  "**Two's complement (8-bit):** range $-128$ to $127$ (max 0111 1111, min 1000 0000); negative = invert bits of the positive value, then add 1. Overflow can still happen.",
+  "**Character codes:** ASCII uses 7/8 bits, cannot store Chinese; Big-5 / GB uses 2 bytes per Chinese character; Unicode covers all languages.",
+  "**Parity check:** even parity = total number of 1s (including the parity bit) is even; one wrong bit breaks it.",
+  "**Number of codes:** $n$ digits with $b$ possible values each give $b^n$ codes; 1 hex digit = 4 bits.",
+  "**CPU:** ALU calculates, accumulator holds ALU results; CU controls; PC holds the address of the next instruction; MAR/MDR hold the address/data being transferred. Lower clock rate → less power.",
+  "**Speed ladder:** register > cache > RAM > SSD > HDD.",
+  "**DNS:** translates a domain name into an IP address; a URL can use protocols other than HTTP.",
+  "**De Morgan:** NOT (A OR B) = (NOT A) AND (NOT B); NOT (A AND B) = (NOT A) OR (NOT B).",
+  "**Tracing algorithms:** write a trace table, one column per variable, one row per loop pass; check the loop condition each time.",
+  "**Password security:** length, special characters, password history, regular change; force change after first login."
+ ],
+ "examples": [
+  {
+   "title": "例 1（选择题：补码 / 校验位）",
+   "question": "写出 −45 的 8 位补码；1011 0010 用偶校验是否正确？",
+   "solution": "+45 = 0010 1101 → 取反 1101 0010 → 加 1 = 1101 0011。\n1011 0010 有 4 个 1（偶数），偶校验通过。"
+  },
+  {
+   "title": "例 2（选择题：编码数量）",
+   "question": "一个代码由 6 个十六进制数字组成，有多少个可能的代码？需要多少位？",
+   "solution": "每位 16 种 → $16^6 = 2^{24}$ 个；6 × 4 = 24 位。"
+  },
+  {
+   "title": "例 3（选择题：CPU / 存储速度）",
+   "question": "把 HDD、cache、RAM 按速度由慢到快排列；哪个寄存器存放下一条指令的地址？",
+   "solution": "HDD < RAM < cache。下一条指令地址在 PC。"
+  },
+  {
+   "title": "例 4（选择题：布尔表达式）",
+   "question": "化简 NOT ((x > 3) AND (y = 0))。",
+   "solution": "De Morgan：(x <= 3) OR (y <> 0)。"
+  },
+  {
+   "title": "例 5（选择题 / 结构题：算法追踪）",
+   "question": "```\nS ← 0\nk ← 1\nWhile k < 10 do\n      S ← S + k\n      k ← k * 3\nOutput S\n```\n输出是什么？",
+   "solution": "追踪：k=1 → S=1, k=3；k=3 → S=4, k=9；k=9 → S=13, k=27；27 不小于 10，停。\n输出 13。"
+  },
+  {
+   "title": "例 6（结构题：保安措施 + 计算）",
+   "question": "每个字符用 2 位十六进制编码，10 个字符的密码要多少位？再写一个加强密码保安的规则。",
+   "solution": "2 × 4 = 8 位/字符，8 × 10 = 80 位（1 分算每字符，1 分乘字符数）。\n规则：至少 8 个字符 / 必须含特殊字符 / 不可重用最近三个密码（任一）。"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Section A 选择题 · DSE 真题（每题 1 分，共 11 分）",
+   "note": "出处：HKDSE 2019 ICT 卷一 Section A，原文照录；答案为官方答案。",
+   "questions": [
+    {
+     "id": "2026-12-10-q1",
+     "n": "1",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2019 ICT Paper 1 Section A Q1",
+     "stem": "Which of the following statements about two's complement is/are correct?\n\n(1) Overflow errors will not occur in arithmetic operations.\n(2) The maximum value for an 8-bit number is 0111 1111.\n(3) The minimum value for an 8-bit number is 1111 1111.",
+     "options": [
+      "(1) only",
+      "(2) only",
+      "(1) and (3) only",
+      "(2) and (3) only"
+     ],
+     "answer": "B",
+     "solution": "官方答案 B。推导说明：Max 8-bit value is 0111 1111 (127); the minimum is 1000 0000 (-128), and overflow can still happen."
+    },
+    {
+     "id": "2026-12-10-q2",
+     "n": "2",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2019 ICT Paper 1 Section A Q4",
+     "stem": "Mary uses a text editor to enter the following 5 traditional Chinese characters and saves them in a text file. The file size is 10 bytes.\n世上無難事\nWhich of the following statements about the text file is/are correct?\n\n(1) Each Chinese character occupies 2 bytes.\n(2) ASCII code is used to represent the characters.\n(3) The text file does not support Big-5 code.",
+     "options": [
+      "(1) only",
+      "(2) only",
+      "(1) and (3) only",
+      "(2) and (3) only"
+     ],
+     "answer": "A",
+     "solution": "官方答案 A。推导说明：10 bytes ÷ 5 characters = 2 bytes each (e.g. Big-5); ASCII cannot hold Chinese."
+    },
+    {
+     "id": "2026-12-10-q3",
+     "n": "3",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2019 ICT Paper 1 Section A Q10",
+     "stem": "A device is sending 8-bit data in a network where the last bit is a parity bit. One of the following received data has an error. Which one is it?",
+     "options": [
+      "0010 0010",
+      "1111 0000",
+      "0011 0011",
+      "1010 0111"
+     ],
+     "answer": "D",
+     "solution": "官方答案 D。推导说明：The others have an even number of 1s; 1010 0111 has five, so it breaks even parity."
+    },
+    {
+     "id": "2026-12-10-q4",
+     "n": "4",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2019 ICT Paper 1 Section A Q12",
+     "stem": "An IP address (IPv6) consists of 8 groups of 4-digit hexadecimal numbers separated by colons, as shown in the following example:\n```\n2001:08AB:2347:AFF0:1234:CC23:98D2:1A45\n```\nHow many possible addresses are there in this IP addressing?",
+     "options": [
+      "$2^{32}$",
+      "$16^{32}$",
+      "$32^{2}$",
+      "$32^{16}$"
+     ],
+     "answer": "B",
+     "solution": "官方答案 B。推导说明：8 × 4 = 32 hex digits, each with 16 values: 16^32."
+    },
+    {
+     "id": "2026-12-10-q5",
+     "n": "5",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2019 ICT Paper 1 Section A Q15",
+     "stem": "Which of the following statements about the accumulator in a CPU is correct?",
+     "options": [
+      "It is used by the Arithmetic and Logic Unit (ALU) for calculation.",
+      "It is used by the Control Unit (CU) to store a memory address temporarily.",
+      "It stores the memory address of the next instruction to be executed.",
+      "It controls the flow of data in a bus."
+     ],
+     "answer": "A",
+     "solution": "官方答案 A。推导说明：The accumulator holds the ALU's working results."
+    },
+    {
+     "id": "2026-12-10-q6",
+     "n": "6",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2019 ICT Paper 1 Section A Q16",
+     "stem": "What is the possible outcome of lowering the clock rate of a CPU in a desktop computer?",
+     "options": [
+      "Consumes less electricity.",
+      "Increases the accuracy of computation.",
+      "Enhances the performance of the WiFi connection.",
+      "Increases the protection of the computer from hacking."
+     ],
+     "answer": "A",
+     "solution": "官方答案 A。推导说明：A slower clock uses less power."
+    },
+    {
+     "id": "2026-12-10-q7",
+     "n": "7",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2019 ICT Paper 1 Section A Q19",
+     "stem": "Arrange the following in ascending order by data transfer rate.\n\n(1) Solid State Drive (SSD)\n(2) Memory cache\n(3) RAM",
+     "options": [
+      "(1), (3), (2)",
+      "(1), (2), (3)",
+      "(3), (2), (1)",
+      "(3), (1), (2)"
+     ],
+     "answer": "A",
+     "solution": "官方答案 A。推导说明：SSD is slowest, then RAM, then cache."
+    },
+    {
+     "id": "2026-12-10-q8",
+     "n": "8",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2019 ICT Paper 1 Section A Q23",
+     "stem": "The following two URLs can be used to access the same web site:\n'http://202.8.88.24' and 'http://www.hkedcity.net'\nWhich of the following statements about the two URLs is/are correct?\n\n(1) The DNS server may translate 'www.hkedcity.net' to '202.8.88.24'.\n(2) A URL must include HTTP.\n(3) The web pages accessed through the IP address are more secure.",
+     "options": [
+      "(1) only",
+      "(2) only",
+      "(1) and (3) only",
+      "(2) and (3) only"
+     ],
+     "answer": "A",
+     "solution": "官方答案 A。推导说明：DNS maps the domain to the IP; URLs can use other protocols and using an IP is not more secure."
+    },
+    {
+     "id": "2026-12-10-q9",
+     "n": "9",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2019 ICT Paper 1 Section A Q29",
+     "stem": "age is an integer variable and IsStudent is a Boolean variable. Which of the following Boolean expressions produce the same result?\n\n(1) (age < 25) AND (IsStudent = TRUE)\n(2) NOT ((age >= 25) OR (IsStudent = FALSE))\n(3) (age > 25) OR (IsStudent = TRUE)",
+     "options": [
+      "(1) and (2) only",
+      "(1) and (3) only",
+      "(2) and (3) only",
+      "(1), (2) and (3)"
+     ],
+     "answer": "A",
+     "solution": "官方答案 A。推导说明：By De Morgan's law, (2) equals (1)."
+    },
+    {
+     "id": "2026-12-10-q10",
+     "n": "10",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2019 ICT Paper 1 Section A Q31",
+     "stem": "N is an array and N[1], N[2], N[3] and N[4] store 1, 3, 5 and 7 respectively. What is the output of the following algorithm?\n```\nK ← 6\ni ← 4\nWhile (i > 0 AND N[i-1] > K) do\n      N[i] ← N[i-1]\n      i ← i - 1\nN[i] ← K\nOutput N[4]\n```",
+     "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+     ],
+     "answer": "C",
+     "solution": "官方答案 C。推导说明：N[3] = 5 is not > 6, so the loop never runs and N[4] ← 6."
+    },
+    {
+     "id": "2026-12-10-q11",
+     "n": "11",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2019 ICT Paper 1 Section A Q32",
+     "stem": "Study the following algorithm:\n```\nA ← 1\nB ← 1\nRepeat\n      Output B\n      C ← A + B\n      A ← B\n      B ← C\nUntil (B > 10)\n```\nHow many times will 'Output B' be executed?",
+     "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+     ],
+     "answer": "B",
+     "solution": "官方答案 B。推导说明：It outputs 1, 2, 3, 5, 8; then B = 13 ends the loop."
+    }
+   ]
+  },
+  {
+   "title": "Section B 选择题 · 原创（每题 1 分，共 3 分）",
+   "note": "出处：原创，按 DSE 卷一风格编写（电脑系统、数据表示）。",
+   "questions": [
+    {
+     "id": "2026-12-10-q13",
+     "n": "13",
+     "type": "mc",
+     "marks": 1,
+     "source": "原创",
+     "stem": "A CPU has a cache. Which of the following explains why a cache speeds up the computer?",
+     "options": [
+      "It stores frequently used instructions and data closer to the CPU, so fewer slower RAM accesses are needed.",
+      "It increases the clock rate of the CPU.",
+      "It stores the BIOS permanently.",
+      "It increases the storage capacity of the SSD."
+     ],
+     "answer": "A",
+     "solution": "推导答案 A。cache 比 RAM 快、离 CPU 近，存放常用指令/数据，减少访问 RAM 的次数；不改变时钟频率。"
+    },
+    {
+     "id": "2026-12-10-q14",
+     "n": "14",
+     "type": "mc",
+     "marks": 1,
+     "source": "原创",
+     "stem": "Which register holds the memory address of the next instruction to be fetched?",
+     "options": [
+      "Memory Data Register (MDR)",
+      "Instruction Register (IR)",
+      "Program Counter (PC)",
+      "Accumulator"
+     ],
+     "answer": "C",
+     "solution": "推导答案 C。PC 存下一条指令的地址；MAR 存当前要读写的地址，IR 存正在执行的指令。"
+    },
+    {
+     "id": "2026-12-10-q15",
+     "n": "15",
+     "type": "mc",
+     "marks": 1,
+     "source": "原创",
+     "stem": "A 7-bit ASCII character is sent with one even parity bit added at the left. The character is 'C' (ASCII 67). What is the 8-bit data sent?",
+     "options": [
+      "0100 0011",
+      "1100 0011",
+      "0100 0010",
+      "1100 0010"
+     ],
+     "answer": "B",
+     "solution": "推导答案 B。67 = 100 0011，含 3 个 1（奇数），偶校验位为 1 → 1100 0011。"
+    }
+   ]
+  },
+  {
+   "title": "Section C 结构题 · DSE 真题（6 分）",
+   "note": "出处：HKDSE 2019 ICT 卷一 Section B 第 2 题 (a)，原文照录。",
+   "questions": [
+    {
+     "id": "2026-12-10-q12",
+     "n": "12",
+     "type": "written",
+     "marks": 6,
+     "source": "HKDSE 2019 ICT Paper 1 Section B Q2(a)",
+     "official": true,
+     "stem": "An online enrolment system is developed for students to enrol in events in an athletics meet. Students are provided with an account and an initial password.",
+     "parts": [
+      {
+       "label": "(a)(i)",
+       "marks": 2,
+       "text": "The system allows students to change their passwords.\nThe system accepts new passwords with letters and digits. Suggest two additional rules for the system which would strengthen password security.",
+       "answer": "Any two (1×2):\nIt should be a long password with at least 8 characters. (password length)\nIt should contain at least one special character. (additional character combination)\nThe latest three passwords cannot be used. (password history)\nUsers need to change passwords periodically. (password life time)"
+      },
+      {
+       "label": "(a)(ii)",
+       "marks": 2,
+       "text": "Give an advantage of each of the following security measures for the student accounts.\n(1) Forcing users to change their password after the first login\n(2) Showing the previous login date and time when logging into the system",
+       "answer": "(1) It ensures that the password is personalised. / It prevent problems arising from the leak of default password. (1)\n(2) The account owner can check that the last login is done by himself/herself. (1)"
+      },
+      {
+       "label": "(a)(iii)",
+       "marks": 2,
+       "text": "In the system, each character of a password is encrypted as a hexadecimal code, ranging from 0000 to FFFF. How many bits are needed to represent a password with 8 characters? Show your calculation.",
+       "answer": "16 x 8 = 128 bits\n(1) 16  (1) × 8 = 128"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Section D 结构题 · 原创（8 分）",
+   "note": "出处：原创，算法追踪与数据表示。",
+   "questions": [
+    {
+     "id": "2026-12-10-q16",
+     "n": "16",
+     "type": "written",
+     "marks": 8,
+     "source": "原创",
+     "stem": "Study the following algorithm. X is an array where X[1] to X[5] store 4, 9, 2, 7, 5 respectively.\n```\nM ← X[1]\nP ← 1\nFor k from 2 to 5\n      If X[k] > M then\n            M ← X[k]\n            P ← k\nOutput M, P\n```",
+     "parts": [
+      {
+       "label": "(a)",
+       "marks": 2,
+       "text": "What is the output of the algorithm?",
+       "answer": "M = 9 (1)，P = 2 (1)"
+      },
+      {
+       "label": "(b)",
+       "marks": 2,
+       "text": "How many times is the statement M ← X[k] executed? Explain briefly.",
+       "answer": "1 次 (1)：只有 k = 2 时 X[2] = 9 > 4；之后 2、7、5 都不大于 9 (1)"
+      },
+      {
+       "label": "(c)",
+       "marks": 2,
+       "text": "The condition is changed to X[k] >= M. If X[4] is changed to 9, what is the new output? Compare with using > .",
+       "answer": "用 >= 输出 9, 4（取最后一个最大值）(1)；用 > 输出 9, 2（取第一个最大值）(1)"
+      },
+      {
+       "label": "(d)",
+       "marks": 2,
+       "text": "Each element of X is stored as an 8-bit two's complement integer. State the range of values that can be stored, and give the 8-bit two's complement representation of −7.",
+       "answer": "−128 至 127 (1)；+7 = 0000 0111 → 取反 1111 1000 → 加 1 = 1111 1001 (1)"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "answerNote": "Section A 与 Section C 为 HKEAA 官方答案 / 评分准则（选择题的说明为推导）；Section B 与 Section D 为原创题，答案为推导答案。",
+ "marks": 28
+}

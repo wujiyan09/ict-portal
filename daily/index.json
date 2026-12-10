@@ -2,6 +2,14 @@
  "v": 1,
  "days": [
   {
+   "date": "2026-12-10",
+   "subject": "ICT",
+   "title": "ICT 每日练习",
+   "minutes": 30,
+   "marks": 28,
+   "count": 16
+  },
+  {
    "date": "2026-12-09",
    "subject": "Chemistry",
    "title": "Chemistry 每日练习卷",
