@@ -1,0 +1,283 @@
+{
+ "v": 1,
+ "date": "2026-12-11",
+ "subject": "Maths Core",
+ "title": "Maths Core 每日练习卷",
+ "scope": "S4 至 S5 Ch5–6（因式分解、主项变换、不等式、函数、余式定理、恒等式、复利、排列组合、概率）",
+ "minutes": 25,
+ "marks": 15,
+ "scratch": true,
+ "keyPoints": [
+  "**Factorisation:** factor the quadratic part first, then take out the common factor, e.g. $(m-n)(\\dots)+(m-n)$.",
+  "**Change of subject:** clear fractions by multiplying both sides by the common denominator, then collect the required letter on one side.",
+  "**Compound inequalities:** 'and' = overlap; 'or' = union. Reverse the sign when dividing by a negative number.",
+  "**Functions:** $f(a)$ means substitute $x=a$; watch signs when squaring negatives.",
+  "**Remainder / factor theorem:** remainder of $p(x)\\div(ax+b)$ is $p(-\\frac{b}{a})$; $x-k$ is a factor $\\Leftrightarrow p(k)=0$.",
+  "**Identities:** compare coefficients of $x^2$, $x$ and the constant term.",
+  "**Compound interest:** amount $=P(1+\\frac{r}{n})^{nt}$; interest $=$ amount $-P$.",
+  "**Permutations with repeats:** $\\frac{n!}{p!\\,q!}$; 'together' = bundle then multiply by internal order; 'not adjacent' = arrange the others, then fill the gaps.",
+  "**Combinations:** $C^n_r=\\frac{n!}{r!(n-r)!}$; 'exactly $k$ from group A' = $C^{a}_k\\times C^{b}_{r-k}$.",
+  "**Probability:** $P=\\frac{\\text{favourable}}{\\text{total}}$; with two dice, total $=36$."
+ ],
+ "examples": [
+  {
+   "title": "例 1（因式分解）",
+   "question": "因式分解 $2x^2-7xy+3y^2+2x-6y$。",
+   "solution": "$2x^2-7xy+3y^2=(x-3y)(2x-y)$。\n原式 $=(x-3y)(2x-y)+2(x-3y)=(x-3y)(2x-y+2)$。"
+  },
+  {
+   "title": "例 2（主项变换）",
+   "question": "若 $\\frac{x+2y}{3x}=1-\\frac{y}{x}$，以 $y$ 表示 $x$。",
+   "solution": "两边乘 $3x$：$x+2y=3x-3y \\Rightarrow 2x=5y \\Rightarrow x=\\frac{5y}{2}$。"
+  },
+  {
+   "title": "例 3（复合不等式“或”）",
+   "question": "解 $2x+1>7$ 或 $5-x>4$。",
+   "solution": "$x>3$ 或 $x<1$（取并集）。"
+  },
+  {
+   "title": "例 4（函数代值）",
+   "question": "若 $g(x)=3x^2+4x-k$，求 $g(1)-g(-1)$。",
+   "solution": "$g(1)=7-k$，$g(-1)=-1-k$，差 $=8$。"
+  },
+  {
+   "title": "例 5（因式定理 + 余式定理）",
+   "question": "$h(x)=x^2+bx-6$ 可被 $x-2$ 整除，求 $h(x)$ 除以 $2x-1$ 的余数。",
+   "solution": "$h(2)=4+2b-6=0 \\Rightarrow b=1$。\n余数 $=h(\\frac{1}{2})=\\frac{1}{4}+\\frac{1}{2}-6=-\\frac{21}{4}$。"
+  },
+  {
+   "title": "例 6（恒等式）",
+   "question": "若 $2x^2+a(x+1)+c\\equiv ax(x+2)+b(x-1)$，求 $a,b,c$。",
+   "solution": "$x^2$：$a=2$。\n$x$：$a=2a+b \\Rightarrow b=-a=-2$。\n常数：$a+c=-b \\Rightarrow 2+c=2 \\Rightarrow c=0$。"
+  },
+  {
+   "title": "例 7（复利）",
+   "question": "\\$5 000 以年利率 4%、每季复利存 2 年，求利息（准确至元）。",
+   "solution": "每季 $1\\%$，8 期：$5000(1.01)^8\\approx5414.28$。利息 $\\approx\\$414$。"
+  },
+  {
+   "title": "例 8（重复字母排列）",
+   "question": "用 BANANA 的全部字母可排出多少种排列？",
+   "solution": "A 重复 3 次、N 重复 2 次：$\\frac{6!}{3!\\,2!}=60$。"
+  },
+  {
+   "title": "例 9（指定人数组合）",
+   "question": "从 7 男 4 女选 5 人，恰有 1 女，有多少种选法？",
+   "solution": "$C^4_1\\times C^7_4=4\\times35=140$。"
+  },
+  {
+   "title": "例 10（掷两骰子）",
+   "question": "掷两颗公正骰子，求点数和为 5 的概率。",
+   "solution": "(1,4),(2,3),(3,2),(4,1) 共 4 种：$\\frac{4}{36}=\\frac{1}{9}$。"
+  },
+  {
+   "title": "例 11（相邻 / 不相邻排列）",
+   "question": "4 个男生和 2 个女生随机排成一行，求两女生不相邻的概率。",
+   "solution": "先排男生 $4!$，5 个空位放女生 $P^5_2=20$：$24\\times20=480$。\n概率 $=\\frac{480}{6!}=\\frac{480}{720}=\\frac{2}{3}$。"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Section A  真题（HKDSE 2017）",
+   "note": "Q1–7: HKDSE 2017 Mathematics CP Paper 2 Q1, 3, 5, 6, 7, 8, 10, official wording",
+   "questions": [
+    {
+     "id": "2026-12-11-q1",
+     "n": "1",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2017 Mathematics CP Paper 2 Q1",
+     "stem": "$3m^2-5mn+2n^2+m-n=$",
+     "options": [
+      "$(m-n)(3m-2n+1)$",
+      "$(m-n)(3m+2n+1)$",
+      "$(m+n)(3m-2n-1)$",
+      "$(m+n)(3m+2n-1)$"
+     ],
+     "answer": "A",
+     "solution": "$3m^2-5mn+2n^2=(m-n)(3m-2n)$。\n原式 $=(m-n)(3m-2n)+(m-n)=(m-n)(3m-2n+1)$。"
+    },
+    {
+     "id": "2026-12-11-q2",
+     "n": "2",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2017 Mathematics CP Paper 2 Q3",
+     "stem": "If $\\frac{a+4b}{2a}=2+\\frac{b}{a}$, then $a=$",
+     "options": [
+      "$\\frac{2b}{3}$",
+      "$\\frac{3b}{2}$",
+      "$\\frac{5b}{6}$",
+      "$\\frac{6b}{5}$"
+     ],
+     "answer": "A",
+     "solution": "两边乘 $2a$：$a+4b=4a+2b \\Rightarrow 3a=2b \\Rightarrow a=\\frac{2b}{3}$。"
+    },
+    {
+     "id": "2026-12-11-q3",
+     "n": "3",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2017 Mathematics CP Paper 2 Q5",
+     "stem": "The solution of $6-x<2x-3$ or $7-3x>1$ is",
+     "options": [
+      "$x<2$",
+      "$x>3$",
+      "$2<x<3$",
+      "$x<2$ or $x>3$"
+     ],
+     "answer": "D",
+     "solution": "$6-x<2x-3 \\Rightarrow x>3$；$7-3x>1 \\Rightarrow x<2$。\n“或”取并集：$x<2$ 或 $x>3$。"
+    },
+    {
+     "id": "2026-12-11-q4",
+     "n": "4",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2017 Mathematics CP Paper 2 Q6",
+     "stem": "Let $k$ be a constant. If $f(x)=2x^2-5x+k$, then $f(2)-f(-2)=$",
+     "options": [
+      "$-20$",
+      "$0$",
+      "$16$",
+      "$2k$"
+     ],
+     "answer": "A",
+     "solution": "$f(2)=k-2$，$f(-2)=18+k$。\n$f(2)-f(-2)=-20$。"
+    },
+    {
+     "id": "2026-12-11-q5",
+     "n": "5",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2017 Mathematics CP Paper 2 Q7",
+     "stem": "Let $p(x)=2x^2-11x+c$, where $c$ is a constant. If $p(x)$ is divisible by $x-7$, find the remainder when $p(x)$ is divided by $2x+1$.",
+     "options": [
+      "$-26$",
+      "$-15$",
+      "$15$",
+      "$26$"
+     ],
+     "answer": "B",
+     "solution": "$p(7)=98-77+c=0 \\Rightarrow c=-21$。\n余数 $=p(-\\frac{1}{2})=\\frac{1}{2}+\\frac{11}{2}-21=-15$。"
+    },
+    {
+     "id": "2026-12-11-q6",
+     "n": "6",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2017 Mathematics CP Paper 2 Q8",
+     "stem": "If $m$ and $n$ are constants such that $4x^2+m(x+1)+28\\equiv mx(x+3)+n(x-4)$, then $n=$",
+     "options": [
+      "$-8$",
+      "$-7$",
+      "$4$",
+      "$16$"
+     ],
+     "answer": "A",
+     "solution": "比较 $x^2$ 项：$m=4$。\n比较 $x$ 项：$m=3m+n \\Rightarrow n=-2m=-8$。（常数项验算：$4+28=32=-4n$ ✓）"
+    },
+    {
+     "id": "2026-12-11-q7",
+     "n": "7",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2017 Mathematics CP Paper 2 Q10",
+     "stem": "A sum of \\$2 000 is deposited at an interest rate of 5% per annum for 4 years, compounded half-yearly. Find the interest correct to the nearest dollar.",
+     "options": [
+      "\\$400",
+      "\\$431",
+      "\\$437",
+      "\\$440"
+     ],
+     "answer": "C",
+     "solution": "每半年 $2.5\\%$，共 8 期：$2000(1.025)^8\\approx2436.81$。\n利息 $\\approx 2436.81-2000\\approx437$。"
+    }
+   ]
+  },
+  {
+   "title": "Section B  原创",
+   "note": "Q8–11 原创（S5 Ch5 排列组合、Ch6 概率）",
+   "questions": [
+    {
+     "id": "2026-12-11-q8",
+     "n": "8",
+     "type": "mc",
+     "marks": 1,
+     "source": "原创",
+     "stem": "How many different arrangements can be made using all the letters of the word PEPPER?",
+     "options": [
+      "$60$",
+      "$120$",
+      "$360$",
+      "$720$"
+     ],
+     "answer": "A",
+     "solution": "6 个字母，P 重复 3 次、E 重复 2 次：$\\frac{6!}{3!\\,2!}=60$。"
+    },
+    {
+     "id": "2026-12-11-q9",
+     "n": "9",
+     "type": "mc",
+     "marks": 1,
+     "source": "原创",
+     "stem": "A committee of 4 members is to be formed from 6 boys and 5 girls. How many committees contain exactly 2 girls?",
+     "options": [
+      "$75$",
+      "$330$",
+      "$150$",
+      "$300$"
+     ],
+     "answer": "C",
+     "solution": "$C^6_2\\times C^5_2=15\\times10=150$。"
+    },
+    {
+     "id": "2026-12-11-q10",
+     "n": "10",
+     "type": "mc",
+     "marks": 1,
+     "source": "原创",
+     "stem": "Two fair dice are thrown. Find the probability that the sum of the two numbers is 8.",
+     "options": [
+      "$\\frac{1}{6}$",
+      "$\\frac{5}{36}$",
+      "$\\frac{1}{9}$",
+      "$\\frac{7}{36}$"
+     ],
+     "answer": "B",
+     "solution": "和为 8：(2,6),(3,5),(4,4),(5,3),(6,2) 共 5 种。\n概率 $=\\frac{5}{36}$。"
+    },
+    {
+     "id": "2026-12-11-q11",
+     "n": "11",
+     "type": "written",
+     "marks": 5,
+     "source": "原创",
+     "official": false,
+     "stem": "5 different Mathematics books and 3 different Physics books are arranged randomly in a row on a shelf.",
+     "parts": [
+      {
+       "label": "(a)",
+       "marks": 1,
+       "text": "How many different arrangements are possible?",
+       "answer": "$8!=40320$ (1A)"
+      },
+      {
+       "label": "(b)",
+       "marks": 2,
+       "text": "Find the probability that the 3 Physics books are all next to each other.",
+       "answer": "把 3 本物理书绑成一组：$6!\\times3!=4320$ (1M)\n概率 $=\\frac{4320}{40320}=\\frac{3}{28}$ (1A)"
+      },
+      {
+       "label": "(c)",
+       "marks": 2,
+       "text": "Find the probability that no two Physics books are next to each other.",
+       "answer": "先排数学书 $5!$，6 个空位放物理书 $P^6_3$：$120\\times120=14400$ (1M)\n概率 $=\\frac{14400}{40320}=\\frac{5}{14}$ (1A)"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "answerNote": "Q1–7 are verbatim HKDSE 2017 Maths CP Paper 2 questions; answer letters and working are 推导答案 (derived), not copied from the official key. Q8–11 are 原创, with 推导答案."
+}

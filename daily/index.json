@@ -2,6 +2,14 @@
  "v": 1,
  "days": [
   {
+   "date": "2026-12-11",
+   "subject": "Maths Core",
+   "title": "Maths Core 每日练习卷",
+   "minutes": 25,
+   "marks": 15,
+   "count": 11
+  },
+  {
    "date": "2026-12-10",
    "subject": "ICT",
    "title": "ICT 每日练习",
