@@ -1,0 +1,227 @@
+{
+ "v": 1,
+ "date": "2026-12-12",
+ "subject": "Physics",
+ "title": "Physics 每日练习卷",
+ "scope": "Heat & gases, force & motion, waves (no electricity)",
+ "minutes": 25,
+ "marks": 14,
+ "scratch": true,
+ "keyPoints": [
+  "**Heat transfer:** conduction, convection, radiation; vacuum stops conduction & convection only; shiny/silvered surfaces reflect infra-red.",
+  "**Specific heat & latent heat:** $E=mc\\Delta T$, $E=m\\ell$. In mixing problems first check whether the hot body can melt all the ice.",
+  "**Gas laws / kinetic theory:** $pV=nRT$, $T$ in kelvin ($T=\\theta+273$); average KE $=\\frac{3}{2}kT \\propto T$.",
+  "**Motion:** $v^2=u^2+2as$, $s=ut+\\frac{1}{2}at^2$; Newton's 3rd law pairs act on different bodies.",
+  "**Forces:** $F_{net}=ma$, friction $f$ opposes motion; normal reaction balances the rest of the vertical forces.",
+  "**Momentum:** total momentum conserved in any collision with no external force; KE conserved only if elastic.",
+  "**Waves:** $v=f\\lambda$; crest to adjacent trough takes $T/2$; $f$ is set by the source and unchanged on refraction."
+ ],
+ "examples": [
+  {
+   "title": "例 1（比热混合 / mixing with ice）",
+   "question": "0.10 kg of ice at 0 °C is added to 0.50 kg of water at 40 °C (insulated, negligible heat capacity). Find the final temperature. $c_w=4200$ J kg⁻¹ °C⁻¹, $\\ell_f=3.34\\times10^5$ J kg⁻¹.",
+   "solution": "Heat to melt all ice: $0.10\\times3.34\\times10^5=33400$ J.\nHeat water can give cooling to 0 °C: $0.50\\times4200\\times40=84000$ J > 33400 J, so all ice melts.\n$0.50(4200)(40-T)=33400+0.10(4200)(T-0)$\n$84000-2100T=33400+420T \\Rightarrow T=20.1$ °C."
+  },
+  {
+   "title": "例 2（气体动能 / KE and temperature）",
+   "question": "An ideal gas is heated from 0 °C to 100 °C. By what percentage does the average KE of the molecules increase?",
+   "solution": "KE $\\propto T$ (kelvin): $\\frac{373}{273}=1.366$, so it increases by about 36.6 %."
+  },
+  {
+   "title": "例 3（运动学 / kinematics）",
+   "question": "A trolley moving at 3 m s⁻¹ decelerates uniformly and stops in 1.5 m. Find its deceleration.",
+   "solution": "$0=3^2-2a(1.5) \\Rightarrow a=3$ m s⁻²."
+  },
+  {
+   "title": "例 4（波 / wave speed）",
+   "question": "A cork takes 0.5 s to move from a crest to the next trough; adjacent crests are 4 m apart. Find the wave speed.",
+   "solution": "$T/2=0.5$ s so $T=1$ s; $v=\\lambda/T=4$ m s⁻¹."
+  },
+  {
+   "title": "例 5（结构题：力与摩擦 / structured, friction）",
+   "question": "A 4.0 kg box is pushed by a horizontal 20 N force on a floor with friction 8 N. Find (a) its acceleration, (b) its speed after 3 s from rest.",
+   "solution": "(a) $a=(20-8)/4.0=3$ m s⁻².\n(b) $v=0+3\\times3=9$ m s⁻¹."
+  }
+ ],
+ "sections": [
+  {
+   "title": "Section A  HKDSE 真题 (7 marks)",
+   "note": "HKDSE 2016 Physics Paper 1A, official wording; answers from the official key.",
+   "questions": [
+    {
+     "id": "2026-12-12-q1",
+     "n": "1",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2016 Paper 1A Q1",
+     "stem": "Some icy cold liquid is kept cold inside a vacuum flask. Which statements are correct?\n(1) The flask's cork stopper reduces heat gain from the surroundings.\n(2) The silver coating on the inner surface of the glass wall is a good reflector of infra-red.\n(3) The vacuum between the double glass walls reduces heat gain by radiation.",
+     "options": [
+      "(1) and (2) only",
+      "(1) and (3) only",
+      "(2) and (3) only",
+      "(1), (2) and (3)"
+     ],
+     "answer": "A",
+     "solution": "Official key A. A vacuum cuts conduction and convection, not radiation, so (3) is wrong."
+    },
+    {
+     "id": "2026-12-12-q2",
+     "n": "2",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2016 Paper 1A Q2",
+     "stem": "0.3 kg of water at temperature 50 °C is mixed with 0.2 kg of ice at temperature 0 °C in an insulated container of negligible heat capacity. What is the final temperature of the mixture?\nGiven: specific heat capacity of water = 4200 J kg⁻¹ °C⁻¹\nspecific latent heat of fusion of ice = $3.34\\times10^5$ J kg⁻¹",
+     "options": [
+      "−1.8 °C",
+      "0 °C",
+      "1.8 °C",
+      "3.0 °C"
+     ],
+     "answer": "B",
+     "solution": "Official key B. Water cooling to 0 °C gives $0.3\\times4200\\times50=63000$ J < $0.2\\times3.34\\times10^5=66800$ J needed to melt all ice, so ice remains and the mixture is at 0 °C."
+    },
+    {
+     "id": "2026-12-12-q3",
+     "n": "3",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2016 Paper 1A Q3 (extension)",
+     "stem": "When an ideal gas is heated from 25 °C to 50 °C, the average kinetic energy of the gas molecules will",
+     "options": [
+      "double.",
+      "increase by 41 %.",
+      "increase by 8.4 %.",
+      "increase by 4.1 %."
+     ],
+     "answer": "C",
+     "solution": "Official key C. $323/298=1.084$."
+    },
+    {
+     "id": "2026-12-12-q4",
+     "n": "4",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2016 Paper 1A Q6",
+     "stem": "A boy of weight $W$ exerts a downward pulling force $F$ on a rope of weight $G$ hung vertically from the ceiling. He stands still on the ground. Which of the following gives the magnitude of the force exerted by\n(1) the boy on the ground;\n(2) the rope on the ceiling?",
+     "options": [
+      "(1) $W$ ; (2) $G-F$",
+      "(1) $W$ ; (2) $G+F$",
+      "(1) $W-F$ ; (2) $G-F$",
+      "(1) $W-F$ ; (2) $G+F$"
+     ],
+     "answer": "D",
+     "solution": "Official key D. The rope pulls the boy up with $F$, so ground reaction $=W-F$. The ceiling holds the rope's weight plus the boy's pull: $G+F$."
+    },
+    {
+     "id": "2026-12-12-q5",
+     "n": "5",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2016 Paper 1A Q7",
+     "stem": "A block with initial speed 2 m s⁻¹ slides down a rough inclined plane and stops after travelling a distance of 0.5 m. What is the deceleration of the block?",
+     "options": [
+      "1 m s⁻²",
+      "2 m s⁻²",
+      "4 m s⁻²",
+      "Answer cannot be found as the angle of inclination of the plane is not given."
+     ],
+     "answer": "C",
+     "solution": "Official key C. $0=2^2-2a(0.5) \\Rightarrow a=4$ m s⁻²."
+    },
+    {
+     "id": "2026-12-12-q6",
+     "n": "6",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2016 Paper 1A Q12",
+     "stem": "On a smooth horizontal surface, a marble P moving with speed $u$ collides head-on with another marble Q, which is at rest. After collision, P and Q move with different speeds. Which of the following statements about this collision is/are correct?\n(1) During collision, the force acting on Q by P is equal and opposite to that acting on P by Q.\n(2) The total momentum of the two marbles is conserved only when the collision is perfectly elastic.\n(3) The kinetic energy lost by P must be equal to that gained by Q.",
+     "options": [
+      "(1) only",
+      "(2) only",
+      "(1) and (3) only",
+      "(2) and (3) only"
+     ],
+     "answer": "A",
+     "solution": "Official key A. Momentum is conserved in all collisions; KE only if elastic."
+    },
+    {
+     "id": "2026-12-12-q7",
+     "n": "7",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2016 Paper 1A Q16",
+     "stem": "A surfer reaches a crest of a water wave. The crests of the water wave are 20 m apart and the surfer descends a vertical distance of 4 m from a crest to a trough in a time interval of 2 s. What is the speed of the wave?",
+     "options": [
+      "1 m s⁻¹",
+      "2 m s⁻¹",
+      "5 m s⁻¹",
+      "10 m s⁻¹"
+     ],
+     "answer": "C",
+     "solution": "Official key C. $T/2=2$ s so $T=4$ s; $v=20/4=5$ m s⁻¹. The 4 m is a distractor."
+    }
+   ]
+  },
+  {
+   "title": "Section B  原创 (7 marks)",
+   "note": "Self-written DSE-style questions; answers are 推导答案 (derived).",
+   "questions": [
+    {
+     "id": "2026-12-12-q8",
+     "n": "8",
+     "type": "mc",
+     "marks": 1,
+     "source": "原创",
+     "stem": "A sealed rigid container holds an ideal gas at 27 °C and 120 kPa. It is cooled to −23 °C. What is the new pressure?",
+     "options": [
+      "80 kPa",
+      "100 kPa",
+      "144 kPa",
+      "Cannot be found without the volume"
+     ],
+     "answer": "B",
+     "solution": "推导答案 B. $p\\propto T$: $120\\times250/300=100$ kPa."
+    },
+    {
+     "id": "2026-12-12-q9",
+     "n": "9",
+     "type": "mc",
+     "marks": 1,
+     "source": "原创",
+     "stem": "A sound wave of frequency 500 Hz passes from air (speed 340 m s⁻¹) into water (speed 1500 m s⁻¹). Which is correct in water?",
+     "options": [
+      "frequency 500 Hz, wavelength 3.0 m",
+      "frequency 2206 Hz, wavelength 0.68 m",
+      "frequency 500 Hz, wavelength 0.68 m",
+      "frequency 113 Hz, wavelength 3.0 m"
+     ],
+     "answer": "A",
+     "solution": "推导答案 A. $f$ unchanged; $\\lambda=1500/500=3.0$ m."
+    },
+    {
+     "id": "2026-12-12-q10",
+     "n": "10",
+     "type": "written",
+     "marks": 5,
+     "source": "原创",
+     "stem": "A 0.50 kg copper block at 150 °C is dropped into 0.40 kg of water at 20 °C in an insulated cup of negligible heat capacity. Take $c_{Cu}=390$ J kg⁻¹ °C⁻¹, $c_w=4200$ J kg⁻¹ °C⁻¹.",
+     "parts": [
+      {
+       "label": "(a)",
+       "marks": 3,
+       "text": "Find the final temperature of the water.",
+       "answer": "$0.50(390)(150-T)=0.40(4200)(T-20)$ [1M]\n$29250-195T=1680T-33600$ [1M]\n$T=33.5$ °C [1A]"
+      },
+      {
+       "label": "(b)",
+       "marks": 2,
+       "text": "In a real experiment the measured final temperature is lower. Give one reason and one precaution.",
+       "answer": "Heat lost to the surroundings / to the cup or thermometer, or water splashes out (1).\nCover the cup with a lid / stir and read the maximum temperature / transfer the block quickly (1)."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "answerNote": "Q1–Q7: official HKDSE 2016 answer key. Q8–Q10: 推导答案 (derived), not official marking schemes."
+}
