@@ -1,0 +1,167 @@
+{
+ "v": 1,
+ "date": "2026-12-15",
+ "subject": "ICT",
+ "title": "ICT 每日练习卷",
+ "scope": "必修部分（数据库 SQL、网络）+ 选修 B Ch.1–4（HTML 表单、PHP、PHP 连接数据库）",
+ "minutes": 30,
+ "marks": 17,
+ "scratch": false,
+ "keyPoints": [
+  "**SQL GROUP BY:** `SELECT SUM(x) FROM t GROUP BY y` outputs one row per group; only the aggregated value is shown unless the group field is also selected.",
+  "**SQL WHERE with OR:** a record is output if at least one condition is true; check each record one by one.",
+  "**Validation vs verification:** validation checks data is reasonable (format, length, presence, type, range, unique); verification checks data was copied correctly (double entry, proofreading).",
+  "**Special values:** a code like -1 for 'absent' must be identified and excluded before calculating averages or totals.",
+  "**Browsing a URL:** DNS turns the domain name into an IP address; IP carries the packets; HTTP/HTTPS fetches the page. FTP is for file transfer, not normal browsing.",
+  "**HTML form GET vs POST:** GET puts data in the URL (visible, can bookmark, length limit); POST sends data in the request body (better for passwords and large data). In PHP the values are read from the _GET / _POST superglobal arrays, e.g. _POST[\"code\"].",
+  "**PHP + MySQL (mysqli):** mysqli_connect(host, user, password, db) → mysqli_query(conn, sql) → loop mysqli_fetch_assoc(result) (one row per call, false at the end) → mysqli_close(conn).",
+  "**SQL injection:** joining user input directly into an SQL string lets input like `' OR '1'='1` change the query. Prevent it with prepared statements (`mysqli_prepare` + bind parameters) or by escaping input (`mysqli_real_escape_string`), plus validation."
+ ],
+ "examples": [
+  {
+   "title": "例 1（选择题：SQL GROUP BY）",
+   "question": "表 FRUIT 有记录 (Apple, 5, X)、(Pear, 3, Y)、(Kiwi, 7, X)，字段为 NAME, QTY, SHOP。执行 `SELECT SHOP, COUNT(*) FROM FRUIT GROUP BY SHOP` 输出什么？",
+   "solution": "按 SHOP 分组：X 组有 Apple、Kiwi，共 2 条；Y 组有 Pear，1 条。\n输出两行：X 2；Y 1。\n注意：COUNT(*) 数的是记录条数，不是 QTY 的总和；如果是 SUM(QTY)，就是 X 12、Y 3。"
+  },
+  {
+   "title": "例 2（选择题：浏览网页涉及的协议）",
+   "question": "在浏览器输入 http://www.example.com 时，下列哪些协议会被用到？(1) SMTP (2) HTTP (3) DNS",
+   "solution": "第一步，用 DNS 把 www.example.com 解析成 IP 地址；第二步，浏览器用 HTTP 向该 IP 请求网页（底层由 TCP/IP 传送）。SMTP 是发送电子邮件用的，不涉及。所以是 (2) 和 (3)。"
+  },
+  {
+   "title": "例 3（结构题：SQL 输出 + 数据有效性）",
+   "question": "表 BOOK(BID, TITLE, PRICE)：(B1, Java, 120)、(B2, PHP, 80)、(B3, HTML, 150)。\n(a) 写出 `SELECT TITLE FROM BOOK WHERE PRICE < 100 OR BID = 'B3'` 的输出。\n(b) 有人建议用 0 表示「未定价」。指出一个缺点。",
+   "solution": "(a) 逐条检查：B1 的 120 不小于 100，BID 也不是 B3，不输出；B2 80<100，输出；B3 BID='B3'，输出。\n输出两行（按表中顺序）：\nPHP\nHTML\n(b) 0 会和真正免费（价格为 0）的书混淆；计算平均价格时 0 会把平均值拉低。"
+  },
+  {
+   "title": "例 4（结构题：PHP 连接数据库 + SQL injection）",
+   "question": "一个登录页面用下面的代码查询：\n```\n$sql = \"SELECT * FROM USERS WHERE UID = '\" . $_POST[\"uid\"] . \"'\";\n```\n(a) 表单应该用 GET 还是 POST？为什么？\n(b) 写出执行这条 SQL 并逐行读取结果所需的两个 mysqli 函数。\n(c) 说明这段代码的安全问题。",
+   "solution": "(a) POST：数据不会出现在 URL 里，不会留在浏览记录或被别人看到。\n(b) mysqli_query(连接, SQL) 执行查询；mysqli_fetch_assoc(结果) 每次取一行（关联数组），放在 while 循环里直到返回 false。\n(c) 用户输入直接拼进 SQL，存在 SQL injection：输入 `' OR '1'='1` 会令 WHERE 条件永远为真，绕过检查。应改用 prepared statement（mysqli_prepare + bind_param）。"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Section A 选择题 · DSE 真题（每题 1 分，共 2 分）",
+   "note": "出处：HKDSE 2020 ICT 卷一 Section A，原文照录；答案为 HKEAA 官方答案。",
+   "questions": [
+    {
+     "id": "2026-12-15-q1",
+     "n": "1",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2020 ICT Paper 1 Section A Q11",
+     "official": true,
+     "stem": "There are 6 records in a database table PET, as shown below:\n\n| PID | WEIGHT | PTYPE |\n|---|---|---|\n| 103 | 15 | A |\n| 105 | 18 | P |\n| 106 | 12 | P |\n| 109 | 30 | D |\n| 110 | 4 | P |\n| 112 | 30 | D |\n\nWhat value(s) will be included in the output of the following SQL statement?\n```\nSELECT SUM(WEIGHT) FROM PET GROUP BY PTYPE\n```\n(1) 109\n(2) 15\n(3) 34\n(4) 60",
+     "options": [
+      "(1) only",
+      "(2) only",
+      "(3) and (4) only",
+      "(2), (3) and (4) only"
+     ],
+     "answer": "D",
+     "solution": "官方答案 D。按 PTYPE 分组求和：A = 15；P = 18 + 12 + 4 = 34；D = 30 + 30 = 60。109 是 PID，不会输出。（说明为推导）"
+    },
+    {
+     "id": "2026-12-15-q2",
+     "n": "2",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2020 ICT Paper 1 Section A Q25",
+     "official": true,
+     "stem": "Which of the following protocols is/are involved when browsing https://www.gov.hk?\n(1) FTP\n(2) IP\n(3) DNS",
+     "options": [
+      "(1) only",
+      "(2) only",
+      "(1) and (3) only",
+      "(2) and (3) only"
+     ],
+     "answer": "D",
+     "solution": "官方答案 D。DNS 把 www.gov.hk 解析成 IP 地址，IP 负责传送数据包；FTP 是传送文件用的，浏览网页不涉及。（说明为推导）"
+    }
+   ]
+  },
+  {
+   "title": "Section B 结构题 · DSE 真题（7 分）",
+   "note": "出处：HKDSE 2020 ICT 卷一 Section B 第 1 题 (a)–(c)，原文照录；答案为 HKEAA 官方评分准则。",
+   "questions": [
+    {
+     "id": "2026-12-15-q3",
+     "n": "3",
+     "type": "written",
+     "marks": 7,
+     "source": "HKDSE 2020 ICT Paper 1 Section B Q1(a)–(c)",
+     "official": true,
+     "stem": "A school designs a database table, STUDENT, to store the test marks of Secondary One students. Some records are listed below:\n\n**STUDENT**\n\n| CODE | SNAME | TEST1 | TEST2 |\n|---|---|---|---|\n| 1A01 | Wong Ka Ka | 90 | 92 |\n| 1A02 | Chan Tai Man | 65 | 98 |\n| 1A03 | Li Lai Kit | 39 | 64 |\n| 1A04 | Ho Tin Man | 89 | 47 |\n| 1B01 | Lee Lai Lai | 67 | 31 |\n| 1B02 | Cheung Hoi Yan | 56 | 54 |",
+     "parts": [
+      {
+       "label": "(a)",
+       "marks": 1,
+       "text": "Each data entry in CODE consists of the class name and class number of a student. Describe a validation check for CODE.",
+       "answer": "Format check / length check / presence check / unique check, OR proper description of the validation (1). Range check / check digit not accepted."
+      },
+      {
+       "label": "(b)",
+       "marks": 2,
+       "text": "Based on the six records given in STUDENT, what is the output after executing the following SQL statement?\n```\nSELECT SNAME FROM STUDENT WHERE TEST1 > 90 OR TEST2 > 90\n```",
+       "answer": "Wong Ka Ka\nChan Tai Man\n(1) correct records + (1) correct field. Follow the actual display; no mark for a 1-line display with two names."
+      },
+      {
+       "label": "(c)(i)",
+       "marks": 2,
+       "text": "Some students are absent from the tests and this information should be recorded in STUDENT.\nIt has been suggested that either 'ABS' or 0 should be stored in TEST1 and TEST2 to represent absence. Give a disadvantage of each suggestion.",
+       "answer": "'ABS' (1): may not match the field type (data type mismatch) / the field would also accept other character input, making validation harder / problems in arithmetical calculation / needs more storage.\n0 (1): 0 will be mixed up with those who have got no marks."
+      },
+      {
+       "label": "(c)(ii)",
+       "marks": 2,
+       "text": "The school decides to store -1 in TEST1 and TEST2 to represent absence. What precaution should be taken when doing computation work on STUDENT?",
+       "answer": "Before doing arithmetical calculation (e.g. calculating average mark), '-1' should be (1) identified and (1) discarded. / (1) Input -1 as text (adding ' before -1) to (1) avoid involving it in calculation."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Section C 结构题 · 原创（8 分）",
+   "note": "出处：原创，选修 B Ch.2–4（PHP、表单、连接数据库），沿用第 3 题的 STUDENT 表。",
+   "questions": [
+    {
+     "id": "2026-12-15-q4",
+     "n": "4",
+     "type": "written",
+     "marks": 8,
+     "source": "原创",
+     "official": false,
+     "stem": "The school builds a web page so that a student can type his CODE into an HTML form and see his name and TEST1 mark from the STUDENT table in Question 3. The form sends the data to result.php:\n```\n<?php\n$conn = mysqli_connect(\"localhost\", \"web\", \"pw123\", \"school\");\n$code = $_POST[\"code\"];\n$sql = \"SELECT SNAME, TEST1 FROM STUDENT WHERE CODE = '\" . $code . \"'\";\n$result = ____(1)____($conn, $sql);\nwhile ($row = ____(2)____($result)) {\n    echo $row[____(3)____] . \" : \" . $row[\"TEST1\"] . \"<br>\";\n}\nmysqli_close($conn);\n?>\n```",
+     "parts": [
+      {
+       "label": "(a)",
+       "marks": 2,
+       "text": "The form uses the POST method. Give one reason why POST is more suitable than GET here, and write the attribute that must be set in the `<form>` tag so the data goes to result.php.",
+       "answer": "POST: the CODE is not shown in the URL / not kept in browser history or bookmarks (1).\naction=\"result.php\" (with method=\"post\") (1)."
+      },
+      {
+       "label": "(b)",
+       "marks": 3,
+       "text": "Fill in blanks (1), (2) and (3).",
+       "answer": "(1) mysqli_query (1)\n(2) mysqli_fetch_assoc (accept mysqli_fetch_array) (1)\n(3) \"SNAME\" (1)"
+      },
+      {
+       "label": "(c)",
+       "marks": 1,
+       "text": "A student enters 1A02. Write down what the page displays.",
+       "answer": "Chan Tai Man : 65 (1)"
+      },
+      {
+       "label": "(d)",
+       "marks": 2,
+       "text": "A student enters `' OR '1'='1` as the CODE. Explain what happens, and suggest one way to prevent it.",
+       "answer": "The input becomes part of the SQL: WHERE CODE = '' OR '1'='1' is always true, so the names and TEST1 marks of all students are shown (SQL injection) (1).\nUse a prepared statement (mysqli_prepare + bind_param) / escape the input with mysqli_real_escape_string / validate CODE format before querying (1)."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "answerNote": "第 1–3 题为 HKEAA 官方答案 / 评分准则（选择题的说明为推导）；第 4 题为原创题，答案为推导答案。"
+}
