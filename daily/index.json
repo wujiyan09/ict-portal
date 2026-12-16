@@ -2,6 +2,14 @@
  "v": 1,
  "days": [
   {
+   "date": "2026-12-16",
+   "subject": "Physics",
+   "title": "Physics 每日练习卷 · Waves",
+   "minutes": 25,
+   "marks": 8,
+   "count": 5
+  },
+  {
    "date": "2026-12-15",
    "subject": "ICT",
    "title": "ICT 每日练习卷",

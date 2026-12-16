@@ -1,0 +1,157 @@
+{
+ "v": 1,
+ "date": "2026-12-16",
+ "subject": "Physics",
+ "title": "Physics 每日练习卷 · Waves",
+ "scope": "S4 wave motion: wave equation, refraction, wave phenomena, sound, speeds of sound and light",
+ "minutes": 25,
+ "marks": 8,
+ "scratch": true,
+ "keyPoints": [
+  "**Wave equation:** $v = f\\lambda$. Frequency $f$ is set by the source only; speed $v$ is set by the medium.",
+  "**Period:** $T = \\frac{1}{f}$. Wavelength = distance between two neighbouring crests (or troughs).",
+  "**Refraction:** water waves are slower in shallow water. When a wave enters a slower medium, $f$ stays the same, $\\lambda$ gets shorter and the wave bends towards the normal (faster medium: bends away).",
+  "**Direction of travel:** reflection always reverses/changes direction; refraction changes direction only if the wave hits the boundary at an angle (not along the normal); diffraction through a gap smaller than $\\lambda$ always spreads the wave out.",
+  "**Sound:** pitch ↔ frequency, loudness ↔ amplitude, quality (timbre) ↔ waveform.",
+  "**Speeds in media:** sound is faster in water than in air; light is slower in water than in air ($c$ in air ≈ $3 \\times 10^8$ m s$^{-1}$)."
+ ],
+ "examples": [
+  {
+   "title": "例 1（折射：v = fλ）",
+   "question": "Water waves of frequency 10 Hz travel from deep water (speed 0.30 m s$^{-1}$) into shallow water (speed 0.20 m s$^{-1}$). Find the wavelength in each region and say how the direction changes.",
+   "solution": "1. $f$ stays 10 Hz in both regions (set by the source).\n2. Deep: $\\lambda = \\frac{v}{f} = \\frac{0.30}{10} = 0.030$ m = 3.0 cm.\n3. Shallow: $\\lambda = \\frac{0.20}{10} = 0.020$ m = 2.0 cm.\n4. Slower medium, so the wave bends **towards** the normal."
+  },
+  {
+   "title": "例 2（方向一定改变吗？）",
+   "question": "A light ray enters a glass block along the normal. Does its direction change? Does its speed change?",
+   "solution": "1. Along the normal, angle of incidence = 0°, so angle of refraction = 0°: direction does **not** change.\n2. Glass is a different medium, so speed **does** change (slower in glass).\n3. Lesson: refraction changes speed always, direction only at an angle."
+  },
+  {
+   "title": "例 3（声音三要素）",
+   "question": "Two notes from the same piano have the same pitch but one is louder. Which property is different?",
+   "solution": "1. Same pitch → same frequency.\n2. Same instrument → same waveform (quality).\n3. Louder → larger **amplitude**."
+  },
+  {
+   "title": "例 4（介质中的速度）",
+   "question": "Arrange in increasing order: speed of light in glass, speed of light in air, speed of sound in air, speed of sound in steel.",
+   "solution": "1. Sound: air (~340 m s$^{-1}$) < steel (~5000 m s$^{-1}$).\n2. Light: glass (~$2 \\times 10^8$) < air (~$3 \\times 10^8$ m s$^{-1}$).\n3. Order: sound in air < sound in steel < light in glass < light in air."
+  },
+  {
+   "title": "例 5（v = fλ 与 T）",
+   "question": "A dipper makes 20 waves in 4 s. The distance between neighbouring crests is 1.5 cm. Find $f$, $T$ and $v$.",
+   "solution": "1. $f = \\frac{20}{4} = 5$ Hz.\n2. $T = \\frac{1}{f} = 0.2$ s.\n3. $v = f\\lambda = 5 \\times 1.5 = 7.5$ cm s$^{-1}$."
+  }
+ ],
+ "sections": [
+  {
+   "title": "Section A  HKDSE 真题 (4 marks)",
+   "note": "HKDSE 2017 Physics Paper 1A, official wording; answers from the published answer key.",
+   "questions": [
+    {
+     "id": "2026-12-16-q1",
+     "n": "1",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2017 Physics Paper 1A Q16",
+     "figure": "2026-12-16-q1.png",
+     "stem": "The figure shows plane water waves travelling from region $X$ to region $Y$. The wavelengths of the water waves in regions $X$ and $Y$ are 4 cm and 5 cm respectively.\n\nWhich of the following statements is correct ?",
+     "options": [
+      "The speed of the water waves in region $X$ is higher than that in region $Y$.",
+      "The direction of travel of the water waves bends towards the normal as they enter region $Y$.",
+      "The frequency of the water waves is the same in both regions.",
+      "If plane water waves of wavelength 5 cm travel from region $Y$ to region $X$, the wavelength becomes 6 cm after the waves enter region $X$."
+     ],
+     "answer": "C",
+     "solution": "**提示**\n提示 1：$v = f\\lambda$; frequency depends only on the source.\n提示 2：Same $f$ in both regions, so compare $\\lambda$ to compare $v$: which region is faster?\n\n$f$ is fixed by the source, so it is the same in both regions (C). $\\lambda_Y > \\lambda_X$ so $v_Y > v_X$ (A wrong); entering a faster region the wave bends away from the normal (B wrong); going Y→X the wavelength goes 5 cm → 4 cm (D wrong).",
+     "official": true
+    },
+    {
+     "id": "2026-12-16-q2",
+     "n": "2",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2017 Physics Paper 1A Q17",
+     "stem": "In which of the following situations **MUST** the direction of travel of a wave change ?\n\n(1) when a wave is reflected by a barrier\n(2) when a wave enters from one medium to another medium\n(3) when a wave travels through a gap smaller than its wavelength",
+     "options": [
+      "(1) and (2) only",
+      "(1) and (3) only",
+      "(2) and (3) only",
+      "(1), (2) and (3)"
+     ],
+     "answer": "B",
+     "solution": "**提示**\n提示 1：Reflection, refraction, diffraction: which ones always change direction?\n提示 2：Think of a wave entering a new medium along the normal.\n\n(1) Reflection always changes direction. (2) Along the normal, refraction gives no change in direction, so not MUST. (3) A gap smaller than $\\lambda$ gives strong diffraction, so the wave spreads out. Answer B.",
+     "official": true
+    },
+    {
+     "id": "2026-12-16-q3",
+     "n": "3",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2017 Physics Paper 1A Q18",
+     "stem": "Two musical notes of the same pitch and loudness are produced by two different musical instruments. They sound different to the human ears because they have different",
+     "options": [
+      "amplitudes.",
+      "phases.",
+      "wave speeds.",
+      "waveforms."
+     ],
+     "answer": "D",
+     "solution": "**提示**\n提示 1：Pitch ↔ frequency, loudness ↔ amplitude, quality ↔ ?\n提示 2：Pitch and loudness are already the same, so which property is left?\n\nSame pitch → same frequency; same loudness → same amplitude. The difference is the quality (timbre), which depends on the waveform. Speed of sound depends on the medium (air), not the instrument. Answer D.",
+     "official": true
+    },
+    {
+     "id": "2026-12-16-q4",
+     "n": "4",
+     "type": "mc",
+     "marks": 1,
+     "source": "HKDSE 2017 Physics Paper 1A Q21",
+     "stem": "If the speed of sound in water is $x$ and the speed of light in water is $y$, which of the following is correct ?\n\n| | speed of sound in air | speed of light in air |\n|---|---|---|\n| A. | $> x$ | $> y$ |\n| B. | $> x$ | $< y$ |\n| C. | $< x$ | $> y$ |\n| D. | $< x$ | $< y$ |",
+     "options": [
+      "speed of sound in air $> x$, speed of light in air $> y$",
+      "speed of sound in air $> x$, speed of light in air $< y$",
+      "speed of sound in air $< x$, speed of light in air $> y$",
+      "speed of sound in air $< x$, speed of light in air $< y$"
+     ],
+     "answer": "C",
+     "solution": "**提示**\n提示 1：Sound is a mechanical wave; light is an EM wave. They behave oppositely in denser media.\n提示 2：Is sound faster in water or in air? Is light faster in water or in air?\n\nSound travels faster in water (~1500 m s$^{-1}$) than in air (~340 m s$^{-1}$), so sound in air $< x$. Light is slower in water ($n > 1$), so light in air $> y$. Answer C.",
+     "official": true
+    }
+   ]
+  },
+  {
+   "title": "Section B  原创 (4 marks)",
+   "note": "Self-written DSE-style question; answers are 推导答案 (derived).",
+   "questions": [
+    {
+     "id": "2026-12-16-q5",
+     "n": "5",
+     "type": "written",
+     "marks": 4,
+     "source": "原创",
+     "stem": "One end of a long rope is moved up and down 5 times every second. The distance between two neighbouring crests on the rope is 0.8 m.",
+     "parts": [
+      {
+       "label": "(a)",
+       "marks": 2,
+       "text": "Find the wavelength and the speed of the wave.",
+       "answer": "**提示**\n提示 1：Wavelength = crest-to-crest distance; $v = f\\lambda$.\n提示 2：Write down $f = 5$ Hz first.\n\n$\\lambda = 0.8$ m (1)\n$v = f\\lambda = 5 \\times 0.8 = 4$ m s$^{-1}$ (1)"
+      },
+      {
+       "label": "(b)",
+       "marks": 1,
+       "text": "Find the period of the wave.",
+       "answer": "**提示**\n提示 1：$T = \\frac{1}{f}$.\n提示 2：Substitute $f = 5$ Hz.\n\n$T = \\frac{1}{5} = 0.2$ s (1)"
+      },
+      {
+       "label": "(c)",
+       "marks": 1,
+       "text": "The end is now moved 10 times every second. The tension in the rope is unchanged. Find the new wavelength.",
+       "answer": "**提示**\n提示 1：Same rope, same tension → same wave speed.\n提示 2：Keep $v = 4$ m s$^{-1}$ and use the new $f$.\n\n$v$ unchanged = 4 m s$^{-1}$, $\\lambda = \\frac{4}{10} = 0.4$ m (1)"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "answerNote": "Q1–Q4: HKDSE 2017 Paper 1A answer key. Q5: 推导答案 (derived), not an official marking scheme. 做完对答案后，把答案盖住重做一遍错题，明天再做一次。"
+}
