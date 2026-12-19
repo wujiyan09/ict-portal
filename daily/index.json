@@ -2,6 +2,14 @@
  "v": 1,
  "days": [
   {
+   "date": "2026-12-19",
+   "subject": "Maths Core",
+   "title": "Maths Core 每日练习卷 · S4 Ch.1–4",
+   "minutes": 30,
+   "marks": 13,
+   "count": 4
+  },
+  {
    "date": "2026-12-16",
    "subject": "Physics",
    "title": "Physics 每日练习卷 · Waves",
